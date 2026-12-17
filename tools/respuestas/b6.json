@@ -1,0 +1,182 @@
+{
+ "ce-004": {
+  "j": [
+   "Es esta. La Constitución tiene **169 artículos**. El último, el 169, prohíbe iniciar la reforma en tiempo de guerra o de estados de alarma, excepción o sitio.",
+   "No. Ni 196: es el número del 169 con las cifras cambiadas.",
+   "No. 179 no es el número de artículos.",
+   "No. 197 tampoco."
+  ],
+  "truco": "El último artículo es el **169** y prohíbe reformar en tiempo de guerra. Si recuerdas el final, recuerdas el número.",
+  "profe": ""
+ },
+ "ce-005": {
+  "j": [
+   "No. La Constitución es **rígida**: reformarla es difícil, sobre todo por la vía agravada.",
+   "No. Es extensa, y define con detalle el modelo territorial (Título VIII).",
+   "Es esta. Es **escrita, extensa y rígida**.",
+   "No. Define el modelo de Estado desde el artículo 1: social y democrático de Derecho, con la Monarquía parlamentaria como forma política."
+  ],
+  "truco": "**Escrita + extensa + rígida**. Las tres opciones falsas niegan justo una de esas tres características.",
+  "profe": ""
+ },
+ "ce-012": {
+  "j": [
+   "No. No son 269 artículos ni seis adicionales.",
+   "No. No empieza por un «Título Preliminar» como lo primero (empieza por el Preámbulo) y los artículos no son 396.",
+   "Es esta. **Preámbulo, 169 artículos, 4 disposiciones adicionales, 9 transitorias, 1 derogatoria y 1 final.**",
+   "No. No son 166 artículos ni 14 adicionales."
+  ],
+  "truco": "Cinco cifras en cadena: **169 · 4 · 9 · 1 · 1**. Artículos, adicionales, transitorias, derogatoria y final.",
+  "profe": ""
+ },
+ "ce-058": {
+  "j": [
+   "No. El artículo 5 está en el **Título Preliminar**: su reforma exige el procedimiento agravado y, por tanto, referéndum.",
+   "Es esta. El artículo 11.2 está en el **Capítulo I del Título I** (arts. 11 a 13), que no está blindado. Se reforma por el procedimiento ordinario, y el referéndum no es obligatorio.",
+   "No. El artículo 27 está en la **Sección 1.ª del Capítulo II del Título I**: está blindado, procedimiento agravado y referéndum obligatorio.",
+   "No. El artículo 57 está en el **Título II (la Corona)**: agravado, con referéndum obligatorio."
+  ],
+  "truco": "Las tres materias blindadas: **Título Preliminar + Sección 1.ª del Capítulo II del Título I (arts. 15 a 29) + Título II**. El Capítulo I del Título I (arts. 11 a 13) no está blindado, aunque esté dentro del Título I.",
+  "profe": "Hizo ejercicios con ejemplos: la capital de España (art. 5) por la vía agravada; la mayoría de edad (art. 12) por la ordinaria."
+ },
+ "ce-059": {
+  "j": [
+   "No. Sí se ha reformado.",
+   "Es esta. Se ha reformado **cuatro veces, todas por el procedimiento ordinario** (167): art. 13.2 en 1992, art. 135 en 2011, art. 49 en 2024 y art. 69.3 en 2026.",
+   "No. No fue una sola vez.",
+   "No. No fue una sola vez ni por la vía agravada: la del 168 nunca se ha usado."
+  ],
+  "truco": "Cuatro reformas, cuatro artículos: **13.2 (1992), 135 (2011), 49 (2024), 69.3 (2026)**. Las cuatro por el 167. El 168 **nunca** se ha usado.",
+  "profe": ""
+ },
+ "ce-060": {
+  "j": [
+   "Es esta. El Gobierno tiene iniciativa de reforma (166, que remite a los apartados 1 y 2 del 87).",
+   "No. El Defensor del Pueblo puede interponer recursos, pero **no** tiene iniciativa de reforma.",
+   "No. El Tribunal Constitucional tampoco tiene iniciativa.",
+   "No. Los órganos **ejecutivos** de las Comunidades no la tienen: la tienen sus **Asambleas**."
+  ],
+  "truco": "En reforma constitucional la iniciativa autonómica la tienen las **Asambleas**. En el recurso de inconstitucionalidad, además, los **órganos colegiados ejecutivos**. No es lo mismo y el examen lo cruza.",
+  "profe": "Insistió en que la iniciativa del 166 remite al 87.1 y al 87.2: Gobierno, Congreso, Senado y Asambleas de las Comunidades. La iniciativa popular no."
+ },
+ "ce-061": {
+  "j": [
+   "No. «En todos los casos» es el referéndum obligatorio del **168**. En el 167 es facultativo.",
+   "No. Son quince días, no veinte, y no son cincuenta parlamentarios sino una décima parte.",
+   "No. No son dos quintos: es una **décima parte**.",
+   "Es esta. Se somete a referéndum cuando lo pida **una décima parte de los miembros de cualquiera de las Cámaras en quince días** (167.3)."
+  ],
+  "truco": "**167 → referéndum facultativo**: lo piden 1/10 de una Cámara en 15 días. **168 → referéndum obligatorio**: siempre, sin que nadie lo pida.",
+  "profe": "Lo dijo igual: un décimo de cualquiera de las Cámaras, quince días."
+ },
+ "ce-062": {
+  "j": [
+   "Es esta. En la vía ordinaria (167.1) hace falta **tres quintos de cada Cámara**.",
+   "No. Dos tercios es la mayoría del procedimiento agravado (168), no del ordinario.",
+   "No. La mayoría simple no basta para reformar la Constitución.",
+   "No. La mayoría absoluta es solo la del Senado en el último recurso del 167.2."
+  ],
+  "truco": "**167 → 3/5 y 3/5**; si falla, comisión paritaria y, con mayoría absoluta del Senado, 2/3 del Congreso. **168 → 2/3 y 2/3**, y otra vez 2/3 y 2/3 con las Cámaras nuevas.",
+  "profe": "Lo explicó con la secuencia: tres quintos de cada Cámara, si no hay acuerdo comisión paritaria y, si no, mayoría absoluta del Senado y dos tercios del Congreso."
+ },
+ "ce-063": {
+  "j": [
+   "No. La mayoría absoluta no basta para aprobar el principio de la revisión total.",
+   "No. La mayoría simple tampoco.",
+   "Es esta. Se aprueba el principio por **dos tercios de cada Cámara** y se **disuelven las Cortes** inmediatamente (168.1).",
+   "No. Tres quintos es el procedimiento ordinario (167)."
+  ],
+  "truco": "Agravado: **2/3 → disolución → Cortes nuevas ratifican → 2/3 el texto → referéndum obligatorio**.",
+  "profe": "Lo dio como la secuencia del agravado: dos tercios, disolución, nuevas Cortes, dos tercios y referéndum obligatorio."
+ },
+ "ce-064": {
+  "j": [
+   "No. Faltan el Senado y las Asambleas.",
+   "No. Faltan el Gobierno y las Asambleas.",
+   "No. Faltan las Asambleas de las Comunidades Autónomas.",
+   "Es esta. La iniciativa corresponde al **Gobierno, al Congreso, al Senado y a las Asambleas de las Comunidades Autónomas** (166, que remite al 87.1 y 87.2)."
+  ],
+  "truco": "Cuatro sujetos y ni uno más. La **iniciativa popular** queda fuera porque el 166 remite al 87.1 y 87.2, nunca al 87.3.",
+  "profe": "La iniciativa legislativa popular no sirve para reformar la Constitución."
+ },
+ "ce-065": {
+  "j": [
+   "No. La regulación de las Cortes está en el **Título III**: se reforma por la vía ordinaria, sin disolución.",
+   "No. Los artículos 148 y 149 están en el **Título VIII**: vía ordinaria.",
+   "Es esta. El refrendo (art. 64) está en el **Título II (la Corona)**, y el Título II exige procedimiento agravado, con **disolución** de las Cortes.",
+   "No. Los deberes (arts. 30 a 38) están en la **Sección 2.ª** del Capítulo II: vía ordinaria."
+  ],
+  "truco": "Hazte solo esta pregunta: ¿el artículo está en el **Título Preliminar**, en la **Sección 1.ª del Capítulo II del Título I** o en el **Título II**? Si sí, 168. Si no, 167.",
+  "profe": "Repitió el método: localiza el artículo y comprueba si está en una de las tres zonas blindadas. Con el Título II (la Corona), siempre agravado."
+ },
+ "ce-066": {
+  "j": [
+   "Es esta. Se somete a referéndum cuando lo pida **una décima parte de los miembros de cualquiera de las Cámaras en quince días** (167.3).",
+   "No. No solo el Congreso: **cualquiera** de las Cámaras.",
+   "No. El plazo es de **quince** días, no veinte.",
+   "No. Fallan dos cosas: el plazo (veinte) y las Cámaras (solo el Congreso)."
+  ],
+  "truco": "**1/10 · cualquiera de las Cámaras · 15 días**. Las trampas cambian el plazo (20) o limitan a una sola Cámara.",
+  "profe": ""
+ },
+ "ce-067": {
+  "j": [
+   "Es esta. Los proyectos de reforma se aprueban por **tres quintos de cada una de las Cámaras** (167.1).",
+   "No. El referéndum lo piden una **décima parte** de los miembros, no dos tercios.",
+   "No. Está intercambiado: en el 167.2 el **Senado** aprueba por mayoría **absoluta** y el **Congreso** por **dos tercios**, no al revés.",
+   "No. Dos tercios es el procedimiento agravado (168)."
+  ],
+  "truco": "En el 167.2 el Senado va con mayoría **absoluta** y el Congreso con **dos tercios**. Si la opción los intercambia, es falsa.",
+  "profe": ""
+ },
+ "ce-068": {
+  "j": [
+   "No. El artículo 7 está en el **Título Preliminar**: sí se aplica el 168.",
+   "No. El artículo 21 está en la **Sección 1.ª del Capítulo II del Título I**: sí se aplica el 168.",
+   "No. El artículo 62 está en el **Título II (la Corona)**: sí se aplica el 168.",
+   "Es esta (la pregunta es «NO es de aplicación»). El artículo 98 está en el **Título IV (el Gobierno)**: se reforma por el procedimiento ordinario (167)."
+  ],
+  "truco": "Pregunta en negativo: busca el artículo que **no** está en las tres zonas blindadas. Gobierno (Título IV) = ordinario.",
+  "profe": "Hizo ejercicios así: funciones del Presidente del Gobierno, vía ordinaria; funciones del Rey y huelga (art. 28), vía agravada."
+ },
+ "ce-069": {
+  "j": [
+   "No. Han sido cuatro, no una.",
+   "No. Han sido cuatro, y el 168 nunca se ha usado.",
+   "No. Han sido cuatro, no dos.",
+   "Es esta. **Cuatro veces**, las cuatro por el procedimiento ordinario del **167**."
+  ],
+  "truco": "El 168 **nunca** se ha usado. Cualquier opción que atribuya una reforma al 168 es falsa, diga el número que diga.",
+  "profe": ""
+ },
+ "ce-070": {
+  "j": [
+   "No. No existe iniciativa legislativa popular para reformar la Constitución.",
+   "No. Dos tercios y disolución son del agravado (168). La propiedad no está blindada.",
+   "No. Ratificar tras disolver las Cortes y tres quintos de las dos Cámaras mezclan los dos procedimientos y no aplican aquí.",
+   "Es esta. La propiedad y la herencia (art. 33) se reforman por el procedimiento ordinario, con **referéndum facultativo si lo pide una décima parte de cualquiera de las Cámaras en quince días**."
+  ],
+  "truco": "El artículo 33 está en la **Sección 2.ª**, no en la 1.ª. Propiedad y herencia no están blindadas: se reforman por el procedimiento **ordinario**.",
+  "profe": "Insistió en separar la Sección 1.ª (blindada, arts. 15 a 29) de la Sección 2.ª (no blindada, arts. 30 a 38)."
+ },
+ "ce-153": {
+  "j": [
+   "No. El Congreso solo no basta: hacen falta las dos Cámaras.",
+   "No. Mayoría absoluta del Congreso no es el requisito del 167.",
+   "No. La mayoría absoluta de cada Cámara no es la mayoría exigida.",
+   "Es esta. Los proyectos se aprueban por **tres quintos de cada una de las Cámaras** (167.1)."
+  ],
+  "truco": "**167 (ordinaria): 3/5 y 3/5**; si no hay acuerdo, comisión paritaria y, en última instancia, mayoría absoluta del Senado y 2/3 del Congreso. **168 (agravada): 2/3, disolución, elecciones, 2/3 otra vez y referéndum obligatorio.**",
+  "profe": ""
+ },
+ "ce-258": {
+  "j": [
+   "No. No existe iniciativa legislativa popular para reformar la Constitución.",
+   "No. Dos tercios y disolución son del agravado (168). La propiedad no está blindada.",
+   "No. Ratificar tras disolver las Cortes y tres quintos de las dos Cámaras mezclan los dos procedimientos y no aplican aquí.",
+   "Es esta. La propiedad y la herencia (art. 33) se reforman por el procedimiento ordinario, con **referéndum facultativo si lo pide una décima parte de cualquiera de las Cámaras en quince días**."
+  ],
+  "truco": "El artículo 33 está en la **Sección 2.ª**, no en la 1.ª. Propiedad y herencia no están blindadas: se reforman por el procedimiento **ordinario**.",
+  "profe": "Insistió en separar la Sección 1.ª (blindada, arts. 15 a 29) de la Sección 2.ª (no blindada, arts. 30 a 38)."
+ }
+}

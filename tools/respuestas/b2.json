@@ -1,0 +1,262 @@
+{
+ "ce-017": {
+  "j": [
+   "Es esta. La libertad de cátedra es el artículo 20.1.c). Está en la Sección 1.ª del Capítulo II (arts. 15 a 29), que es donde el artículo 53.2 da amparo.",
+   "No. El derecho de fundación es el artículo 34, de la Sección 2.ª (arts. 30 a 38). Esa sección vincula y se regula por ley, pero no tiene amparo.",
+   "No. Los conflictos colectivos son el artículo 37.2, también de la Sección 2.ª. Se parece a la huelga (28.2, que sí tiene amparo) y por eso es la trampa favorita.",
+   "No. La libertad de empresa es el artículo 38, el último de la Sección 2.ª. Sin amparo."
+  ],
+  "truco": "La frontera del amparo es el 29. Del 14 al 29 hay amparo (y además la objeción de conciencia, 30.2). Del 30 en adelante, no. Para saber dónde cae un derecho, piensa primero en su número de artículo.",
+  "profe": "El profe lo enseña con el «embudo» del artículo 53: primer cajón del 14 al 38, segundo cajón del 14 al 29 (amparo y preferente y sumario), y el 30.2 es el «díscolo» que solo tiene amparo."
+ },
+ "ce-018": {
+  "j": [
+   "No. El Capítulo I del Título I son los españoles y extranjeros (11 a 13). Ahí no hay procedimiento preferente y sumario.",
+   "No. Este capítulo no tiene secciones: la Sección 2.ª pertenece al Capítulo II, no al I. Opción inventada con palabras reales.",
+   "No. La Sección 2.ª del Capítulo II (arts. 30 a 38) vincula y se regula por ley, pero no tiene procedimiento preferente y sumario.",
+   "Es esta. El artículo 14 y la Sección 1.ª del Capítulo II (arts. 15 a 29) se tutelan ante los tribunales ordinarios por un procedimiento preferente y sumario y, además, tienen amparo."
+  ],
+  "truco": "Capítulo SEGUNDO, Sección PRIMERA (más el artículo 14). Las opciones falsas siempre cambian una de esas dos palabras.",
+  "profe": "El profe pregunta mucho si el 14 queda dentro o fuera de la sección primera. Para la sección, el 14 queda fuera (la sección va del 15 al 29), pero para el artículo 53.2 el 14 se nombra expresamente y sí tiene preferente y sumario y amparo."
+ },
+ "ce-020": {
+  "j": [
+   "No. La protección de la salud es el artículo 43, un principio rector del Capítulo III. No se regula «solo por ley» según el 53.1, sino que informa la legislación (53.3).",
+   "No. La vivienda digna es el artículo 47, también del Capítulo III. Son principios rectores.",
+   "No. El acceso a la cultura es el artículo 44, otro principio rector.",
+   "Es esta. La negociación colectiva laboral es el artículo 37.1, de la Sección 2.ª del Capítulo II. El 53.1 dice que los derechos del Capítulo II solo pueden regularse por ley, respetando su contenido esencial."
+  ],
+  "truco": "El 53.1 es del Capítulo II entero (arts. 14 a 38): vincula, solo por ley y recurso de inconstitucionalidad. Los de salud (43), cultura (44) y vivienda (47) son del Capítulo III. Recurso: «el 43, licor 43, y la salud».",
+  "profe": "El profe lo da con trucos: «salud, artículo 43, como el licor 43», y «vivienda digna, artículo 47, este está muy de moda». Y recuerda que todo lo del 14 al 38 viene en «pack»: vincula, ley y recurso de inconstitucionalidad."
+ },
+ "ce-021": {
+  "j": [
+   "Es esta. La participación en los asuntos públicos es el artículo 23, de la Sección 1.ª (15 a 29), y por tanto tiene recurso de amparo.",
+   "No. La propiedad privada y la herencia son el artículo 33, de la Sección 2.ª. Vincula y se regula por ley, pero sin amparo.",
+   "No. El trabajo es el artículo 35, de la Sección 2.ª, sin amparo.",
+   "No. La negociación colectiva es el 37.1, Sección 2.ª, sin amparo."
+  ],
+  "truco": "Si el derecho es del 15 al 29, amparo. Participación política = art. 23 = amparo. La propiedad (33), el trabajo (35) y la negociación (37) están pasado el 29.",
+  "profe": "«para que sea amparo, ¿qué articulado tiene que ser? Del 14 al 29, más el 30.2»."
+ },
+ "ce-025": {
+  "j": [
+   "No. El trabajo es el artículo 35, de la Sección 2.ª (30 a 38), sin amparo.",
+   "Es esta. La reunión es el artículo 21, de la Sección 1.ª (15 a 29), así que sí tiene amparo.",
+   "No. La protección de la familia es el artículo 39, del Capítulo III (principios rectores). No tiene amparo.",
+   "No. La salud es el artículo 43, también principio rector."
+  ],
+  "truco": "Reunión (21) está dentro del 15-29: amparo. Familia (39) y salud (43) están en el Capítulo III: nunca amparo. El trabajo (35) cae en la Sección 2.ª: tampoco.",
+  "profe": "El profe dice del artículo 21: te puedes reunir pacíficamente y sin armas, sin pedir autorización, y solo hay que comunicarlo en lugares de tránsito público y manifestaciones."
+ },
+ "ce-028": {
+  "j": [
+   "No. La propiedad y la herencia son el artículo 33, de la Sección 2.ª. Sin amparo.",
+   "No. El matrimonio es el artículo 32, de la Sección 2.ª. Sin amparo.",
+   "No. El trabajo es el artículo 35, Sección 2.ª. Sin amparo.",
+   "Es esta. El derecho de huelga es el artículo 28.2, que está en la Sección 1.ª y por eso tiene amparo. La libertad sindical, el 28.1, también."
+  ],
+  "truco": "HUELGA = 28.2 (Sección 1.ª, con amparo). Conflicto colectivo = 37.2 (Sección 2.ª, sin amparo). Casi son lo mismo y están en secciones distintas: es la trampa favorita del examen.",
+  "profe": "El profe lo repite: en la huelga hay que mantener los servicios esenciales, y la huelga (28.2) se suspende en excepción y en sitio. «No confundir el 28 con el 37.»"
+ },
+ "ce-029": {
+  "j": [
+   "No. El amparo es solo para el artículo 14, la Sección 1.ª y la objeción de conciencia. La vivienda (47) es un principio rector y no llega.",
+   "No. Casi acierta, pero cambia una palabra clave: el 53.3 habla de «las leyes que los desarrollen», no de una ley orgánica. Y recuerda que ley orgánica solo se exige para los artículos 15 a 29.",
+   "No. Vincular a todos los poderes públicos es la garantía del Capítulo II (53.1). Los principios rectores no vinculan así: informan.",
+   "Es esta. El 53.3 dice que el reconocimiento, el respeto y la protección de los principios rectores (Capítulo III) **informarán** la legislación positiva, la práctica judicial y la actuación de los poderes públicos. Solo pueden alegarse ante la jurisdicción ordinaria según lo que digan las leyes."
+  ],
+  "truco": "Escalera de garantías: Capítulo II (14-38) = vincula, ley, inconstitucionalidad. Sección 1.ª (14-29) = preferente y sumario y amparo. Capítulo III (39-52) = solo informan y se alegan ante la jurisdicción ordinaria.",
+  "profe": "Lo que dice el profe de los principios rectores: «nada de eso: van a informar sobre la legislación positiva, la práctica judicial y la actuación de los poderes públicos, y solo se pueden alegar ante la jurisdicción ordinaria»."
+ },
+ "ce-030": {
+  "j": [
+   "No. Si quedamos en la Sección 1.ª nos quedamos cortos: eso es solo para la garantía más fuerte (preferente, sumario y amparo). El 53.1 abarca todo el Capítulo II.",
+   "Es esta. El 53.1 dice que los derechos y libertades del Capítulo II (arts. 14 a 38) vinculan a todos los poderes públicos y que solo por ley, respetando su contenido esencial, puede regularse su ejercicio.",
+   "No. El Capítulo III son los principios rectores (39 a 52). Para ellos rige el 53.3, no el 53.1.",
+   "No. El Título I entero es demasiado: incluye el Capítulo III, que no se rige por esta garantía."
+  ],
+  "truco": "53.1 = el CAPÍTULO entero. 53.2 = la SECCIÓN primera. Cuanto más fuerte es la garantía, más pequeño es el grupo protegido.",
+  "profe": "El profe lo llama el embudo: «todo lo que vaya entre el 14 y el 38 vincula, se regula por ley y admite recurso de inconstitucionalidad. Esas tres cosas van en pack»."
+ },
+ "ce-032": {
+  "j": [
+   "No. El matrimonio es el artículo 32, Sección 2.ª. Sin preferente y sumario.",
+   "Es esta. El derecho de petición es el artículo 29, el último de la Sección 1.ª, así que tiene procedimiento preferente y sumario (y amparo).",
+   "No. La negociación colectiva es el 37.1, Sección 2.ª, sin preferente y sumario.",
+   "No. La propiedad privada y la herencia son el artículo 33, Sección 2.ª. Sin preferente y sumario."
+  ],
+  "truco": "El 29 es el último artículo con preferente y sumario. El derecho de petición cierra la Sección 1.ª. Después, todo lo demás (matrimonio, propiedad, trabajo) se queda fuera.",
+  "profe": "El derecho de petición puede ejercerse individual y colectivamente, siempre por escrito, y los militares solo individualmente."
+ },
+ "ce-037": {
+  "j": [
+   "No. La tutela preferente y sumaria es solo del artículo 14 y de la Sección 1.ª (15 a 29). El 30 es la primera pieza de la Sección 2.ª.",
+   "No. Informar la legislación es la garantía de los principios rectores (53.3), no la de los derechos del artículo 30.",
+   "Ojo, parece buena pero no lo es. El amparo solo alcanza al apartado 30.2 (la objeción de conciencia), no al artículo 30 entero. La pregunta es sobre el artículo en general.",
+   "Es esta. El artículo 30 está en el Capítulo II, así que le aplica el 53.1: vincula a los poderes públicos y solo por ley, respetando su contenido esencial, puede regularse su ejercicio. El 30.2 tiene además amparo."
+  ],
+  "truco": "Artículo 30 = caso mixto. Como artículo: vincula, por ley. Solo el apartado 30.2 (objeción de conciencia) tiene amparo y aun así NO tiene preferente y sumario. Mira siempre si la pregunta habla del artículo o del apartado.",
+  "profe": "El profe lo llama el «díscolo»: «el 30.2, la objeción de conciencia, cabe recurso de amparo; es la diferencia. En el resto de la Sección 2.ª solo aplica que vinculan y se regulan por ley»."
+ },
+ "ce-039": {
+  "j": [
+   "No. La objeción de conciencia es el 30.2 y solo tiene amparo. No tiene tutela preferente y sumaria.",
+   "Es esta. La libertad sindical es el artículo 28.1, de la Sección 1.ª (15 a 29), así que tiene procedimiento preferente y sumario y amparo.",
+   "No. La propiedad privada es el artículo 33, de la Sección 2.ª. No tiene preferente y sumario.",
+   "No. Solo es correcta la B, así que «todas» es falsa."
+  ],
+  "truco": "Para preferente y sumario: del 14 al 29, y nada más. La objeción de conciencia (30.2) tiene amparo pero NO preferente y sumario. Es el matiz que separa las opciones.",
+  "profe": "El profe lo dice claro: «para que sea preferente y sumario, ¿qué cajón tiene que ser? Del 14 al 29. Y el 30.2 es excepción: tiene amparo, pero no preferente y sumario»."
+ },
+ "ce-043": {
+  "j": [
+   "No. El amparo es para el 14, la Sección 1.ª y el 30.2. La vivienda es el artículo 47, un principio rector, y no llega.",
+   "No. El Defensor del Pueblo protege los derechos del Título I entero (arts. 10 a 55), incluidos los principios rectores. Su ámbito es mucho más amplio que el del amparo.",
+   "Es esta. Según el 53.3, los principios rectores (Capítulo III) solo pueden alegarse ante la jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen.",
+   "No. Los principios rectores no exigen ley orgánica: se desarrollan por leyes ordinarias. La ley orgánica es para los artículos 15 a 29."
+  ],
+  "truco": "El Defensor del Pueblo cubre todo el Título I. El amparo es mucho más estrecho (14 a 29 y 30.2). No confundas el alcance de uno con el del otro.",
+  "profe": "El profe lo explica con el embudo: la vivienda (47) se queda fuera de todo y «lo que le aplica es la jurisdicción ordinaria, de acuerdo con lo que las leyes dispongan»."
+ },
+ "ce-044": {
+  "j": [
+   "No. Esto se parece al estado de sitio, que lo declara el Congreso por mayoría absoluta a propuesta exclusiva del Gobierno. La excepción no la declara el Congreso.",
+   "No. Las Cortes Generales (Congreso más Senado) no declaran ninguno de los tres estados. El Senado no interviene.",
+   "No. «Dando cuenta al Congreso» es el estado de alarma: el Gobierno lo declara y se limita a informar. En la excepción hace falta autorización previa.",
+   "Es esta. En el estado de excepción el Gobierno acuerda el decreto en Consejo de Ministros, pero necesita antes la autorización del Congreso de los Diputados (116.3)."
+  ],
+  "truco": "Tres estados, tres verbos de menos a más: alarma, el Gobierno DA CUENTA; excepción, el Gobierno pide AUTORIZACIÓN previa; sitio, lo DECLARA el Congreso. Ninguno pasa por el Senado.",
+  "profe": "La suspensión de derechos solo es posible en excepción y en sitio; en el estado de alarma no se suspende nada."
+ },
+ "ce-045": {
+  "j": [
+   "Es esta. El derecho de huelga es el 28.2 y está en la lista del 55.1, junto con el 37.2 (conflicto colectivo): se puede suspender en excepción y sitio.",
+   "No. El derecho de petición es el artículo 29 y no está en la lista de suspendibles.",
+   "No. La tutela judicial efectiva es el artículo 24, que nunca se suspende.",
+   "No. La creación de centros docentes es el 27.6. No está en el 55.1."
+  ],
+  "truco": "Los suspendibles, en orden: 17, 18.2 y 18.3, 19, 20.1.a) y d) y 20.5, 21, 28.2 y 37.2. Si no está en esa lista, no se suspende nunca. Y la huelga es el 28.2 (no el 28.1).",
+  "profe": "El profe te hace cantar la canción de los artículos: «los 17 todos, el 18 dos y tres, el 19, el 20.1 a y d y el 20.5, el 21, el 28.2 y el 37.2». Y avisa: «ojo, que no te diga 28.1 ni 37.1»."
+ },
+ "ce-046": {
+  "j": [
+   "No. Quince días es el plazo del estado de alarma.",
+   "No. «15 más 15» es también del estado de alarma.",
+   "Es esta. El estado de excepción dura como máximo **30 días**, prorrogables por otro plazo igual (116.3).",
+   "No. Diez días no es plazo de ninguno de los tres estados."
+  ],
+  "truco": "Alarma 15 + prórroga (autoriza el Congreso). Excepción 30 + 30. Sitio, sin plazo fijado en la Constitución: lo determina el Congreso.",
+  "profe": ""
+ },
+ "ce-047": {
+  "j": [
+   "No. Ni el Presidente del Gobierno por real decreto ni «dando cuenta a las Cortes». Es el Congreso el que declara el sitio.",
+   "No. Esto es lo que ocurre en el estado de excepción, y con el Congreso solo, no con las Cortes.",
+   "No. «Previa autorización del Congreso» es la fórmula del estado de excepción.",
+   "Es esta. El estado de sitio lo declara el Congreso de los Diputados por mayoría absoluta, a propuesta exclusiva del Gobierno (116.4)."
+  ],
+  "truco": "Si en una opción el que declara es el Congreso por mayoría absoluta, es el sitio. Los otros dos estados los declara el Gobierno.",
+  "profe": "El profe recuerda que, de los tres estados, solo excepción y sitio permiten suspender derechos, y que el 17.3 (asistencia al detenido) es la excepción que solo se puede suspender en el sitio."
+ },
+ "ce-048": {
+  "j": [
+   "No. En la alarma no declara el Congreso: la declara el Gobierno. El Congreso solo interviene para la prórroga.",
+   "Es esta. El estado de alarma lo declara el Gobierno mediante decreto acordado en Consejo de Ministros, por un máximo de 15 días, dando cuenta al Congreso. Para prorrogarlo sí hace falta la autorización del Congreso.",
+   "No. La mayoría simple del Congreso no declara la alarma. La declara el Gobierno.",
+   "No. El Senado no interviene en ninguno de los estados del artículo 116."
+  ],
+  "truco": "En la ALARMA el Congreso no autoriza la declaración, solo la PRÓRROGA. Esa es la diferencia con la excepción, donde la autorización es previa. 15 días y adiós.",
+  "profe": "Lo que dice el profe: en el estado de alarma no se pueden suspender derechos; solo en excepción y en sitio."
+ },
+ "ce-049": {
+  "j": [
+   "No. El sitio no tiene plazo máximo en la Constitución. Los 30 días son de la excepción.",
+   "Es esta. El estado de sitio lo declara el Congreso por mayoría absoluta, y solo a propuesta exclusiva del Gobierno (116.4).",
+   "No. Esto es el estado de excepción: decreto del Gobierno con autorización previa del Congreso.",
+   "No. Esto parece la alarma. En el sitio decide el Congreso y no tiene plazo de 15 días."
+  ],
+  "truco": "El sitio es el único de los tres SIN plazo máximo en la Constitución, y el único que declara el Congreso. Si una opción le pone días, es falsa.",
+  "profe": "En el repaso de la suspensión, el profe recalca la excepción del 17.3: la asistencia de abogado al detenido solo se puede suspender en el estado de sitio."
+ },
+ "ce-050": {
+  "j": [
+   "Es esta. La inviolabilidad del domicilio es el artículo 18.2, que sí se puede suspender en excepción y en sitio (y, individualmente, en casos de bandas armadas o terrorismo).",
+   "No. El 20.1.b) es la producción y creación literaria, artística, científica y técnica. De la libertad de expresión solo se suspenden el 20.1.a), el 20.1.d) y el 20.5.",
+   "No. El derecho de asociación (artículo 22) no está en la lista del 55.1.",
+   "No. La educación (artículo 27) no se suspende nunca."
+  ],
+  "truco": "Del 18 solo se suspenden el 18.2 y el 18.3 (domicilio y comunicaciones). Del 20, solo 20.1.a), 20.1.d) y 20.5. Si te dicen 18.1, 18.4 o 20.1.b o c, no se suspenden.",
+  "profe": "El profe te va diciendo apartado por apartado qué se puede suspender y qué no. En el 18: «el 18.1 honor, intimidad, no; el 18.2 domicilio y el 18.3 comunicaciones, sí; el 18.4 informática, no»."
+ },
+ "ce-051": {
+  "j": [
+   "No. En alarma no se suspende ningún derecho: solo en excepción y sitio. Falla la parte final.",
+   "No. El 19 sí se puede suspender, pero no en alarma. Solo en excepción y sitio.",
+   "Es esta. El 55.1 permite suspender el artículo 17 (salvo el apartado 3) cuando se declare la excepción o el sitio. El 17.3 (asistencia de abogado y derecho a no declarar) no se puede suspender en excepción.",
+   "No. El 16 (libertad ideológica, religiosa y de culto) no se suspende nunca."
+  ],
+  "truco": "Dos filtros: ¿qué estado? Solo excepción y sitio, jamás alarma. ¿Qué artículo? Solo 17, 18.2, 18.3, 19, 20.1.a), 20.1.d), 20.5, 21, 28.2 y 37.2. Y el 17.3 solo en sitio.",
+  "profe": "Lo dice el profe sin rodeos: «¿en alarma se puede suspender? No. Únicamente en excepción y en sitio. Y todo el 17 se puede suspender, salvo el 17.3, que únicamente se puede suspender en sitio»."
+ },
+ "ce-052": {
+  "j": [
+   "No. La libertad de expresión no se suspende individualmente. La suspensión individual solo toca tres cosas.",
+   "No. El derecho al honor (18.1) no se suspende nunca.",
+   "No. La libertad de residencia (19) solo se suspende con la suspensión general (excepción y sitio), no individualmente.",
+   "Es esta. El 55.2 permite suspender individualmente, y solo para bandas armadas o elementos terroristas, el plazo máximo de detención (17.2), la inviolabilidad del domicilio (18.2) y el secreto de las comunicaciones (18.3)."
+  ],
+  "truco": "El 55.2 es una lista cortísima: 17.2 + 18.2 + 18.3. Se necesita ley orgánica, intervención judicial y control parlamentario. Y si se abusa, hay responsabilidad penal.",
+  "profe": "El profe lo explica así: «suspensión individual, únicamente por ley orgánica; tres cosas, 17.2, 18.2 y 18.3, cuando hablamos de bandas armadas y elementos terroristas, con intervención judicial y control parlamentario»."
+ },
+ "ce-053": {
+  "j": [
+   "No. La asistencia de abogado al detenido es el 17.3, y justo es la excepción de la regla: en estado de excepción NO se puede suspender, solo en sitio.",
+   "No. La intimidad personal es el 18.1, que no se suspende nunca. Se suspenden el 18.2 y el 18.3.",
+   "Es esta. La huelga es el 28.2, que sí se suspende en excepción y en sitio.",
+   "No. El derecho de asociación (22) no está en la lista de suspendibles."
+  ],
+  "truco": "Ojo con la letra pequeña del 55.1: el 17.3 se exceptúa «para el supuesto de declaración de estado de excepción». En estado de SITIO sí puede suspenderse.",
+  "profe": "«¿se puede suspender en excepción? No, solamente en sitio. Esta es la excepción, eso te lo tienes que saber»."
+ },
+ "ce-054": {
+  "j": [
+   "No. El sitio no lo declara el Presidente del Gobierno ni por real decreto, ni con autorización de las Cortes.",
+   "No. Esa fórmula se parece al estado de excepción, y además habla de «Cortes Generales», cuando el Senado no interviene.",
+   "No. «Previa autorización del Congreso» es la excepción. El sitio lo declara directamente el Congreso.",
+   "Es esta. El estado de sitio lo declara el Congreso de los Diputados por mayoría absoluta, a propuesta exclusiva del Gobierno."
+  ],
+  "truco": "Ninguno de los tres estados pasa por el Senado. Si una opción dice «Cortes Generales» en lugar de «Congreso de los Diputados», sospecha.",
+  "profe": "El profe lo conecta con la suspensión de derechos: solo en excepción y en sitio se pueden suspender derechos; en alarma, no."
+ },
+ "ce-056": {
+  "j": [
+   "No. El 19 (residencia y circulación) está en la lista de derechos que se pueden suspender en excepción y en sitio.",
+   "No. La suspensión individual (55.2) solo afecta al plazo de detención, la inviolabilidad del domicilio y el secreto de las comunicaciones, no a la circulación.",
+   "No. El artículo 19 dice justo lo contrario: este derecho no podrá ser limitado por motivos políticos o ideológicos.",
+   "Es esta. El derecho a circular libremente (19) puede suspenderse cuando se declare el estado de excepción o de sitio."
+  ],
+  "truco": "El 19 se suspende en excepción y en sitio, pero la Constitución no permite limitarlo por motivos políticos o ideológicos. Dos reglas distintas: suspensión (55.1) y limitación (19).",
+  "profe": "El profe: «Pero ¿lo puedo suspender en excepción y en sitio? Sí, se suspende en excepción y en sitio»."
+ },
+ "ce-057": {
+  "j": [
+   "No. La inviolabilidad del domicilio (18.2) sí puede suspenderse en excepción.",
+   "Es esta. Es el derecho del 17.3: ser informado de los derechos y de las razones de la detención, no ser obligado a declarar y tener asistencia de abogado. Es la excepción del 55.1: no se suspende en excepción, solo en sitio.",
+   "No. Comunicar o recibir información veraz es el 20.1.d), que sí se suspende en excepción y sitio.",
+   "No. El plazo máximo de detención, 72 horas, es el 17.2, que sí se suspende."
+  ],
+  "truco": "En todo el 17 es suspendible, menos el 17.3 en excepción. Pregunta típica: «¿qué NO se suspende en excepción?». Respuesta: la información de derechos y la asistencia de abogado al detenido.",
+  "profe": "El profe lo marca: «la información de tus derechos, que no te pueden obligar a declarar y la asistencia del abogado: ¿se puede suspender en excepción? No, solamente en sitio. Esta es la excepción»."
+ },
+ "ce-189": {
+  "j": [
+   "No. El Presidente no declara por real decreto, ni «las Cortes Generales» autorizan. El Senado no interviene.",
+   "No. Pide la autorización de las «Cortes Generales», y ahí falla: la autorización es del Congreso.",
+   "Es esta. El estado de excepción lo declara el Gobierno mediante decreto acordado en Consejo de Ministros, previa autorización del Congreso de los Diputados.",
+   "No. Esto es el estado de sitio, que declara el Congreso por mayoría absoluta."
+  ],
+  "truco": "Los tres estados en escalera: alarma, el Gobierno y da cuenta (15 días); excepción, el Gobierno con autorización previa del Congreso (30 + 30 días); sitio, lo declara el Congreso por mayoría absoluta.",
+  "profe": "Se repite que solo excepción y sitio permiten suspender derechos, y que la excepción del 17.3 solo se suspende en sitio."
+ }
+}

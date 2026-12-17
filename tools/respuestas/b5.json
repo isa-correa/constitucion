@@ -1,0 +1,232 @@
+{
+ "ce-107": {
+  "j": [
+   "No. El Ministerio Fiscal **no** puede interponer el recurso de inconstitucionalidad. Solo está legitimado para el amparo.",
+   "No. El recurso de inconstitucionalidad es contra **leyes y disposiciones normativas con fuerza de ley**. Los reglamentos no llegan al Tribunal Constitucional: se impugnan ante los jueces ordinarios.",
+   "Es esta. El **Defensor del Pueblo** está legitimado para el recurso de inconstitucionalidad (art. 162.1.a), y también para el amparo.",
+   "No. El plazo no es «en cualquier momento»: son **tres meses** desde la publicación de la norma."
+  ],
+  "truco": "Dos listas en el 162.1: la de la letra a) (inconstitucionalidad, solo cargos e instituciones: Presidente del Gobierno, Defensor, 50 diputados, 50 senadores, ejecutivos y asambleas autonómicas) y la de la letra b) (amparo: quien tenga interés legítimo, Defensor y Fiscal). El **Fiscal solo** está en la b).",
+  "profe": "Repasó los legitimados y el plazo: tres meses desde la publicación. Y lo remarcó: el Ministerio Fiscal no puede en inconstitucionalidad."
+ },
+ "ce-108": {
+  "j": [
+   "No. El Presidente del Gobierno puede interponer el recurso de inconstitucionalidad, pero **no** el de amparo.",
+   "No. Los 50 diputados y 50 senadores solo están legitimados para el recurso de inconstitucionalidad, no para el amparo.",
+   "Es esta. El **Defensor del Pueblo** es el único legitimado para **los dos** recursos (162.1.a y 162.1.b).",
+   "No. Esa es la legitimación del amparo: toda persona natural o jurídica con interés legítimo. En inconstitucionalidad no vale."
+  ],
+  "truco": "El Defensor del Pueblo es la **bisagra**: inconstitucionalidad **y** amparo. El Ministerio Fiscal, solo amparo. El Presidente del Gobierno y los parlamentarios, solo inconstitucionalidad.",
+  "profe": "Lo trató como pregunta de examen: el Defensor es el que sirve para los dos recursos."
+ },
+ "ce-109": {
+  "j": [
+   "No. No son diez miembros, son **doce**. Y las Cámaras no proponen tres, sino cuatro cada una.",
+   "No. La mayoría que se exige a las Cámaras no es de dos tercios, es de **tres quintos**.",
+   "No. La mayoría no es de tres cuartos, es de **tres quintos**. Lo de «tres cuartos» es el señuelo.",
+   "Es esta. **12 magistrados** nombrados por el Rey: **4 a propuesta del Congreso** y **4 del Senado** (tres quintos cada uno), **2 del Gobierno** y **2 del CGPJ** (159.1)."
+  ],
+  "truco": "12 = 4 + 4 + 2 + 2: Congreso, Senado, Gobierno, CGPJ. Las Cámaras proponen por **tres quintos**. Para acordarte: los que mandan más, mandan cuatro; los otros dos, dos.",
+  "profe": "Lo dio como el reparto 4, 4, 2, 2, nombrados todos por el Rey."
+ },
+ "ce-110": {
+  "j": [
+   "No. Las sentencias que estiman un derecho subjetivo no tienen efectos frente a todos: eso es de las sentencias en recursos de inconstitucionalidad (efectos **erga omnes**). Mezcla dos cosas distintas.",
+   "No. Contra las sentencias del Tribunal Constitucional **no cabe recurso alguno** (164.1).",
+   "Es esta. Las sentencias se publican en el **BOE con los votos particulares**, si los hubiere (164.1).",
+   "Ojo. Esta frase también está casi literal en el 164.1 («a partir del día siguiente de su publicación»), pero la respuesta oficial de esta pregunta es la c), la que empieza el artículo. Si en un examen aparecen las dos, elige la que sea más literal con el enunciado."
+  ],
+  "truco": "El 164.1 dice tres cosas: se **publican en el BOE con votos particulares**, valen como **cosa juzgada** desde el día siguiente y **no hay recurso**. Cada opción coge una y la distorsiona.",
+  "profe": ""
+ },
+ "ce-111": {
+  "j": [
+   "No. Las incompatibilidades de los parlamentarios no son la remisión final del artículo.",
+   "No. Las del Gobierno tampoco son la remisión del artículo.",
+   "No. El Tribunal de Cuentas no aparece en el artículo.",
+   "Es esta. Después de enumerar las incompatibilidades propias, el artículo 159.4 dice que, en lo demás, tendrán **las propias de los miembros del Poder Judicial**."
+  ],
+  "truco": "El 159.4 hace dos cosas: primero enumera las propias (mandato representativo, cargos políticos o administrativos, dirección en partidos y sindicatos, carrera judicial y fiscal, actividad profesional o mercantil) y luego cierra con la remisión al **Poder Judicial**.",
+  "profe": ""
+ },
+ "ce-112": {
+  "j": [
+   "Es esta. Los magistrados los nombra **el Rey**, a propuesta de las **Cámaras, del Gobierno y del Consejo General del Poder Judicial**.",
+   "No. No los nombra el Presidente del Congreso. Es el Rey, y la mayoría de tres quintos es de las Cámaras al proponer.",
+   "No. La Comisión Mixta Congreso-Senado no interviene y el Presidente del Tribunal Supremo tampoco propone.",
+   "No. No hay propuesta conjunta del Presidente del Gobierno y del Tribunal Supremo. Los proponentes son las Cámaras, el Gobierno y el CGPJ."
+  ],
+  "truco": "Siempre nombra el **Rey**, pero proponen cuatro: **Congreso, Senado, Gobierno y CGPJ**. El Tribunal Supremo no propone.",
+  "profe": ""
+ },
+ "ce-113": {
+  "j": [
+   "Es esta. El 161.1.c) dice que el Tribunal es competente para los **conflictos de competencia entre el Estado y las Comunidades Autónomas o de estas entre sí**.",
+   "No. El recurso de inconstitucionalidad es contra leyes y disposiciones con **fuerza de ley**, no contra reglamentos.",
+   "No. El recurso de casación es del Tribunal Supremo, no del Tribunal Constitucional.",
+   "No. Las demás materias son las que le atribuyan **la Constitución o las leyes orgánicas**, no cualquier ley ni las autonómicas."
+  ],
+  "truco": "Las cuatro letras del 161.1: **a)** inconstitucionalidad · **b)** amparo · **c)** conflictos de competencia · **d)** demás materias (Constitución y leyes orgánicas). La cuestión de inconstitucionalidad NO está aquí: es el artículo 163.",
+  "profe": "Repasó las competencias del Tribunal una por una: inconstitucionalidad, amparo, conflictos y las demás que le dé la ley orgánica."
+ },
+ "ce-114": {
+  "j": [
+   "No. No son cuatro años ni mitades. El mandato es de **nueve**.",
+   "No. Tres años no es el mandato de los magistrados, y la renovación no es por mitades.",
+   "No. Seis años no es el mandato, ni se renueva por mitades cada dos.",
+   "Es esta. Nueve años y renovación **por terceras partes cada tres** (159.3)."
+  ],
+  "truco": "**9 años, tercios cada 3**: nueve entre tres es tres. Las opciones falsas casi siempre dicen «por mitades».",
+  "profe": "Lo dio así: nueve años y renovación por tercios cada tres años."
+ },
+ "ce-115": {
+  "j": [
+   "No. No los juzga el propio Tribunal Constitucional.",
+   "Es esta. La responsabilidad criminal solo es exigible ante la **Sala de lo Penal del Tribunal Supremo**.",
+   "No. Las Cortes Generales no juzgan penalmente a los magistrados.",
+   "No. La Sala de lo Militar no es la competente. Es la de lo Penal."
+  ],
+  "truco": "Mismo aforamiento que el Defensor del Pueblo y sus Adjuntos: **Sala de lo Penal del Tribunal Supremo**. Un solo dato para dos instituciones.",
+  "profe": "Lo agrupó: Defensor del Pueblo y magistrados del Tribunal Constitucional, ante la Sala de lo Penal del Supremo."
+ },
+ "ce-116": {
+  "j": [
+   "No. El Presidente del Congreso no está en la lista del 162.1.a).",
+   "No. Las entidades locales y sus asociaciones no pueden interponer este recurso.",
+   "Es esta. Los **órganos colegiados ejecutivos de las Comunidades Autónomas** (y sus Asambleas, en su caso) están legitimados (162.1.a).",
+   "No. Son **50** senadores, no 30."
+  ],
+  "truco": "Los números del 162.1.a) son **50 y 50**. Cualquier otra cifra (30, 25, 60) es falsa.",
+  "profe": ""
+ },
+ "ce-117": {
+  "j": [
+   "No. La condición de magistrado es incompatible con todo mandato representativo, y senador es un mandato representativo.",
+   "Es esta. Ejercen su función con **imparcialidad y dignidad** inherentes a la misma.",
+   "No. Son **inviolables**: no pueden ser perseguidos por las opiniones expresadas en el ejercicio de sus funciones.",
+   "No. El cese por incompatibilidad sobrevenida lo decide el **Pleno**, no el Presidente."
+  ],
+  "truco": "El Presidente solo decreta el cese en tres casos: **renuncia, expiración del plazo y fallecimiento**. Todo lo demás lo decide el Pleno.",
+  "profe": "Recordó que los magistrados son independientes e inamovibles, y que solo se les suspende por el Pleno."
+ },
+ "ce-118": {
+  "j": [
+   "No. Esa es la lista del recurso de inconstitucionalidad. Para el control previo de tratados solo están legitimados el Gobierno y las Cámaras.",
+   "Es esta. Pueden requerir al Tribunal **el Gobierno o cualquiera de las Cámaras**.",
+   "No. El Presidente del Gobierno solo, o con el del Congreso, no es el esquema.",
+   "No. No son los Presidentes, sino el Gobierno o cualquiera de las Cámaras."
+  ],
+  "truco": "Es el **único control previo** que queda: solo para tratados, y solo lo piden el **Gobierno o una Cámara**.",
+  "profe": "Lo señaló como la declaración sobre tratados: la pide el Gobierno o cualquiera de las Cámaras."
+ },
+ "ce-119": {
+  "j": [
+   "Es esta (la pregunta es «NO serán susceptibles»). Los **reglamentos** estatales y autonómicos no pasan por el Tribunal Constitucional: van a los jueces contencioso-administrativos.",
+   "No. Los reglamentos de las Asambleas de las Comunidades Autónomas **sí** se pueden recurrir.",
+   "No. Los reglamentos de las Cámaras y de las Cortes Generales **sí** se pueden recurrir.",
+   "No. Los Estatutos de Autonomía y las leyes orgánicas **sí** se pueden recurrir."
+  ],
+  "truco": "Sí se recurren: estatutos, leyes (orgánicas y ordinarias), normas con fuerza de ley, tratados y **reglamentos de las Cámaras, Cortes y asambleas autonómicas**. Los reglamentos del Gobierno, no.",
+  "profe": "Los reglamentos solo entran si son los de las Cámaras, de las Cortes o de las asambleas autonómicas."
+ },
+ "ce-120": {
+  "j": [
+   "No. Las Asambleas de las Comunidades Autónomas **sí** están legitimadas.",
+   "No. El Presidente del Gobierno **sí** está legitimado.",
+   "No. El Defensor del Pueblo **sí** está legitimado.",
+   "Es esta (la pregunta es «NO está legitimado»). El **Ministerio Fiscal** no puede interponer recurso de inconstitucionalidad, solo amparo."
+  ],
+  "truco": "Pregunta en negativo: busca al que no está. El que falta en el 162.1.a) es siempre el **Fiscal**. Aparece en el 162.1.b), el amparo.",
+  "profe": "Insistió en que el Fiscal no puede interponer inconstitucionalidad."
+ },
+ "ce-121": {
+  "j": [
+   "No. Los reglamentos del Estado no llegan al Tribunal Constitucional. Solo las normas **con rango de ley**.",
+   "Es esta. Dan lugar a conflicto en defensa de la autonomía local **las normas del Estado con rango de ley y las disposiciones con rango de ley de las Comunidades Autónomas**.",
+   "No. Los reglamentos autonómicos no. Solo normas con rango de ley.",
+   "No. Los reglamentos, ni estatales ni autonómicos, dan lugar a este conflicto."
+  ],
+  "truco": "Solo normas con **rango de ley**. Frente a un reglamento el ente local va a la jurisdicción contencioso-administrativa, no al Tribunal Constitucional.",
+  "profe": ""
+ },
+ "ce-122": {
+  "j": [
+   "No. No es solo el Presidente del Gobierno, sino el Gobierno (como órgano) o cualquiera de las Cámaras.",
+   "Es esta. Puede requerir al Tribunal **el Gobierno o cualquiera de ambas Cámaras**, antes de prestar el consentimiento del Estado.",
+   "No. Los jueces y tribunales no pueden: el control previo de tratados no es una cuestión de inconstitucionalidad.",
+   "No. Los legitimados del recurso de inconstitucionalidad son otra lista. Para tratados, solo Gobierno y Cámaras."
+  ],
+  "truco": "Tratado ya fijado pero sin consentimiento del Estado: **Gobierno o una Cámara**. Es la misma lista de la pregunta anterior.",
+  "profe": "Lo dijo como declaración sobre tratados: antes de ratificar, el Gobierno o cualquiera de las Cámaras."
+ },
+ "ce-123": {
+  "j": [
+   "No. Tres quintos son los de las Cámaras para proponer magistrados, no el quórum del Pleno.",
+   "No. La mitad más uno no es el quórum del Tribunal.",
+   "Es esta. El Pleno adopta acuerdos con **al menos dos tercios** de sus miembros presentes.",
+   "No. Un tercio sería muy poco. El quórum es de dos tercios."
+  ],
+  "truco": "**Dos tercios** para el Pleno y para las Salas. En las Secciones, dos miembros, salvo que haya discrepancia: entonces los tres. Empata el Presidente con voto de calidad.",
+  "profe": "Repasó el quórum de Pleno, Salas y Secciones: dos tercios, y si hay empate decide el voto del Presidente."
+ },
+ "ce-124": {
+  "j": [
+   "No. Contra las sentencias del Tribunal Constitucional **no cabe recurso alguno** (164.1).",
+   "Es esta. El 161.1.c) le da competencia para los **conflictos de competencia entre el Estado y las Comunidades Autónomas o de estas entre sí**.",
+   "No. El órgano jurisdiccional superior en todos los órdenes es el **Tribunal Supremo**, salvo en materia de garantías constitucionales (123).",
+   "No. El Tribunal Constitucional tiene jurisdicción en **todo el territorio español** (161.1). No depende de que lo reconozcan los Estatutos."
+  ],
+  "truco": "Dos ideas a la vez: el Tribunal es **único en su orden y de jurisdicción nacional**, y sus sentencias son **irrecurribles**.",
+  "profe": "Insistió en que es el intérprete supremo de la Constitución, único en su orden, y que sus resoluciones no tienen recurso."
+ },
+ "ce-125": {
+  "j": [
+   "No. «Jueces» no es el título. Los miembros del Tribunal son **magistrados**.",
+   "Es esta. Los doce miembros tienen el título de **Magistrados del Tribunal Constitucional**.",
+   "No. «Jueces Constituyentes» no existe.",
+   "No. «Consejeros Constitucionales» no existe."
+  ],
+  "truco": "Doce miembros, título de **magistrados**. El Presidente se elige entre ellos y se nombra por tres años.",
+  "profe": ""
+ },
+ "ce-126": {
+  "j": [
+   "No. No son seis años, ni se renueva cada dos.",
+   "No. No son seis años, ni se renueva por mitades.",
+   "Es esta. **Nueve años**, renovación **por terceras partes cada tres** (159.3).",
+   "No. Nueve años sí, pero la renovación no es por mitades a mitad del mandato. Es por terceras partes cada tres."
+  ],
+  "truco": "**9 y 3**. Nueve años, tercios cada tres.",
+  "profe": "Lo dio así: nueve años y renovación por tercios cada tres años."
+ },
+ "ce-127": {
+  "j": [
+   "No es la mejor. El Presidente del Gobierno sí está legitimado (162.1.a), pero no es el único: la correcta es «todas».",
+   "No es la mejor. El Defensor del Pueblo también está legitimado, pero hay más: la correcta es «todas».",
+   "No es la mejor. Cincuenta diputados o cincuenta senadores también están legitimados, pero hay más: la correcta es «todas».",
+   "Es esta. **Todas** son correctas: las tres personas o grupos están en la lista del 162.1.a)."
+  ],
+  "truco": "La lista del 162.1.a) tiene cinco sujetos: **Presidente del Gobierno · Defensor del Pueblo · 50 diputados · 50 senadores · órganos colegiados ejecutivos y, en su caso, Asambleas de las Comunidades Autónomas**.",
+  "profe": ""
+ },
+ "ce-128": {
+  "j": [
+   "No es la mejor. Cualquier persona con interés legítimo puede, pero también el Defensor y el Fiscal: la correcta es «todas».",
+   "No es la mejor. El Defensor del Pueblo puede, pero no es el único: la correcta es «todas».",
+   "No es la mejor. El Ministerio Fiscal puede, pero no es el único: la correcta es «todas».",
+   "Es esta. **Todas** son correctas: en el amparo están legitimados la persona con interés legítimo, el Defensor del Pueblo y el Ministerio Fiscal."
+  ],
+  "truco": "Amparo: **persona con interés legítimo + Defensor + Fiscal**. El Fiscal solo entra aquí, no en inconstitucionalidad.",
+  "profe": "Lo dijo así: en el amparo el Ministerio Fiscal sí está legitimado."
+ },
+ "ce-159": {
+  "j": [
+   "No. Son nueve años, no seis.",
+   "Es esta. **Nueve años** y se renuevan **por terceras partes cada tres** (159.3).",
+   "No. No son cuatro años ni mitades.",
+   "No. No son cinco años."
+  ],
+  "truco": "12 miembros · **9 años** · tercios cada **3**. El 5 es del CGPJ y el 15 son los años de ejercicio profesional que se piden.",
+  "profe": "Lo dio así: nueve años y tercios cada tres."
+ }
+}
