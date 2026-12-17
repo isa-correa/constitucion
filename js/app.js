@@ -510,7 +510,7 @@
     var h = "";
     vis.forEach(function (x) {
       var clave = "a-" + x.b.id, abierto = buscando || !!temasAbiertos[clave];
-      var num = ("0" + (parseInt(x.b.id, 10) + 1)).slice(-2);
+      var num = ("0" + (window.APUNTES.indexOf(x.b) + 1)).slice(-2);
       h += '<div class="tema tema-ap"><div class="tema-cab sin-check"><button type="button" class="tema-abrir" data-a="tema-abrir" data-v="' + clave + '" aria-expanded="' + abierto + '" aria-controls="t-' + clave + '"><b class="ap-num" aria-hidden="true">' + num + "</b><span>" + esc(x.b.nombre) + "<small>" + plural(x.n, "apunte", "apuntes") + " · " + esc(x.b.desc) + "</small></span>" + ICONOS.flecha + "</button></div>";
       h += '<div class="tema-dentro" id="t-' + clave + '"' + (abierto ? "" : " hidden") + ">";
       x.grupos.forEach(function (g) {

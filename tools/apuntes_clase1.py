@@ -58,7 +58,7 @@ def main():
         img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
         img.save(os.path.join(salida, eid + "-1.webp"), "WEBP", quality=86, method=6)
         d["ESQUEMAS"][eid] = {"titulo": titulo, "paginas": [{"src": "img/esquemas/%s-1.webp" % eid, "w": img.width, "h": img.height}], "a": arts}
-    d["APUNTES"].append({"id": BLOQUE_ID, "nombre": "Clase de repaso nº 1 · Constitución, Bloque I",
+    d["APUNTES"].insert(0, {"id": BLOQUE_ID, "nombre": "Clase de repaso nº 1 · Constitución, Bloque I",
                          "desc": "Los esquemas de la clase: título preliminar, derechos, Corona, Tribunal Constitucional, Defensor del Pueblo y reforma, con las trampas de test.",
                          "grupos": [{"nombre": g, "ids": ["r1-%02d" % i for i in r]} for g, r in GRUPOS]})
     with open(os.path.join(RAIZ, "data", "esquemas.js"), "w", encoding="utf-8") as f:
