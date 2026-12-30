@@ -96,7 +96,7 @@
    "Es esta. Los **órganos colegiados ejecutivos de las Comunidades Autónomas** (y sus Asambleas, en su caso) están legitimados (162.1.a).",
    "No. Son **50** senadores, no 30."
   ],
-  "truco": "Los números del 162.1.a) son **50 y 50**. Cualquier otra cifra (30, 25, 60) es falsa.",
+  "truco": "Lista del 162.1.a): **Presidente del Gobierno, Defensor del Pueblo, 50 diputados, 50 senadores**, y de las Comunidades sus **órganos colegiados ejecutivos y Asambleas**. Los números son 50 y 50, nunca 30, 25 ni 60. El Fiscal no está aquí: solo aparece en el amparo.",
   "profe": ""
  },
  "ce-117": {
@@ -116,7 +116,7 @@
    "No. El Presidente del Gobierno solo, o con el del Congreso, no es el esquema.",
    "No. No son los Presidentes, sino el Gobierno o cualquiera de las Cámaras."
   ],
-  "truco": "Es el **único control previo** que queda: solo para tratados, y solo lo piden el **Gobierno o una Cámara**.",
+  "truco": "Es el **único control previo** que queda: solo para tratados, antes de que España se obligue. Piensa quién interviene en un tratado: lo negocia el **Gobierno** y lo autorizan las **Cámaras**, así que ellos son quienes pueden dudar de su constitucionalidad. Nadie más lo pide.",
   "profe": "Lo señaló como la declaración sobre tratados: la pide el Gobierno o cualquiera de las Cámaras."
  },
  "ce-119": {
@@ -186,7 +186,7 @@
    "No. «Jueces Constituyentes» no existe.",
    "No. «Consejeros Constitucionales» no existe."
   ],
-  "truco": "Doce miembros, título de **magistrados**. El Presidente se elige entre ellos y se nombra por tres años.",
+  "truco": "**12 = 4 + 4 + 2 + 2**: Congreso 4, Senado 4, Gobierno 2, CGPJ 2. Mnemotecnia: \"cuatro y cuatro, dos y dos\". El título es **magistrados** (no jueces ni consejeros). El Presidente se elige entre ellos y dura tres años.",
   "profe": ""
  },
  "ce-126": {
@@ -196,7 +196,7 @@
    "Es esta. **Nueve años**, renovación **por terceras partes cada tres** (159.3).",
    "No. Nueve años sí, pero la renovación no es por mitades a mitad del mandato. Es por terceras partes cada tres."
   ],
-  "truco": "**9 y 3**. Nueve años, tercios cada tres.",
+  "truco": "**9 y 3**: nueve años de mandato, renovación por tercios cada tres años. Nueve entre tres son tres tandas, así nunca se cambia a todos de golpe. Trampas típicas: \"por mitades\" o \"cada cinco años\". No lo mezcles: Defensor del Pueblo 5 años, Presidente del Tribunal 3 años.",
   "profe": "Lo dio así: nueve años y renovación por tercios cada tres años."
  },
  "ce-127": {
