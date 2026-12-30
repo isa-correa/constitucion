@@ -1,0 +1,218 @@
+{
+ "ce-311": {
+  "j": [
+   "No. Los jueces **administran** la justicia, pero no es de ellos de donde emana.",
+   "No. Las Cortes hacen las leyes, pero no son la fuente de la justicia.",
+   "No. El CGPJ gobierna a los jueces, no es la fuente.",
+   "Es esta. **La justicia emana del pueblo** y se administra **en nombre del Rey** por Jueces y Magistrados (**art. 117.1**)."
+  ],
+  "truco": "Truco: igual que la soberanía (art. 1.2): el **pueblo** es la fuente, y los órganos solo la ejercen o administran en su nombre."
+ },
+ "ce-312": {
+  "j": [
+   "Es esta. \"**De Apelación**\" no existe como Sala del Tribunal Supremo (sí en la Audiencia Nacional).",
+   "No, sí es Sala del TS. La **Tercera**, de lo Contencioso-Administrativo.",
+   "No, sí es Sala del TS. La **Cuarta**, de lo Social.",
+   "No, sí es Sala del TS. La **Quinta**, de lo Militar."
+  ],
+  "truco": "Truco: las cinco Salas del TS, en orden: **Civil, Penal, Contencioso-Administrativo, Social y Militar**. Regla: la de \"Apelación\" es de la Audiencia Nacional."
+ },
+ "ce-313": {
+  "j": [
+   "No. En el TSJ **no** van separadas.",
+   "Es esta. En el TSJ hay **una única Sala de lo Civil y Penal** (**art. 72 LOPJ**), más la de lo Contencioso-Administrativo y la de lo Social.",
+   "No. Hay Sala de lo Penal, pero junto con la Civil.",
+   "No. Ídem."
+  ],
+  "truco": "Truco: en el **Supremo**, Civil y Penal van **separadas**. En el **TSJ**, **juntas** en una sola Sala."
+ },
+ "ce-314": {
+  "j": [
+   "No. El TC no forma parte del Poder Judicial: es un órgano constitucional aparte.",
+   "No. El Consejo de Estado es un órgano consultivo.",
+   "No. El Tribunal de Cuentas es un órgano fiscalizador.",
+   "Es esta. La **Audiencia Nacional** es un órgano judicial (**art. 62 LOPJ**)."
+  ],
+  "truco": "Truco: tres nombres que suenan a poder judicial y no lo son: **TC, Consejo de Estado y Tribunal de Cuentas**. Solo la Audiencia Nacional es judicial."
+ },
+ "ce-315": {
+  "j": [
+   "No. El Presidente del TC no preside el CGPJ.",
+   "Es esta. **El Presidente del Tribunal Supremo** (**art. 122.3**).",
+   "No. El Presidente del Congreso no pertenece al Poder Judicial.",
+   "No. El Presidente del Tribunal de Cuentas tampoco."
+  ],
+  "truco": "Truco: la misma persona ocupa las **dos presidencias más altas** del Poder Judicial: el Supremo (órgano jurisdiccional) y el CGPJ (órgano de gobierno)."
+ },
+ "ce-316": {
+  "j": [
+   "No. La base es la **unidad jurisdiccional** (art. 117.5), no la jerarquía.",
+   "Es esta. Las sentencias se pronuncian **en audiencia pública** (**art. 120.3**).",
+   "No. Las actuaciones son **públicas**, con las excepciones de las leyes de procedimiento.",
+   "No. El procedimiento es **predominantemente oral**, sobre todo en lo criminal."
+  ],
+  "truco": "Truco: art. 120 en tres reglas: **público**, **oral** (sobre todo en lo criminal), **sentencias motivadas y en audiencia pública**."
+ },
+ "ce-317": {
+  "j": [
+   "No. Las \"entidades locales\" no son una división judicial.",
+   "No. Faltan los **partidos**, que son la pieza propia de lo judicial.",
+   "No. Los juzgados no son un nivel territorial.",
+   "Es esta. **Municipios, partidos, provincias y Comunidades Autónomas** (**art. 30 LOPJ**)."
+  ],
+  "truco": "Truco: el **partido judicial** solo existe a efectos judiciales. Si lo ves en la lista, es la buena."
+ },
+ "ce-318": {
+  "j": [
+   "No. Independencia e inamovilidad son de los **jueces**, no del Fiscal.",
+   "No. Inventa \"oportunidad\" y \"unidad jurisdiccional\".",
+   "Es esta. **Unidad de actuación y dependencia jerárquica**, con sujeción a **legalidad e imparcialidad** (**art. 124.2**).",
+   "No. Ídem que la b."
+  ],
+  "truco": "Truco: el Fiscal no es el Juez: el juez es **independiente e inamovible**, el fiscal actúa con **dependencia jerárquica y unidad de actuación**."
+ },
+ "ce-319": {
+  "j": [
+   "No. No existe una \"Audiencia Autonómica\".",
+   "Es esta. **Un Tribunal Superior de Justicia** (**art. 152.1**).",
+   "No. No existe un \"Tribunal Autonómico\".",
+   "No. Las Audiencias Territoriales existían antes."
+  ],
+  "truco": "Truco: el TSJ **culmina** la organización judicial de cada CA, pero no sustituye al Supremo."
+ },
+ "ce-336": {
+  "j": [
+   "No. La CA no la crea: solo es **oída**.",
+   "Es esta. **Al Gobierno**, oídos la CA y el CGPJ, si no cambia la demarcación (**art. 36 LOPJ**).",
+   "No. El CGPJ es **oído**, no decide.",
+   "No. Hace falta ley de las Cortes solo si **se altera** la demarcación."
+  ],
+  "truco": "Truco: sin tocar la demarcación → **Gobierno**. Tocándola → **ley de las Cortes**."
+ },
+ "ce-337": {
+  "j": [
+   "No. Lo social lo llevan los Juzgados de lo Social y el TSJ.",
+   "Es esta. Las Audiencias Provinciales conocen del orden **civil y penal** (**arts. 80 y 82 LOPJ**).",
+   "No. No es el orden social.",
+   "No. El contencioso-administrativo tiene sus propios juzgados."
+  ],
+  "truco": "Truco: **Audiencia Provincial = civil y penal**."
+ },
+ "ce-338": {
+  "j": [
+   "No. No empieza en octubre.",
+   "Es esta. **Del 1 de septiembre al 31 de julio** (**art. 179 LOPJ**).",
+   "No. No es del 2 de enero al 22 de diciembre.",
+   "No. No son los 365 días."
+  ],
+  "truco": "Truco: al año judicial le falta un mes: **agosto**."
+ },
+ "ce-357": {
+  "j": [
+   "No. No depende solo del Fiscal.",
+   "No. El CGPJ no tiene policía judicial.",
+   "Es esta. **Jueces, Tribunales y Ministerio Fiscal** en la **averiguación del delito** (**art. 126**).",
+   "No. No depende del Gobierno en esas funciones."
+  ],
+  "truco": "Truco: dos dependencias compatibles: **orgánica** del Ministerio del Interior, **funcional** de jueces y fiscales cuando investigan."
+ },
+ "ce-360": {
+  "j": [
+   "Es esta. **Unidad jurisdiccional** (**art. 117.5**).",
+   "No. Los jueces **no** dependen jerárquicamente: son independientes.",
+   "No. La movilidad no es base de nada: son **inamovibles**.",
+   "No. No existe ese principio."
+  ],
+  "truco": "Truco: unidad jurisdiccional = **una sola clase de jueces y tribunales** para todos los órdenes."
+ },
+ "ce-361": {
+  "j": [
+   "No. No son \"comarcas\": son **municipios, partidos, provincias y CCAA**.",
+   "Es esta. **La CA será el ámbito del TSJ** (**art. 34 LOPJ**).",
+   "No. El partido está formado por **municipios limítrofes**, no por provincias.",
+   "No. Los Juzgados de Paz no conocen de asuntos militares."
+  ],
+  "truco": "Truco: **partido** = municipios limítrofes. **Provincia** = partidos."
+ },
+ "ce-362": {
+  "j": [
+   "No. Ambos son de **tres quintos**.",
+   "No. No es mayoría simple ni hay veto.",
+   "No. No son dos tercios.",
+   "Es esta. **Mayoría de tres quintos** en ambas Cámaras (**art. 122.3**)."
+  ],
+  "truco": "Truco: **tres quintos** es la mayoría más repetida del Título VI y del IX: vocales del CGPJ y magistrados del TC elegidos por las Cámaras."
+ },
+ "ce-363": {
+  "j": [
+   "Es esta. **Apelación, Penal, Contencioso-Administrativo y Social** (**art. 64.1 LOPJ**).",
+   "No. La Audiencia Nacional **no** tiene Sala de lo Civil.",
+   "No. No tiene Sala de lo Militar.",
+   "No. Ni Civil ni sin Apelación."
+  ],
+  "truco": "Truco: a diferencia del TS (con Civil y Militar), la **Audiencia Nacional no juzga ni civil ni militar**."
+ },
+ "ce-157": {
+  "j": [
+   "Es esta. **Mayoría simple del Congreso** (**art. 112**).",
+   "No. El Senado no interviene.",
+   "No. La mayoría **absoluta** es para la moción de censura.",
+   "No. Ni absoluta ni Senado."
+  ],
+  "truco": "Truco: **confianza → mayoría simple. Censura → mayoría absoluta.** Las dos solo ante el Congreso."
+ },
+ "ce-163": {
+  "j": [
+   "No. Los **Secretarios de Estado** no son del Gobierno.",
+   "No. Mismo error y faltan los Vicepresidentes.",
+   "No. Mismo error de incluir Secretarios de Estado.",
+   "Es esta. **Presidente, Vicepresidentes (en su caso), Ministros y los demás miembros que establezca la ley** (**art. 98.1**)."
+  ],
+  "truco": "Truco: los Secretarios de Estado son órganos superiores de la Administración, no del Gobierno. Es la trampa favorita del 98."
+ },
+ "ce-184": {
+  "j": [
+   "No. Dice \"**eficiencia**\" y es \"**eficacia**\".",
+   "No. Mete eficiencia y eficacia a la vez.",
+   "Es esta. **Eficacia, jerarquía, descentralización, desconcentración y coordinación** (**art. 103.1**).",
+   "No. Mete eficiencia y \"autonomía\", que no están."
+  ],
+  "truco": "Truco: **eficacia**, no eficiencia. **Descentralización y desconcentración** van juntas."
+ },
+ "ce-185": {
+  "j": [
+   "Es esta. Solo **mérito y capacidad** (**art. 103.3**).",
+   "No. \"Objetividad y concurrencia\" no son los principios de acceso.",
+   "No. Mezcla mérito con otros.",
+   "No. Suma de más."
+  ],
+  "truco": "Truco: la CE solo pone **dos**: **mérito y capacidad**. La igualdad viene del art. 23.2."
+ },
+ "ce-198": {
+  "j": [
+   "No. El partido más votado no propone.",
+   "No. Las Mesas no.",
+   "No. El Presidente del Congreso **refrenda**, pero no propone.",
+   "Es esta. **El Rey**, previa consulta con los representantes de los Grupos (**art. 99.1**)."
+  ],
+  "truco": "Truco: el Presidente del Congreso es el \"cartero\", no el remitente. Mayoría **absoluta** en primera votación, **simple** 48 horas después, y a los **dos meses** se disuelve."
+ },
+ "ce-300": {
+  "j": [
+   "No. El Presidente **propone**, no nombra.",
+   "No. El del Congreso no nombra.",
+   "No. Esa comisión no existe.",
+   "Es esta. **El Rey**, a propuesta del Presidente del Gobierno (**art. 100**)."
+  ],
+  "truco": "Truco: igual que el art. 62.e: el **Rey nombra y separa** a los miembros del Gobierno, **a propuesta del Presidente**."
+ },
+ "ce-301": {
+  "j": [
+   "Es esta. **El Rey, a propuesta del Presidente del Gobierno** (**art. 12.2 Ley 50/1997**).",
+   "No. El Congreso no nombra ministros.",
+   "No. Eso está al revés.",
+   "No. Ídem."
+  ],
+  "truco": "Truco: Rey nombra, Presidente propone."
+ }
+}

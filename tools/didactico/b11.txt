@@ -1,0 +1,167 @@
+@ce-311 d
+a: No. Los jueces **administran** la justicia, pero no es de ellos de donde emana.
+b: No. Las Cortes hacen las leyes, pero no son la fuente de la justicia.
+c: No. El CGPJ gobierna a los jueces, no es la fuente.
+d: Es esta. **La justicia emana del pueblo** y se administra **en nombre del Rey** por Jueces y Magistrados (**art. 117.1**).
+! Truco: igual que la soberanía (art. 1.2): el **pueblo** es la fuente, y los órganos solo la ejercen o administran en su nombre.
+
+@ce-312 a
+a: Es esta. "**De Apelación**" no existe como Sala del Tribunal Supremo (sí en la Audiencia Nacional).
+b: No, sí es Sala del TS. La **Tercera**, de lo Contencioso-Administrativo.
+c: No, sí es Sala del TS. La **Cuarta**, de lo Social.
+d: No, sí es Sala del TS. La **Quinta**, de lo Militar.
+! Truco: las cinco Salas del TS, en orden: **Civil, Penal, Contencioso-Administrativo, Social y Militar**. Regla: la de "Apelación" es de la Audiencia Nacional.
+
+@ce-313 b
+a: No. En el TSJ **no** van separadas.
+b: Es esta. En el TSJ hay **una única Sala de lo Civil y Penal** (**art. 72 LOPJ**), más la de lo Contencioso-Administrativo y la de lo Social.
+c: No. Hay Sala de lo Penal, pero junto con la Civil.
+d: No. Ídem.
+! Truco: en el **Supremo**, Civil y Penal van **separadas**. En el **TSJ**, **juntas** en una sola Sala.
+
+@ce-314 d
+a: No. El TC no forma parte del Poder Judicial: es un órgano constitucional aparte.
+b: No. El Consejo de Estado es un órgano consultivo.
+c: No. El Tribunal de Cuentas es un órgano fiscalizador.
+d: Es esta. La **Audiencia Nacional** es un órgano judicial (**art. 62 LOPJ**).
+! Truco: tres nombres que suenan a poder judicial y no lo son: **TC, Consejo de Estado y Tribunal de Cuentas**. Solo la Audiencia Nacional es judicial.
+
+@ce-315 b
+a: No. El Presidente del TC no preside el CGPJ.
+b: Es esta. **El Presidente del Tribunal Supremo** (**art. 122.3**).
+c: No. El Presidente del Congreso no pertenece al Poder Judicial.
+d: No. El Presidente del Tribunal de Cuentas tampoco.
+! Truco: la misma persona ocupa las **dos presidencias más altas** del Poder Judicial: el Supremo (órgano jurisdiccional) y el CGPJ (órgano de gobierno).
+
+@ce-316 b
+a: No. La base es la **unidad jurisdiccional** (art. 117.5), no la jerarquía.
+b: Es esta. Las sentencias se pronuncian **en audiencia pública** (**art. 120.3**).
+c: No. Las actuaciones son **públicas**, con las excepciones de las leyes de procedimiento.
+d: No. El procedimiento es **predominantemente oral**, sobre todo en lo criminal.
+! Truco: art. 120 en tres reglas: **público**, **oral** (sobre todo en lo criminal), **sentencias motivadas y en audiencia pública**.
+
+@ce-317 d
+a: No. Las "entidades locales" no son una división judicial.
+b: No. Faltan los **partidos**, que son la pieza propia de lo judicial.
+c: No. Los juzgados no son un nivel territorial.
+d: Es esta. **Municipios, partidos, provincias y Comunidades Autónomas** (**art. 30 LOPJ**).
+! Truco: el **partido judicial** solo existe a efectos judiciales. Si lo ves en la lista, es la buena.
+
+@ce-318 c
+a: No. Independencia e inamovilidad son de los **jueces**, no del Fiscal.
+b: No. Inventa "oportunidad" y "unidad jurisdiccional".
+c: Es esta. **Unidad de actuación y dependencia jerárquica**, con sujeción a **legalidad e imparcialidad** (**art. 124.2**).
+d: No. Ídem que la b.
+! Truco: el Fiscal no es el Juez: el juez es **independiente e inamovible**, el fiscal actúa con **dependencia jerárquica y unidad de actuación**.
+
+@ce-319 b
+a: No. No existe una "Audiencia Autonómica".
+b: Es esta. **Un Tribunal Superior de Justicia** (**art. 152.1**).
+c: No. No existe un "Tribunal Autonómico".
+d: No. Las Audiencias Territoriales existían antes.
+! Truco: el TSJ **culmina** la organización judicial de cada CA, pero no sustituye al Supremo.
+
+@ce-336 b
+a: No. La CA no la crea: solo es **oída**.
+b: Es esta. **Al Gobierno**, oídos la CA y el CGPJ, si no cambia la demarcación (**art. 36 LOPJ**).
+c: No. El CGPJ es **oído**, no decide.
+d: No. Hace falta ley de las Cortes solo si **se altera** la demarcación.
+! Truco: sin tocar la demarcación → **Gobierno**. Tocándola → **ley de las Cortes**.
+
+@ce-337 b
+a: No. Lo social lo llevan los Juzgados de lo Social y el TSJ.
+b: Es esta. Las Audiencias Provinciales conocen del orden **civil y penal** (**arts. 80 y 82 LOPJ**).
+c: No. No es el orden social.
+d: No. El contencioso-administrativo tiene sus propios juzgados.
+! Truco: **Audiencia Provincial = civil y penal**.
+
+@ce-338 b
+a: No. No empieza en octubre.
+b: Es esta. **Del 1 de septiembre al 31 de julio** (**art. 179 LOPJ**).
+c: No. No es del 2 de enero al 22 de diciembre.
+d: No. No son los 365 días.
+! Truco: al año judicial le falta un mes: **agosto**.
+
+@ce-357 c
+a: No. No depende solo del Fiscal.
+b: No. El CGPJ no tiene policía judicial.
+c: Es esta. **Jueces, Tribunales y Ministerio Fiscal** en la **averiguación del delito** (**art. 126**).
+d: No. No depende del Gobierno en esas funciones.
+! Truco: dos dependencias compatibles: **orgánica** del Ministerio del Interior, **funcional** de jueces y fiscales cuando investigan.
+
+@ce-360 a
+a: Es esta. **Unidad jurisdiccional** (**art. 117.5**).
+b: No. Los jueces **no** dependen jerárquicamente: son independientes.
+c: No. La movilidad no es base de nada: son **inamovibles**.
+d: No. No existe ese principio.
+! Truco: unidad jurisdiccional = **una sola clase de jueces y tribunales** para todos los órdenes.
+
+@ce-361 b
+a: No. No son "comarcas": son **municipios, partidos, provincias y CCAA**.
+b: Es esta. **La CA será el ámbito del TSJ** (**art. 34 LOPJ**).
+c: No. El partido está formado por **municipios limítrofes**, no por provincias.
+d: No. Los Juzgados de Paz no conocen de asuntos militares.
+! Truco: **partido** = municipios limítrofes. **Provincia** = partidos.
+
+@ce-362 d
+a: No. Ambos son de **tres quintos**.
+b: No. No es mayoría simple ni hay veto.
+c: No. No son dos tercios.
+d: Es esta. **Mayoría de tres quintos** en ambas Cámaras (**art. 122.3**).
+! Truco: **tres quintos** es la mayoría más repetida del Título VI y del IX: vocales del CGPJ y magistrados del TC elegidos por las Cámaras.
+
+@ce-363 a
+a: Es esta. **Apelación, Penal, Contencioso-Administrativo y Social** (**art. 64.1 LOPJ**).
+b: No. La Audiencia Nacional **no** tiene Sala de lo Civil.
+c: No. No tiene Sala de lo Militar.
+d: No. Ni Civil ni sin Apelación.
+! Truco: a diferencia del TS (con Civil y Militar), la **Audiencia Nacional no juzga ni civil ni militar**.
+
+@ce-157 a
+a: Es esta. **Mayoría simple del Congreso** (**art. 112**).
+b: No. El Senado no interviene.
+c: No. La mayoría **absoluta** es para la moción de censura.
+d: No. Ni absoluta ni Senado.
+! Truco: **confianza → mayoría simple. Censura → mayoría absoluta.** Las dos solo ante el Congreso.
+
+@ce-163 d
+a: No. Los **Secretarios de Estado** no son del Gobierno.
+b: No. Mismo error y faltan los Vicepresidentes.
+c: No. Mismo error de incluir Secretarios de Estado.
+d: Es esta. **Presidente, Vicepresidentes (en su caso), Ministros y los demás miembros que establezca la ley** (**art. 98.1**).
+! Truco: los Secretarios de Estado son órganos superiores de la Administración, no del Gobierno. Es la trampa favorita del 98.
+
+@ce-184 c
+a: No. Dice "**eficiencia**" y es "**eficacia**".
+b: No. Mete eficiencia y eficacia a la vez.
+c: Es esta. **Eficacia, jerarquía, descentralización, desconcentración y coordinación** (**art. 103.1**).
+d: No. Mete eficiencia y "autonomía", que no están.
+! Truco: **eficacia**, no eficiencia. **Descentralización y desconcentración** van juntas.
+
+@ce-185 a
+a: Es esta. Solo **mérito y capacidad** (**art. 103.3**).
+b: No. "Objetividad y concurrencia" no son los principios de acceso.
+c: No. Mezcla mérito con otros.
+d: No. Suma de más.
+! Truco: la CE solo pone **dos**: **mérito y capacidad**. La igualdad viene del art. 23.2.
+
+@ce-198 d
+a: No. El partido más votado no propone.
+b: No. Las Mesas no.
+c: No. El Presidente del Congreso **refrenda**, pero no propone.
+d: Es esta. **El Rey**, previa consulta con los representantes de los Grupos (**art. 99.1**).
+! Truco: el Presidente del Congreso es el "cartero", no el remitente. Mayoría **absoluta** en primera votación, **simple** 48 horas después, y a los **dos meses** se disuelve.
+
+@ce-300 d
+a: No. El Presidente **propone**, no nombra.
+b: No. El del Congreso no nombra.
+c: No. Esa comisión no existe.
+d: Es esta. **El Rey**, a propuesta del Presidente del Gobierno (**art. 100**).
+! Truco: igual que el art. 62.e: el **Rey nombra y separa** a los miembros del Gobierno, **a propuesta del Presidente**.
+
+@ce-301 a
+a: Es esta. **El Rey, a propuesta del Presidente del Gobierno** (**art. 12.2 Ley 50/1997**).
+b: No. El Congreso no nombra ministros.
+c: No. Eso está al revés.
+d: No. Ídem.
+! Truco: Rey nombra, Presidente propone.

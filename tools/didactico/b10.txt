@@ -1,0 +1,181 @@
+@ce-239 d
+a: No. No hay ningún caso en el que se puedan acumular las dos actas.
+b: No. El Estatuto de Autonomía no puede dar ese permiso: lo prohíbe la Constitución.
+c: No. Tampoco depende de que el Estatuto lo prohíba o no.
+d: Es esta. **No pueden acumular, en ningún caso**, el acta autonómica con la de Diputado al Congreso (**art. 67.1**).
+! Truco: "en ningún caso" es la clave. Si una opción deja la puerta abierta ("solo si", "en todo caso"), es falsa.
+
+@ce-240 b
+a: No. Informar al Congreso y al Senado es lo que se hace con los tratados que **no** necesitan autorización (art. 94.2).
+b: Es esta. Los tratados de carácter **político** requieren **previa autorización de las Cortes** (**art. 94.1.a**).
+c: No. La revisión constitucional previa es del art. 95, cuando el tratado contradice la CE.
+d: No. No hace falta ley orgánica para esto: la ley orgánica es del art. 93.
+! Truco: político, militar, territorio o derechos del Título I, dinero y ley: cinco casos y siempre con **autorización previa de las Cortes**.
+
+@ce-241 b
+a: No. No es en cualquier caso: solo en los **supuestos tasados** del 94.1.
+b: Es esta. Autorización previa de las Cortes, pero **solo en los supuestos previstos en la CE** (**art. 94.1**).
+c: No. Si el tratado es contrario a la CE, lo que hace falta es **revisarla antes** (art. 95.1), no una autorización.
+d: No. Informar al Congreso y al Senado es lo que se hace con **los demás** tratados (art. 94.2).
+! Truco: tratados de lista (94.1) → **autorización**. Los demás (94.2) → solo **informar**.
+
+@ce-242 d
+a: No. Las leyes de bases **no pueden** facultar para dictar normas con carácter retroactivo (art. 83.a).
+b: No. Las leyes de bases **no pueden** autorizar su propia modificación (art. 83.b).
+c: No. La delegación **no puede** ser tácita ni por tiempo indeterminado (art. 82.3).
+d: Es esta. La delegación **se agota por el uso** que el Gobierno haga de ella, publicando la norma (**art. 82.3**).
+! Truco: delegación = **un solo uso**. Se gasta al publicar la norma, y no vale para otra vez.
+
+@ce-243 a
+a: Es esta. Las sesiones conjuntas se rigen por un **Reglamento de las Cortes Generales** aprobado por **mayoría absoluta de cada Cámara** (**art. 72.2**).
+b: No. No son los Reglamentos de cada Cámara.
+c: No. Es mayoría **absoluta**, no simple.
+d: No. Ni Reglamentos respectivos ni mayoría simple.
+! Truco: hay tres reglamentos: el del **Congreso**, el del **Senado** y el de las **Cortes Generales** (solo para sesiones conjuntas), este último por mayoría absoluta de cada Cámara.
+
+@ce-244 c
+a: No. El **Defensor del Pueblo** no tiene iniciativa legislativa. La tienen el Gobierno, el Congreso y el Senado (art. 87.1), las Asambleas de las CCAA (87.2) y el pueblo (87.3).
+b: No. La iniciativa popular no cabe en leyes orgánicas, tributos, asuntos internacionales y prerrogativa de gracia, no en el Título I entero.
+c: Es esta. Se exigen **no menos de 500.000 firmas acreditadas** (**art. 87.3**).
+d: No. Casi es el art. 87.2, pero con una trampa: las Asambleas pueden delegar ante el Congreso un máximo de **tres** miembros, no dos.
+! Truco: **500.000 firmas**, siempre. Y cuatro puertas cerradas a la iniciativa popular: **ley orgánica, tributos, asuntos internacionales e indultos**.
+
+@ce-245 a
+a: Es esta. Las Cámaras reciben peticiones **por escrito** y no se pueden presentar directamente por manifestaciones ciudadanas (**art. 77.1**).
+b: No. Las cuestiones internacionales **no** se pueden delegar en Comisiones.
+c: No. Sesión extraordinaria: mayoría **absoluta**, no simple.
+d: No. Las comisiones de investigación **no vinculan** a los Tribunales (art. 76.1).
+! Truco: comisiones de investigación = sus conclusiones **no vinculan a los Tribunales**, pero pueden comunicarse al Ministerio Fiscal.
+
+@ce-246 b
+a: No. El poder ejecutivo es del **Gobierno**, no de las Cortes.
+b: Es esta. Las Cortes **controlan la acción del Gobierno** (**art. 66.2**).
+c: No. El sufragio es **universal, libre, igual, directo y secreto**. El indirecto es la trampa (art. 68.1).
+d: No. Los Reglamentos los aprueban **las propias Cámaras**, no el Consejo de Ministros (art. 72.1).
+! Truco: Cortes Generales = **legislan, aprueban Presupuestos y controlan al Gobierno** (66.2). El ejecutivo es del Gobierno.
+
+@ce-247 d
+a: No. Las Asambleas de las CCAA no pueden pedirlo.
+b: No. No solo el Congreso, y no hace falta mayoría absoluta.
+c: No. No hace falta mayoría de tres quintos.
+d: Es esta. **El Gobierno o cualquiera de las Cámaras** (**art. 95.2**).
+! Truco: **Gobierno o cualquier Cámara**, sin mayorías especiales. Las CCAA no están.
+
+@ce-248 c
+a: No. Las leyes de contenido económico sí se pueden delegar, salvo los Presupuestos.
+b: No. Modificar leyes ya aprobadas tampoco es un límite.
+c: Es esta. Las **leyes de bases** no se delegan en Comisiones (**art. 75.3**).
+d: No. Imponer obligaciones a los ciudadanos no es un límite del 75.3.
+! Truco: cuatro cosas blindadas: **reforma constitucional, cuestiones internacionales, leyes orgánicas y de bases, Presupuestos**.
+
+@ce-249 a
+a: Es esta. Un tratado contrario a la CE exige **la previa revisión constitucional** (**art. 95.1**).
+b: No. No basta una ley orgánica.
+c: No. El TC no autoriza tratados: solo declara si hay contradicción (95.2).
+d: No. Sí puede celebrarse, pero **después de reformar la Constitución**.
+! Truco: primero se **cambia la CE**, luego se firma el tratado. Al revés no.
+
+@ce-251 c
+a: No. Quince días no.
+b: No. Veinte días no.
+c: Es esta. **Veinticinco días** desde las elecciones (**art. 68.6**).
+d: No. Treinta días es el mínimo de plazo entre el fin del mandato y las elecciones, no la convocatoria.
+! Truco: elecciones entre **30 y 60 días** desde el fin del mandato; Congreso electo convocado en **25 días** desde las elecciones.
+
+@ce-252 a
+a: Es esta. **Diez**: 2 provincias × 4 = **8 electos**, más **1 + 1** (por el millón y medio: un millón completo) = **2 designados**. Total **10**.
+b: No. Sería sumar un designado de más.
+c: No. Se pasa.
+d: No. Se pasa más.
+! Truco: separa los dos grupos del art. 69. **Electos**: 4 por provincia. **Designados por la CCAA**: 1 + 1 por cada millón de habitantes. Suma los dos.
+
+@ce-253 a
+a: Es esta. **Un Senador**. La Gomera es una isla **menor** (**art. 69.3**).
+b: No. Dos es para Ceuta y Melilla.
+c: No. Tres es solo para las islas mayores: Gran Canaria, Mallorca y Tenerife.
+d: No. Cuatro es por provincia.
+! Truco: solo tres islas tienen 3 Senadores. Las demás (La Gomera incluida) tienen 1.
+
+@ce-254 c
+a: No. No hace falta mayoría del Congreso.
+b: No. Tampoco de las dos Cámaras.
+c: Es esta. Lo propone el **Presidente del Gobierno**, con deliberación del Consejo de Ministros (**art. 115.1**).
+d: No. El Rey **decreta** la disolución, pero no la propone.
+! Truco: el Presidente **propone**, el Rey **decreta**. En la disolución automática del art. 99 (investidura fallida) no hay propuesta.
+
+@ce-255 b
+a: No. Es mayoría **absoluta**, no simple.
+b: Es esta. **Mayoría absoluta del Congreso**, en una votación final sobre el conjunto (**art. 81.2**).
+c: No. No es de ambas Cámaras: solo del **Congreso**.
+d: No. Ni simple ni ambas Cámaras.
+! Truco: ley orgánica = **mayoría absoluta del Congreso**. Solo el Congreso.
+
+@ce-256 c
+a: No. No son ilegales ni están prohibidas: simplemente no valen.
+b: No. No tienen privilegios en esas reuniones.
+c: Es esta. **No vinculan** a las Cámaras y los parlamentarios **no ejercen sus funciones ni ostentan sus privilegios** (**art. 67.3**).
+d: No. Aunque asistan la mayoría no vinculan.
+! Truco: sin convocatoria reglamentaria, no hay Cámara.
+
+@ce-156 d
+a: No. El Rey nombra, pero **no a propuesta del Presidente del Gobierno**.
+b: No. Está al revés: el Presidente del Gobierno no nombra.
+c: No. El CGPJ propone, no nombra.
+d: Es esta. **El Rey nombra, a propuesta del CGPJ** (**art. 123.2**).
+! Truco: tres nombramientos que caen mucho: **Presidente del TS** (Rey, a propuesta del CGPJ), **vocales del CGPJ** (Rey), **Fiscal General** (Rey, a propuesta del Gobierno, oído el CGPJ).
+
+@ce-162 b
+a: No. Diez años no.
+b: Es esta. **Más de quince años** de ejercicio profesional (**art. 122.3**).
+c: No. Cinco no.
+d: No. Dos no.
+! Truco: **15 años**, igual que en el Tribunal Constitucional (art. 159.2).
+
+@ce-172 d
+a: No. El Presidente del TC no nombra al Fiscal General.
+b: No. El Gobierno propone, pero **no nombra**.
+c: No. El CGPJ no nombra: es **oído**.
+d: Es esta. **El Rey nombra, a propuesta del Gobierno, oído el CGPJ** (**art. 124.4**).
+! Truco: tres verbos, tres papeles: el Rey **nombra**, el Gobierno **propone**, el CGPJ es **oído**. En el Presidente del TS, quien propone es el CGPJ.
+
+@ce-180 a
+a: Es esta. **Juzgados y Tribunales** (**art. 117.3**), con "determinados por las leyes".
+b: No. "Jueces y Magistrados" es el art. 117.1, donde se habla de independencia e inamovilidad.
+c: No. Mezcla magistrados y tribunales.
+d: No. El CGPJ gobierna a los jueces, pero **no ejerce** la potestad jurisdiccional.
+! Truco: el 117 alterna **personas** y **órganos**: el 117.1 habla de Jueces y Magistrados, y el 117.3 de Juzgados y Tribunales.
+
+@ce-188 a
+a: Es esta. **Independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley** (**art. 117.1**).
+b: No. "Libres, iguales y estado de derecho" no son los adjetivos del 117.1.
+c: No. "Neutrales" no sale.
+d: No. "Profesionales" ni "neutrales" ni "estado de derecho".
+! Truco: cuatro adjetivos en orden: **independientes, inamovibles, responsables, sometidos únicamente al imperio de la ley**. Si ves "estado de derecho", es la trampa.
+
+@ce-196 b
+a: No. El Presidente del Gobierno no nombra al del TS.
+b: Es esta. **El Rey, a propuesta del CGPJ** (**art. 123.2**).
+c: No. Eso no existe.
+d: No. El Presidente del TC tampoco.
+! Truco: Rey nombra + CGPJ propone. No hay más combinación posible.
+
+@ce-197 c
+a: No. Civil no.
+b: No. Contencioso-administrativa no.
+c: Es esta. **Criminal** (**art. 120.2**).
+d: No. Laboral no.
+! Truco: el 120 son tres reglas cortas: actuaciones **públicas**, procedimiento **oral** sobre todo en lo criminal, y sentencias siempre **motivadas** y públicas.
+
+@ce-200 d
+a: No. El Presidente del TC no preside el CGPJ, y el período no es de 4 años.
+b: No. El Presidente del Consejo de Estado no, y el período no es de 3 años.
+c: No. El Presidente del TSJ no, y el período no es de 6 años.
+d: Es esta. **Presidente del TS y veinte miembros nombrados por el Rey por cinco años** (**art. 122.3**).
+! Truco: **1 + 20 = 21** personas, pero la CE dice "y veinte miembros". De esos veinte: **12** jueces y magistrados, **4** propuestos por el Congreso y **4** por el Senado (tres quintos).
+
+@ce-310 d
+a: No. Penales no.
+b: No. Políticas no.
+c: No. Militares no.
+d: Es esta. **Garantías constitucionales**, que son del TC (**art. 123.1**).
+! Truco: el Supremo es superior en todo, **salvo** lo que le toca al TC.
