@@ -1,0 +1,153 @@
+@ce-217 a
+a: Es esta. Es la transcripción del **art. 81.1**: derechos fundamentales y libertades públicas, Estatutos de Autonomía, régimen electoral general y lo demás previsto en la CE.
+b: No. Dice "derechos y deberes fundamentales", y el artículo habla de **derechos fundamentales y libertades públicas**.
+c: No. Cuela "organización de los poderes del Estado", que no es una materia de ley orgánica.
+d: No. Cuela "valores constitucionales", que no está en la lista.
+! Truco: la lista corta del 81.1 son **tres cosas + las demás previstas**: derechos fundamentales y libertades públicas, Estatutos, régimen electoral general. Si aparece algo más, es trampa.
+
+@ce-218 a
+a: Es esta. Las leyes que desarrollan **derechos fundamentales y libertades públicas** son orgánicas (**art. 81.1**).
+b: No. Bienes de dominio público y comunales son del **art. 132**, ley ordinaria.
+c: No. Tributos y beneficios fiscales son del **art. 133**, ley ordinaria.
+d: No. La Deuda Pública se emite por ley (art. 135), no orgánica.
+! Truco: todo lo que huele a **Título VII** (tributos, deuda, bienes públicos, Presupuestos) va por ley **ordinaria**. La ley orgánica es una lista corta y tasada.
+
+@ce-219 c
+a: No. Los decretos-leyes no se dictan por delegación del Congreso: los dicta el Gobierno por **extraordinaria y urgente necesidad** (**art. 86.1**).
+b: No. El decreto-ley tiene **rango de ley**, y el Real Decreto del Consejo de Ministros es un reglamento. No tienen el mismo rango.
+c: Es esta. Se someten al Congreso en los **30 días siguientes a su promulgación** (**art. 86.2**).
+d: No. Los convalida solo el **Congreso**. El Senado no interviene en esta votación.
+! Truco: decreto-ley, 30 días, y decide **solo el Congreso**. El Senado queda fuera de este trámite.
+
+@ce-220 d
+a: No. "Delimitar con precisión el objeto y alcance de la delegación" es del **art. 82.3**, la delegación legislativa. No tiene nada que ver con el decreto-ley.
+b: No. La votación de totalidad es solo en el **Congreso**.
+c: No. No se pronuncian "conjuntamente" Congreso y Senado.
+d: Es esta. Durante esos 30 días, las Cortes **pueden tramitarlos como proyectos de ley por el procedimiento de urgencia** (**art. 86.3**).
+! Truco: dos pasos distintos: **convalidar** (Congreso, 30 días) y, además, **tramitar como ley** (Cortes, procedimiento de urgencia, en ese mismo plazo).
+
+@ce-221 d
+a: No. La ley de armonización es del art. 150.3.
+b: No. La ley ordinaria es para **refundir** textos, no para formar textos articulados.
+c: No. La ley de transferencia es del art. 150.2.
+d: Es esta. **Ley de bases** para textos articulados (**art. 82.2**).
+! Truco: **bases → articulado**. **Ordinaria → refundido**.
+
+@ce-222 a
+a: Es esta. **Ley orgánica** (**art. 93**).
+b: No. No basta una ley ordinaria para ceder competencias.
+c: No. La ley de transferencia es del art. 150.2.
+d: No. La ley de armonización es del art. 150.3.
+! Truco: el art. 93 es la puerta constitucional de la integración europea. Por eso pide ley orgánica, el escalón más alto por debajo de reformar la propia CE.
+
+@ce-223 b
+a: No. No hace falta una ley orgánica.
+b: Es esta. Los tratados de carácter militar requieren **previa autorización de las Cortes Generales** (**art. 94.1.b**).
+c: No. El Ministerio de Defensa no autoriza nada: no es quien consiente en nombre del Estado.
+d: No. Las Cortes solas bastan. No hay "consentimiento conjunto" con el Ministerio.
+! Truco: las cinco letras del 94.1: **político, militar, territorio o derechos del Título I, dinero, ley**. Si es militar, hay que pasar por las Cortes.
+
+@ce-224 d
+a: No. El **Régimen de la Seguridad Social** no es uno de los cuatro límites.
+b: No. La **jurisdicción contencioso-administrativa** tampoco.
+c: No. La vigencia del DNI tampoco.
+d: Es esta. El cuarto límite es el **Derecho electoral general** (**art. 86.1**).
+! Truco: las cuatro materias vedadas al decreto-ley, de memoria: **instituciones básicas, Título I, régimen de las CCAA y Derecho electoral general**.
+
+@ce-225 a
+a: Es esta. La **protección de la familia** (art. 39) es un **principio rector**, no un derecho ni una libertad del Título I, así que no está entre los límites del **art. 86.1**.
+b: No. El **régimen de las CCAA** sí es límite.
+c: No. El **Derecho electoral general** sí es límite.
+d: No. La **libertad ideológica, religiosa y de culto** (art. 16) es un derecho fundamental del Título I: límite.
+! Truco: las otras tres opciones son límites clarísimos (CCAA, electoral, derechos fundamentales). La que sobra es la de la **familia**, que va por principios rectores.
+
+@ce-226 d
+a: No. Está al revés: ambos no pueden tocar lo reservado a ley orgánica.
+b: No. El que hace textos articulados es el decreto legislativo por una ley de bases, y el que refunde es otro decreto legislativo. El decreto-ley no sirve para eso.
+c: No. Mezcla las cosas: la ley de bases es de la delegación, no del decreto-ley.
+d: Es esta. **Decreto-ley**: provisional, del Gobierno, por extraordinaria y urgente necesidad (**art. 86**). **Decreto legislativo**: delegación de las Cortes en el Gobierno (**art. 82**).
+! Truco: **decreto-ley** = el Gobierno actúa por **urgencia** y luego el Congreso lo convalida. **Decreto legislativo** = las Cortes **delegan** primero.
+
+@ce-227 b
+a: No. Los decretos-leyes son de urgencia, no de delegación.
+b: Es esta. **Decretos Legislativos** (**art. 85**).
+c: No. "Texto refundido" es el contenido, no el título que recibe la disposición.
+d: No. Los Reales Decretos son reglamentos.
+! Truco: legislación **delegada** → Decreto **Legislativo**. Legislación de **urgencia** → Decreto-**ley**.
+
+@ce-228 a
+a: Es esta. Son electores y elegibles todos los españoles **en pleno uso de sus derechos políticos** (**art. 68.5**).
+b: No. La mayoría de edad no se menciona aquí.
+c: No. La inhabilitación judicial tampoco.
+d: No. La incapacitación civil tampoco.
+! Truco: la frase del 68.5 es corta: "**pleno uso de sus derechos políticos**". Las demás opciones son consecuencias, no la regla.
+
+@ce-229 b
+a: No. El Senado no pide sesión extraordinaria por mayoría simple: hace falta mayoría **absoluta**.
+b: Es esta. La **Diputación Permanente** puede pedirlo (**art. 73.2**).
+c: No. La Mesa del Senado no está en la lista.
+d: No. Tampoco el Congreso por mayoría simple.
+! Truco: tres llaves: el **Gobierno**, la **Diputación Permanente** o la **mayoría absoluta** (no simple) de los miembros de cualquiera de las Cámaras.
+
+@ce-230 b
+a: No. No se puede.
+b: Es esta. **No**: nadie puede ser miembro de las dos Cámaras a la vez (**art. 67.1**).
+c: No. Ser miembro del Gobierno no es excepción.
+d: No. Tampoco ser miembro de una Asamblea autonómica.
+! Truco: el art. 67.1 no tiene excepciones.
+
+@ce-231 b
+a: No. "Potestativo" no se usa en la CE.
+b: Es esta. **Mandato imperativo**: los parlamentarios no están atados a las órdenes de sus votantes (**art. 67.2**).
+c: No. "Autoritario" no se usa.
+d: No. "Preceptivo" no se usa.
+! Truco: **mandato imperativo**: no puede un partido ni los votantes dar órdenes vinculantes.
+
+@ce-232 a
+a: Es esta. **Quince días** (**art. 91**).
+b: No. Veinte días naturales es el plazo urgente del Senado.
+c: No. Un mes no.
+d: No. Diez días no.
+! Truco: el Rey **sanciona, promulga y ordena publicar** en quince días. Es un trámite reglado.
+
+@ce-233 b
+a: No. Las **materias internacionales** están excluidas.
+b: Es esta. La **Seguridad Social** no está excluida y sí puede ser objeto de iniciativa popular (**art. 87.3**).
+c: No. El **régimen electoral general** es materia de ley orgánica, y la iniciativa popular no puede con leyes orgánicas.
+d: No. Las **materias tributarias** también están excluidas.
+! Truco: cuatro puertas cerradas a la iniciativa popular: **ley orgánica, tributos, asuntos internacionales y prerrogativa de gracia** (indultos). Todo lo demás está abierto.
+
+@ce-234 c
+a: No. La firma del Ministro no basta.
+b: No. La ratificación no basta.
+c: Es esta. Forman parte del ordenamiento interno cuando se **publican oficialmente en España** (**art. 96.1**).
+d: No. La autorización de las Cortes es un trámite previo, no el momento en que entran en el ordenamiento.
+! Truco: tratado válido + **BOE** = parte del ordenamiento español.
+
+@ce-235 c
+a: No. Sí se pueden restringir.
+b: No. No lo decide el Presidente de la Cámara.
+c: Es esta. Públicas, salvo acuerdo en contrario por **mayoría absoluta** en cada Cámara o con arreglo al Reglamento (**art. 80**).
+d: No. No es mayoría simple, es **absoluta**.
+! Truco: sesión extraordinaria y sesión secreta: las dos se piden con **mayoría absoluta**.
+
+@ce-236 a
+a: Es esta. El Gobierno **está facultado para oponerse a su tramitación** (**art. 84**).
+b: No. No suspende nada.
+c: No. La delegación no queda en suspenso.
+d: No. No puede adelantarse al trámite.
+! Truco: el Gobierno **se opone**. Si las Cortes quieren, pueden presentar una proposición de ley para derogar la ley de delegación.
+
+@ce-237 c
+a: No. Dos meses es el plazo ordinario.
+b: No. Un mes no.
+c: Es esta. **Veinte días naturales** (**art. 90.3**).
+d: No. Quince días naturales no.
+! Truco: Senado: **2 meses** ordinario, **20 días naturales** si es urgente. El reloj corre desde que el Senado **recibe** el texto.
+
+@ce-238 b
+a: No. Cuenta desde la **recepción**, no desde la remisión.
+b: Es esta. **Dos meses desde la recepción del texto** (**art. 90.2**).
+c: No. No son tres meses.
+d: No. Ni tres meses ni desde la remisión.
+! Truco: **dos meses, desde que lo recibe**.

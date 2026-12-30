@@ -1,0 +1,167 @@
+@ce-178 a
+a: Es esta. El **art. 67.1** son dos prohibiciones seguidas y sin excepciones: no ser de las dos Cámaras a la vez y no acumular el acta autonómica con la de Diputado.
+b: No. Inventa una excepción para el Presidente del Gobierno y los Presidentes autonómicos que no existe.
+c: No. Dice que **sí** se puede acumular el acta autonómica con la de Diputado, y es justo lo contrario.
+d: No. Los miembros del Gobierno no están exceptuados. De hecho, pueden ser parlamentarios, pero eso es otra regla distinta (art. 98.3).
+! Truco: si una opción abre la puerta a alguien ("excepto", "salvo", "pero sí es posible"), es falsa. El 67.1 prohíbe dos cosas y no deja ninguna excepción.
+
+@ce-179 b
+a: No. Tres es el número de Senadores de una **isla mayor**, no de Ceuta y Melilla.
+b: Es esta. **Dos Senadores** cada una (**art. 69.4**).
+c: No. Sí tienen representación en el Senado.
+d: No. Un Senador es lo que corresponde a las **islas menores** y a cada Comunidad Autónoma (más uno por millón de habitantes).
+! Truco: Ceuta y Melilla eligen **1 Diputado** (art. 68.2) y **2 Senadores** (art. 69.4). El número cambia según la Cámara, así que fíjate en cuál te preguntan.
+
+@ce-183 d
+a: No. Las leyes orgánicas exigen **mayoría absoluta del Congreso**, no "de las Cortes" (art. 81.2).
+b: No. La iniciativa legislativa no es solo del Gobierno y el Congreso: también la tienen el **Senado**, las **Asambleas de las CCAA** y el **pueblo** (iniciativa popular, art. 87).
+c: No. Está al revés: para **textos articulados** hace falta una **ley de bases** y para **refundir textos** una **ley ordinaria** (art. 82.2 y 82.3). La ley orgánica no entra aquí.
+d: Es esta. Es el **art. 82.1** con la lista del 81.1: no se puede delegar lo que exige ley orgánica (derechos fundamentales, Estatutos, régimen electoral general y lo demás previsto en la CE).
+! Truco: lo que no se puede delegar es **lo que exige ley orgánica**. Y el binomio del 82: **bases → texto articulado**, **ordinaria → texto refundido**.
+
+@ce-186 c
+a: No. Las leyes de contenido económico sí se pueden delegar a una Comisión Legislativa, salvo los Presupuestos.
+b: No. Modificar leyes ya aprobadas tampoco está excluido.
+c: Es esta. Las **leyes de bases** están excluidas de la delegación en Comisiones (**art. 75.3**).
+d: No. Imponer obligaciones a los ciudadanos no es un límite que ponga la CE.
+! Truco: cuatro excepciones en el 75.3 y todas son "materia grave": **reforma constitucional**, **cuestiones internacionales**, **leyes orgánicas y de bases** y **Presupuestos**.
+
+@ce-187 a
+a: Es esta. Cuatro límites en este orden: **instituciones básicas del Estado**, **Título I**, **régimen de las CCAA** y **Derecho electoral general** (**art. 86.1**).
+b: No. Habla de "legislación presupuestaria" y se salta las instituciones básicas, que son lo primero de la lista.
+c: No. Cambia el Título I por el **Título II** (la Corona), y el que protege los derechos es el **I**.
+d: No. También cambia a Título II.
+! Truco: el Título que cuenta es siempre el **I** (derechos y deberes). Si ves "Título II", es la trampa.
+
+@ce-192 d
+a: No. La mayoría absoluta de las leyes orgánicas es del **Congreso**, no de "las Cortes".
+b: No. La iniciativa no es solo del Gobierno y el Congreso: añade Senado, CCAA e iniciativa popular.
+c: No. El plazo lo fija la **ley de delegación** (las Cortes), no el Consejo de Ministros.
+d: Es esta. Transcripción del **art. 82.1** con la lista del **81.1**.
+! Truco: esta pregunta ha caído varias veces casi igual y la buena siempre es la copia del 82.1 con la lista de materias que no se pueden delegar.
+
+@ce-194 d
+a: No. No se acaba con las elecciones: aún falta constituir las nuevas Cortes.
+b: No. Proclamar resultados tampoco las cierra.
+c: No. Elegir a los Presidentes de las Cámaras es posterior a la sesión constitutiva, pero lo que marca el final es **constituirse**.
+d: Es esta. Las Diputaciones Permanentes siguen **hasta la constitución de las nuevas Cortes Generales** (**art. 78.3**).
+! Truco: la Diputación Permanente es el "**Parlamento de guardia**": mínimo 21 miembros, sustituye a la Cámara cuando está disuelta o fuera de sesiones.
+
+@ce-195 b
+a: No. Es de **veintiún** miembros, no veinticinco (art. 78.1).
+b: Es esta. El voto de Senadores y Diputados es **personal e indelegable** (**art. 79.3**).
+c: No. Las Cámaras funcionan en **Pleno y Comisiones**, no en "Salas" (art. 75.1).
+d: No. Las sesiones extraordinarias se piden por mayoría **absoluta**, no de tres quintos (art. 73.2).
+! Truco: números del Título III que más caen: **21** miembros en la Diputación Permanente, **Pleno y Comisiones**, **mayoría absoluta** para pedir sesión extraordinaria, **voto personal**.
+
+@ce-201 a
+a: Es esta. **Ley orgánica** (**art. 93**), porque se ceden competencias de la Constitución a una organización internacional (como la UE).
+b: No. La ley ordinaria no vale para ceder competencias.
+c: No. La "ley de transferencia" es de las competencias del art. 150.2, otra cosa.
+d: No. La "ley de armonización" es del art. 150.3, también otra cosa.
+! Truco: tres artículos seguidos con tres cosas distintas: **93** cede competencias hacia arriba (ley orgánica), **94** pide permiso a las Cortes para ciertos tratados, **95** dice que si un tratado contradice la CE hay que reformarla antes.
+
+@ce-202 b
+a: No. El Senado no interviene.
+b: Es esta. El **Congreso de los Diputados** convalida o deroga el decreto-ley en **30 días** (**art. 86.2**).
+c: No. Las Cortes en conjunto solo entran en el 86.3, si se tramita además como proyecto de ley.
+d: No. El TC no convalida. Solo controla su constitucionalidad.
+! Truco: **convalida el Congreso**, en **30 días**. Las "Cortes" aparecen solo cuando el decreto-ley se tramita como proyecto de ley (86.3).
+
+@ce-203 a
+a: Es esta. **30 días siguientes a su promulgación** (**art. 86.2**).
+b: No. No son 20 días.
+c: No. Son 30 días, pero desde la **promulgación**, no desde la entrada en vigor.
+d: No. Ni 20 días ni entrada en vigor.
+! Truco: dos datos que importan: **30 días** y **desde la promulgación**. Las trampas cambian el segundo.
+
+@ce-204 d
+a: No. El **Régimen de la Seguridad Social** no es un límite del decreto-ley.
+b: No. La **jurisdicción contencioso-administrativa** tampoco.
+c: No. La vigencia del DNI no es ningún límite del art. 86.
+d: Es esta. El cuarto límite es el **Derecho electoral general** (**art. 86.1**).
+! Truco: los tres primeros límites se repiten idénticos en las cuatro opciones y la pregunta se juega en el cuarto. Aprende suelto: **Derecho electoral general**.
+
+@ce-205 c
+a: No, sí es causa de pérdida. La decisión judicial **firme** que anula la elección.
+b: No, sí es causa. La **renuncia** ante la Mesa del Congreso.
+c: Es esta, la que **no** es causa. Ser **persona investigada** no quita el escaño: solo una sentencia firme lo haría.
+d: No, sí es causa. El **fallecimiento** o la incapacitación declarada por decisión judicial firme.
+! Truco: investigado no es condenado. Mientras no haya sentencia firme, el escaño se mantiene. Es la presunción de inocencia aplicada al Reglamento.
+
+@ce-206 c
+a: No. Quince es demasiado poco.
+b: No. Dieciocho tampoco.
+c: Es esta. **Veintiún miembros** como mínimo (**art. 78.1**).
+d: No. Veinticinco es otro número que se confunde.
+! Truco: Diputación Permanente = **21**. No la confundas con la Comisión Mixta de reforma constitucional, que es paritaria.
+
+@ce-207 b
+a: No. Uno es el número de Senadores de las **islas menores**.
+b: Es esta. **Cuatro Senadores** por provincia (**art. 69.2**).
+c: No. Tres es el número de las islas mayores.
+d: No. Dos es el de Ceuta y Melilla.
+! Truco: el art. 69 reparte cifras según el territorio: **4** por provincia, **3** por isla mayor, **1** por isla menor, **2** por Ceuta y Melilla, y **1 + 1 por millón** de habitantes por CCAA.
+
+@ce-208 a
+a: Es esta. **Mayoría de cada una de las Cámaras**, y el procedimiento **lo inicia el Congreso** (**art. 74.2**).
+b: No. El Senado inicia el procedimiento en los casos del 145.2 y 158.2, no en el 94.1.
+c: No. Hace falta mayoría de **cada** Cámara, no solo del Congreso.
+d: No. El Presidente del Gobierno no inicia el procedimiento.
+! Truco: tratados del art. 94.1 → empieza el **Congreso**. Acuerdos entre CCAA (145.2) y fondo de compensación (158.2) → empieza el **Senado**.
+
+@ce-209 d
+a: No. 350 es el número que fija la ley electoral, no la Constitución, que da una horquilla de 300 a 400.
+b: No. La elección es por criterios de representación **proporcional**, no mayoritaria.
+c: No. Son electores y elegibles los españoles, y los extranjeros solo pueden votar en elecciones **municipales**, no en las generales.
+d: Es esta. El mandato termina **cuatro años después de la elección** o el día de la disolución (**art. 68.4**).
+! Truco: Congreso = 300 a 400, 4 años, circunscripción **provincial**, representación **proporcional**.
+
+@ce-210 c
+a: No. Dos más un millón no es la regla.
+b: No. Es más que dos.
+c: Es esta. **Un Senador, y otro más por cada millón de habitantes** (**art. 69.5**).
+d: No. No son dos por millón.
+! Truco: **1 + 1 por cada millón** de habitantes. Si ves "dos más", es la trampa.
+
+@ce-211 b
+a: No. El TC no autoriza esto.
+b: Es esta. La autorización la da **la Cámara respectiva** (Congreso o Senado) (**art. 71.2**).
+c: No. El Supremo juzga, pero no autoriza el procesamiento.
+d: No. El Rey no interviene.
+! Truco: **suplicatorio** = permiso de la propia Cámara para procesar o inculpar a uno de sus miembros.
+
+@ce-212 d
+a: No. Sí eligen Senadores.
+b: No. Cuatro es por provincia.
+c: No. Uno es para islas menores y CCAA.
+d: Es esta. **Dos Senadores cada una** (**art. 69.4**).
+! Truco: Ceuta y Melilla: **1 Diputado** y **2 Senadores**.
+
+@ce-213 c
+a: No, sí está. Los miembros del **Tribunal Constitucional** son inelegibles.
+b: No, sí está. El **Defensor del Pueblo** también.
+c: Es esta, la que **no** se incluye. El art. 70.1.b exceptúa expresamente **a los miembros del Gobierno**: pueden ser parlamentarios.
+d: No, sí está. Los **militares en activo** y las Fuerzas de Seguridad.
+! Truco: la única excepción de toda la lista del 70.1 es "con la excepción de los miembros del Gobierno". Por eso es la trampa favorita.
+
+@ce-214 b
+a: No. Son dos senadores, pero **un** diputado.
+b: Es esta. **Un Diputado y dos Senadores** cada una (**arts. 68.2 y 69.4**).
+c: No. Está al revés: **un** diputado y **dos** senadores.
+d: No. El Congreso asigna a Ceuta y Melilla un Diputado fijo, no por proporción.
+! Truco: acuérdate del orden: **Congreso 1, Senado 2**.
+
+@ce-215 a
+a: Es esta. **Dos meses** desde la primera votación y confianza del **Congreso** (**art. 99.5**).
+b: No. No son tres meses.
+c: No. La investidura es del Congreso, no del Senado.
+d: No. Ni tres meses ni Senado.
+! Truco: la investidura gira siempre alrededor del **Congreso**. Y el reloj corre **dos meses**.
+
+@ce-216 d
+a: No. Se delega en las **Comisiones Legislativas Permanentes**, no en las Diputaciones Permanentes (art. 75.2).
+b: No. Las leyes de **bases** están excluidas de la delegación.
+c: No. Las **cuestiones internacionales** también están excluidas.
+d: Es esta. El Pleno puede **recabar en cualquier momento** el debate y la votación de una ley delegada (**art. 75.2**).
+! Truco: delegas en **Comisiones**, pero el Pleno puede **recuperar** el asunto cuando quiera.

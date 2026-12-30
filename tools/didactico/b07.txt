@@ -1,0 +1,153 @@
+@ce-002 b
+a: No. El Rey **sanciona** y promulga, que es el último paso. No es quien ratifica.
+b: Es esta. Lo dice el cierre del Preámbulo: «las Cortes aprueban y el **pueblo español ratifica**». Fue en el referéndum del 6 de diciembre de 1978.
+c: No. Las Cortes **aprueban**, pero eso es el primer paso. Ratificar es decir "sí" en las urnas.
+d: No. El Gobierno no interviene en la aprobación de la Constitución.
+! Truco: tres verbos, tres sujetos, en orden. Las Cortes **aprueban** (31-X), el pueblo **ratifica** (6-XII) y el Rey **sanciona** (27-XII). Es como una ley normal, pero con referéndum en medio.
+
+@ce-011 b
+a: No. La **igualdad** no está en el arranque del Preámbulo. Está en el art. 1.1, que es otra cosa.
+b: Es esta. El Preámbulo arranca con **justicia, libertad y seguridad**: son tres.
+c: No. Mezcla justicia y libertad con igualdad, que no está aquí.
+d: No. La **convivencia democrática** viene después, en la lista de voluntades (garantizar la convivencia democrática).
+! Truco: Preámbulo = **tres** (justicia, libertad, seguridad). Art. 1.1 = **cuatro** (libertad, justicia, igualdad y pluralismo político). La igualdad solo entra en el art. 1.
+
+@ce-013 c
+a: No. Pone el Ejecutivo en el Título III, y ahí van las **Cortes** (las que hacen las leyes).
+b: No. El Judicial no va en el IV: ahí está el Gobierno.
+c: Es esta. **III Cortes** (legislativo), **IV Gobierno** (ejecutivo), **VI Poder Judicial**.
+d: No. Todo desordenado.
+! Truco: sigue el orden lógico de una ley: primero quien la **hace** (III), luego quien la **cumple** (IV), por último quien **juzga** si se cumple (VI). El V es el puente entre Gobierno y Cortes.
+
+@ce-022 a
+a: Es esta. El **art. 42** es un principio rector: vela por los derechos económicos y sociales de los trabajadores españoles en el extranjero.
+b: No. La libertad de empresa es del **art. 38**, que está en una sección de derechos y deberes, no en los principios rectores.
+c: No. La libertad de enseñanza es del **art. 27**, un derecho fundamental.
+d: No. El libre desarrollo de la personalidad es del **art. 10**, la base de todo el Título I.
+! Truco: los principios rectores son los **arts. 39 a 52**. Si el artículo cae entre el 39 y el 52, es principio rector. Fuera de ahí no.
+
+@ce-023 b
+a: No. El matrimonio es del **art. 32**, un derecho de la Sección 2ª, que no es "fundamental" en sentido estricto.
+b: Es esta. La **libertad de cátedra** está en el **art. 20.1.c**, dentro de la Sección 1ª (derechos fundamentales y libertades públicas).
+c: No. La propiedad privada es del **art. 33**, Sección 2ª.
+d: No. La elección de profesión u oficio es del **art. 35**, Sección 2ª.
+! Truco: los derechos fundamentales son los **arts. 15 a 29** (más la objeción de conciencia del 30.2). Todo lo que esté entre el 30 y el 38 son derechos de la Sección 2ª, y del 39 en adelante, principios.
+
+@ce-026 c
+a: No. Es un derecho, pero no un deber. Los deberes son los del art. 30 y 31.
+b: No. No es principio rector.
+c: Es esta. El **art. 29** (petición) está en la Sección 1ª: es un **derecho fundamental**.
+d: No. No es un "valor social": los valores son los del art. 1.1.
+! Truco: el **29** es la frontera: último derecho fundamental. El 30 ya cambia de sección.
+
+@ce-031 a
+a: Es esta. El **habeas corpus** (**art. 17.4**) sirve para poner **de inmediato ante un juez** a quien está detenido ilegalmente.
+b: No. Las **72 horas** son del **art. 17.2**: máximo de detención preventiva. No es el habeas corpus.
+c: No. La asistencia de abogado es del **art. 17.3**, derechos del detenido.
+d: No. No declarar es del **art. 17.3** también.
+! Truco: el art. 17 en cuatro tiempos: **17.1** libertad, **17.2** las 72 horas, **17.3** tus derechos si te detienen, **17.4** habeas corpus (el "sácame de aquí" ante un juez).
+
+@ce-033 b
+a: No. Sí aparece, en el art. 37.
+b: Es esta. Está en el **art. 37**, **Sección 2ª, Capítulo II**, Título I, junto con la fuerza vinculante de los convenios.
+c: No. El Título VII es Economía y Hacienda, y ahí no está.
+d: No. El amparo solo vale para los **arts. 14 a 29** (y el 30.2). El 37 no entra.
+! Truco: el amparo se queda en la **Sección 1ª**. Todo lo de la Sección 2ª (como el art. 37) no se puede llevar al TC por amparo.
+
+@ce-034 a
+a: Es esta. Las asociaciones se **inscriben en un registro** solo a efectos de publicidad (**art. 22.3**).
+b: No. Solo pueden ser **disueltas o suspendidas por resolución judicial**, no administrativa (**art. 22.4**).
+c: No. El Título Preliminar son los arts. 1 a 9. El art. 22 está en el Título I.
+d: No. El 22 está en la **Sección 1ª** (derechos fundamentales), no en la 2ª.
+! Truco: todo lo que **perjudica** a una asociación (disolver, suspender) lo decide un **juez**. La Administración solo la **inscribe**, y solo para que conste.
+
+@ce-035 b
+a: No. El **Consejo Escolar del Estado** no lo crea la Constitución: viene de una ley.
+b: Es esta. El **art. 27.8** dice que los poderes públicos **inspeccionan y homologan** el sistema educativo.
+c: No. Lo gratuito y obligatorio es la **enseñanza básica** (27.4), no la superior.
+d: No. Mezcla educación con el **derecho de petición**, que es del art. 29.
+! Truco: el art. 27 es el más largo: **10 apartados**. Los que más caen: **27.4** (básica gratuita y obligatoria), **27.6** (libertad de crear centros), **27.8** (inspección y homologación), **27.10** (autonomía universitaria).
+
+@ce-036 c
+a: No. "Interés público" no es la expresión del 34.
+b: No. "Utilidad pública" es de la **expropiación** (33.3).
+c: Es esta. El **art. 34.1** habla de fundaciones para fines de **interés general**.
+d: No. "Obligado cumplimiento" no tiene nada que ver con este artículo.
+! Truco: tres expresiones parecidas en artículos vecinos: **interés general** (34, fundaciones), **utilidad pública o interés social** (33.3, expropiación), **función social** (33.2, propiedad).
+
+@ce-041 b
+a: No. La negociación colectiva es del **art. 37**, Sección 2ª.
+b: Es esta. El **art. 20.1.d** reconoce el derecho a **comunicar o recibir información veraz**: fundamental.
+c: No. El matrimonio es del **art. 32**, Sección 2ª.
+d: No. El medio ambiente es del **art. 45**, un principio rector.
+! Truco: ojo con la palabra "veraz": en el 20.1.d lo veraz es la **información**. La opinión no tiene que ser veraz.
+
+@ce-042 c
+a: No. La propiedad privada es del **art. 33**, Sección 2ª.
+b: No. La vivienda digna es del **art. 47**, un principio rector.
+c: Es esta. El **derecho de petición** (**art. 29**) es un derecho fundamental.
+d: No. La negociación colectiva es del **art. 37**, Sección 2ª.
+! Truco: derechos fundamentales = arts. 15 a 29. El de **petición** es el último de la lista.
+
+@ce-167 c
+a: No. No necesita autorización **administrativa**.
+b: No. Tampoco judicial.
+c: Es esta. El **art. 21.1** dice que el ejercicio del derecho de reunión **no necesita autorización previa**.
+d: No. Tampoco de la alcaldía.
+! Truco: **comunicar no es pedir permiso**. En reuniones en lugares de tránsito público solo hay que **avisar** a la autoridad, que puede prohibirla solo si hay razones fundadas de alteración del orden público.
+
+@ce-176 c
+a: No. Las 72 horas son de la **detención preventiva**, no de la prisión provisional.
+b: No. La CE no pone un año.
+c: Es esta. El **art. 17.4** dice que la ley determinará el plazo máximo de la **prisión provisional**.
+d: No. No es por reglamento, sino **por ley**.
+! Truco: el art. 17 tiene dos plazos y solo uno lleva número: **detención = 72 horas**, **prisión provisional = "por ley"**. Si te dan una cifra para la prisión provisional, es trampa.
+
+@ce-106 a
+a: Es esta. Los procedimientos de **declaración de inconstitucionalidad** son dos: el **recurso de inconstitucionalidad** y la **cuestión de inconstitucionalidad** (la plantean los jueces).
+b: No. El **amparo** protege derechos concretos, no declara inconstitucional una ley.
+c: No. Los **conflictos de competencia** reparten competencias entre Estado y CCAA.
+d: No. Mete los conflictos de competencia, que son de otro título.
+! Truco: lo que declara inconstitucional una norma son **dos**: recurso y cuestión. Amparo = protege a una persona. Conflictos = reparte competencias.
+
+@ce-084 a
+a: Es esta. La Reina consorte o el consorte de la Reina **no pueden asumir funciones constitucionales** (**art. 58**), salvo en la Regencia.
+b: No. Dice "constitucionales", no "políticas".
+c: No. Tampoco "representativas".
+d: No. Tampoco "profesionales".
+! Truco: la palabra es **constitucionales**, y la excepción es una sola: la **Regencia**.
+
+@ce-155 a
+a: Es esta. **Nadie** puede ser miembro de las dos Cámaras a la vez, **sin excepciones** (**art. 67.1**).
+b: No. No hay excepción para el Presidente ni los Ministros.
+c: No. Tampoco para el Presidente.
+d: No. Además tampoco se puede acumular el acta de una Asamblea autonómica con la de Diputado.
+! Truco: el art. 67.1 son **dos prohibiciones** seguidas, sin excepciones. Si una opción abre la puerta a alguien, es falsa.
+
+@ce-161 a
+a: Es esta. El Congreso tiene **mínimo 300, máximo 400** diputados (**art. 68.1**).
+b: No. El mínimo no es 350.
+c: No. Ni 250 ni 350.
+d: No. No es una cifra exacta de 300.
+! Truco: la CE da la **horquilla** (300 a 400) y la ley electoral fija el número exacto (**350**). Cifra exacta en el artículo = sospecha.
+
+@ce-166 d
+a: No. Los acuerdos de asociación con otros países no están en la lista del 94.1.
+b: No. Que versen sobre competencia exclusiva del Estado no es el criterio.
+c: No. Modificar normas **reglamentarias** no obliga. Hace falta que modifiquen o deroguen una **ley**.
+d: Es esta. El **art. 94.1.e** exige autorización de las Cortes para los tratados que **exijan medidas legislativas** para su ejecución (o modifiquen una ley).
+! Truco: las cinco letras del 94.1, en orden: **político**, **militar**, **territorio o derechos del Título I**, **dinero** (Hacienda) y **ley**. Regla fácil: si toca una **ley**, necesita a las Cortes. Si solo toca un reglamento, no.
+
+@ce-171 c
+a: No. El Tribunal Constitucional no juzga a los parlamentarios.
+b: No. La Audiencia Nacional no.
+c: Es esta. En las causas contra Diputados y Senadores es competente la **Sala de lo Penal del Tribunal Supremo** (**art. 71.3**).
+d: No. La Sala de lo Contencioso no lleva causas penales.
+! Truco: el art. 71 en escalera: **71.1** no te pueden perseguir por lo que dices (**inviolabilidad**), **71.2** no te detienen salvo flagrante delito (**inmunidad**) y **71.3** te juzga el Supremo en lo penal (**aforamiento**).
+
+@ce-174 c
+a: No. El plazo del Senado es de **dos meses**, no tres.
+b: No. La **mayoría absoluta** sirve para levantar el **veto** dentro del plazo. Si pasan los dos meses desde que el Senado lo recibe, basta la **mayoría simple** (**art. 90.2**).
+c: Es esta. Con proyectos **urgentes**, los dos meses se reducen a **veinte días naturales** (**art. 90.3**).
+d: No. El Rey sanciona en **quince días**, no veinte.
+! Truco: los números del trámite: **2 meses** el Senado · **20 días** si es urgente · **mayoría absoluta** del Congreso contra el veto · **mayoría simple** pasados dos meses · **15 días** para la sanción.
