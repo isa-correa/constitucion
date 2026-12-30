@@ -6,7 +6,7 @@
    "Es esta, la que **no** es causa. **Presentar** una moción de censura no cesa al Gobierno: lo que cesa es que se **apruebe**.",
    "No, sí es causa. Cesa por **dimisión o fallecimiento del Presidente**."
   ],
-  "truco": "presentar no es aprobar. La moción presentada no hace nada. Aprobada, sí hace cesar al Gobierno (art. 101.1)."
+  "truco": "**Presentar no es aprobar**. Una moción de censura presentada no cesa al Gobierno: solo cuando se **aprueba**. Causas reales de cese: elecciones generales, pérdida de confianza parlamentaria (confianza rechazada o censura aprobada) y dimisión o fallecimiento del Presidente."
  },
  "ce-340": {
   "j": [
@@ -15,7 +15,7 @@
    "Es esta. El Consejo de Ministros **acuerda la negociación y firma de tratados**, y su aplicación provisional (**art. 5.1.d Ley 50/1997**).",
    "No. Los Departamentos ministeriales y las Secretarías de Estado se crean por **Real Decreto del Presidente del Gobierno**, no del Consejo de Ministros."
   ],
-  "truco": "los tres estados excepcionales no se tratan igual: **alarma** (decreta el Consejo de Ministros), **excepción** (Congreso lo autoriza) y **sitio** (Congreso lo declara)."
+  "truco": "Estados excepcionales: **alarma** lo decreta el Gobierno (Consejo de Ministros), **excepción** lo autoriza el Congreso, **sitio** lo declara el Congreso. Tratados: negociación y firma son del **Consejo de Ministros**. Referéndum: lo propone el **Presidente**, no el Consejo."
  },
  "ce-341": {
   "j": [
@@ -24,7 +24,7 @@
    "No. El Senado no interviene en la investidura.",
    "No. Las Cortes Generales como tal no: solo el Congreso."
   ],
-  "truco": "toda la investidura gira en torno al **Congreso**. El Senado queda fuera."
+  "truco": "Toda la investidura gira en torno al **Congreso**: el candidato expone el programa allí y pide confianza allí. El Senado queda fuera. El Rey solo propone al candidato."
  },
  "ce-342": {
   "j": [
@@ -33,7 +33,7 @@
    "Es esta. El Presidente en funciones puede **refrendar los actos del Rey**. No figura entre las prohibiciones del art. 21.",
    "No. Proponer un referéndum consultivo está vetado."
   ],
-  "truco": "el Gobierno en funciones limita su gestión al **despacho ordinario**: sin iniciativa legislativa ni presupuestaria, sin disolver las Cámaras, sin plantear la cuestión de confianza, sin proponer referéndum."
+  "truco": "El Gobierno en funciones se limita al **despacho ordinario**. No puede: disolver las Cámaras, plantear cuestión de confianza, proponer referéndum, presentar Presupuestos ni proyectos de ley. Sí puede **refrendar actos del Rey** y gestionar lo ordinario. Mnemotecnia: \"en funciones, a lo de siempre\"."
  },
  "ce-343": {
   "j": [
@@ -42,7 +42,7 @@
    "No. Conocer el estado de la tramitación es de la Ley 39/2015, no de la CE.",
    "No. Acceder a funciones y cargos públicos en condiciones de igualdad es del **art. 23.2**."
   ],
-  "truco": "el art. 105 tiene tres letras: **a)** audiencia en la elaboración de normas, **b)** archivos y registros, **c)** procedimiento administrativo."
+  "truco": "Art. 105 tiene tres letras: **a)** audiencia en la elaboración de normas, **b)** acceso a **archivos y registros**, **c)** procedimiento administrativo. Mnemotecnia: \"oír, ver, tramitar\". Lo de lenguas es del art. 3 y el acceso a funciones públicas del 23.2."
  },
  "ce-344": {
   "j": [
@@ -51,7 +51,7 @@
    "No. No dice \"en todo caso\", dice \"cuando proceda\".",
    "No. Ni ley orgánica ni \"en todo caso\"."
   ],
-  "truco": "\"**cuando proceda**\", no \"en todo caso\". Y ley normal, no orgánica."
+  "truco": "\"**Cuando proceda**\", no \"en todo caso\". Y es **ley**, no ley orgánica. Los dos cambios son las trampas habituales de este artículo. La audiencia es la regla, pero admite excepciones que fije la ley."
  },
  "ce-345": {
   "j": [
@@ -60,7 +60,7 @@
    "Es esta. **Reales Decretos acordados en Consejo de Ministros** (**art. 24.1.c Ley 50/1997**).",
    "No. No existe \"Real Decreto del Ministro de la Presidencia\"."
   ],
-  "truco": "Consejo de Ministros → **Real Decreto**. Ministro → **Orden Ministerial**."
+  "truco": "Regla de formas: **Consejo de Ministros → Real Decreto**. **Ministro → Orden Ministerial**. **Presidente → Real Decreto del Presidente** (por ejemplo para crear Ministerios). Y los RD Legislativos y RD-leyes tienen rango de ley, no son reglamentos."
  },
  "ce-346": {
   "j": [
@@ -69,7 +69,7 @@
    "Es esta. Los Ministros ejercen la **potestad reglamentaria en las materias propias de su Departamento** (**art. 4.1.b**).",
    "No. El orden del día lo fija el **Presidente** (art. 2.2.h)."
   ],
-  "truco": "principio **departamental**: cada Ministro manda en lo suyo. El **programa** y el **orden del día** son del Presidente."
+  "truco": "Principio **departamental**: cada Ministro manda en lo suyo, con **potestad reglamentaria en su Departamento**. El **programa político** y el **orden del día** son del **Presidente**. Crear Departamentos también es del Presidente (por RD)."
  },
  "ce-347": {
   "j": [
@@ -78,7 +78,7 @@
    "No. El Presidente lo nombra el Rey, pero **a propuesta del Presidente del Congreso**, no del Consejo de Ministros.",
    "No. La responsabilidad criminal del Presidente la exige la **Sala de lo Penal del Tribunal Supremo** (art. 102)."
   ],
-  "truco": "art. 97: el Gobierno **dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado**, y ejerce la función ejecutiva y la potestad reglamentaria."
+  "truco": "Art. 97: el Gobierno **dirige la política interior y exterior, la Administración civil y militar y la defensa**, y ejerce la **función ejecutiva y la potestad reglamentaria**. Trampas: Secretarios de Estado (no son Gobierno), \"propuesta del Consejo de Ministros\" (propone el Presidente del Congreso), y TC (juzga el Supremo)."
  },
  "ce-348": {
   "j": [
@@ -87,7 +87,7 @@
    "No, sí cesa. Por **pérdida de la confianza parlamentaria**.",
    "No, sí cesa. Por **dimisión o fallecimiento del Presidente**."
   ],
-  "truco": "un Ministro dimite y se le sustituye. Solo el **Presidente** hace caer al Gobierno entero."
+  "truco": "Solo el **Presidente** hace caer al Gobierno entero. Que dimitan algunos Ministros no importa: se les sustituye. Piensa en un equipo: si se va un jugador, se cambia; si se va el capitán (dimisión o muerte), el equipo cesa."
  },
  "ce-349": {
   "j": [
@@ -96,7 +96,7 @@
    "Es esta. Adopta **programas, planes y directrices vinculantes** para todos los órganos de la AGE (**art. 5.1.j**).",
    "No. Crear Departamentos y Secretarías es del **Presidente**, por Real Decreto."
   ],
-  "truco": "\"programas, planes y directrices **vinculantes para toda la AGE**\" = Consejo de Ministros. \"Programa político\" = Presidente."
+  "truco": "Frase pista: \"programas, planes y directrices **vinculantes para toda la AGE**\" = **Consejo de Ministros**. \"Programa político\" y \"directrices de política\" = **Presidente**. El Consejo es el órgano colegiado que ordena a toda la Administración."
  },
  "ce-350": {
   "j": [
@@ -105,7 +105,7 @@
    "No. No son Acuerdos del Consejo de Ministros.",
    "No. \"Resolución\" no es la forma que dice la ley."
   ],
-  "truco": "aunque se llamen \"Comisiones Delegadas del Gobierno\", sus acuerdos son **Órdenes ministeriales**, nunca Reales Decretos."
+  "truco": "Las Comisiones Delegadas son del Gobierno, pero sus acuerdos no son Reales Decretos: son **Órdenes Ministeriales** (del Ministro competente o del de Presidencia si afectan a varios). Se llaman \"Comisiones\", no \"Consejo\"."
  },
  "ce-351": {
   "j": [
@@ -114,7 +114,7 @@
    "No. No es opcional.",
    "No. No depende del Consejo de Estado."
   ],
-  "truco": "la **Secretaría General Técnica** informa **siempre** los anteproyectos y los reglamentos."
+  "truco": "La Secretaría General Técnica informa **siempre** los anteproyectos y reglamentos. \"En todo caso\" es la palabra: no es opcional ni depende de competencias o del Consejo de Estado."
  },
  "ce-352": {
   "j": [
@@ -123,7 +123,7 @@
    "No. No puede presentar proyectos ni al Congreso ni al Senado.",
    "No. No puede aprobar los Presupuestos, ni con autorización."
   ],
-  "truco": "la suspensión solo opera cuando el Gobierno está en funciones **por elecciones generales**, no cuando lo está por otra causa."
+  "truco": "La suspensión de delegaciones legislativas solo opera si el Gobierno entra en funciones **por elecciones generales**. Al Gobierno en funciones le quedan vedados: confianza, presupuestos, proyectos de ley, referéndum y disolver."
  },
  "ce-353": {
   "j": [
@@ -132,7 +132,7 @@
    "No. No son naturales.",
    "No. Treinta no."
   ],
-  "truco": "no confundas la consulta **previa** (15 días **naturales**, art. 26.2) con la **audiencia sobre el texto ya redactado** (15 días **hábiles**)."
+  "truco": "Dos plazos que se confunden: consulta **previa** a redactar (15 días **naturales**, art. 26.2) y audiencia sobre el texto ya redactado (15 días **hábiles**, reducible hasta **7**). Mnemotecnia: \"antes naturales, después hábiles\"."
  },
  "ce-354": {
   "j": [
@@ -141,7 +141,7 @@
    "No. El orden del día lo fija el Presidente.",
    "No. La cuestión de confianza la plantea el Presidente."
   ],
-  "truco": "dos niveles de refrendo: el Presidente refrenda con carácter general, y cada Ministro lo suyo."
+  "truco": "Dos niveles de **refrendo**: el Presidente lo hace con carácter general y cada **Ministro** refrenda en lo que afecte a su Departamento. Las trampas atribuyen al Ministro tareas del Presidente (orden del día, confianza) o de legitimados (recurso de inconstitucionalidad)."
  },
  "ce-355": {
   "j": [
@@ -150,7 +150,7 @@
    "No. Los reglamentos de desarrollo con dictamen del Consejo de Estado los aprueba el Consejo de Ministros.",
    "Es esta. **Estudian los asuntos que afectan a varios Ministerios** y preparan una propuesta conjunta (**art. 6.4.b**)."
   ],
-  "truco": "las Comisiones Delegadas **preparan y filtran**. Las decisiones grandes suben al Consejo de Ministros."
+  "truco": "Las Comisiones Delegadas **preparan y filtran**: estudian asuntos que afectan a varios Ministerios y elaboran una propuesta conjunta antes de que decida el **Consejo de Ministros**. Lo importante (proyectos de ley, Presupuestos, reglamentos) lo aprueba el Consejo."
  },
  "ce-356": {
   "j": [
@@ -159,7 +159,7 @@
    "Es esta. Se adopta por **mayoría absoluta del Congreso** (**art. 113.1**).",
    "No. Los firmantes de una moción **rechazada** no pueden firmar otra en el mismo período de sesiones."
   ],
-  "truco": "moción de censura: **1/10 de los Diputados**, **candidato alternativo**, **5 días** de espera, **mayoría absoluta**. Si fracasa, **sus firmantes quedan quemados** ese período de sesiones."
+  "truco": "Moción de censura: **1/10** de los Diputados, **candidato alternativo**, **5 días** de espera, **mayoría absoluta**. Si se rechaza, sus **firmantes quedan quemados** ese período de sesiones. Mnemotecnia: \"décima, cinco, absoluta y alternativa\"."
  },
  "ce-359": {
   "j": [
@@ -168,7 +168,7 @@
    "No. Tampoco juntos.",
    "No. Continúa **en funciones**, no con plenas competencias."
   ],
-  "truco": "dimisión del Presidente → **cesa todo el Gobierno** → sigue **en funciones** hasta que se invista a otro."
+  "truco": "Dimisión del Presidente → **cesa todo el Gobierno** → sigue **en funciones**, no con plenas competencias, hasta que se invista a otro Presidente. Ninguna Cámara propone nada por sí sola."
  },
  "ce-364": {
   "j": [
@@ -177,7 +177,7 @@
    "No. Las Cortes no convocan.",
    "No. Ídem."
   ],
-  "truco": "cadena de tres pasos: el **Congreso autoriza**, el **Presidente propone**, el **Rey convoca**."
+  "truco": "Cadena del referéndum consultivo: el **Congreso autoriza**, el **Presidente propone**, el **Rey convoca**. Mnemotecnia: \"autoriza-propone-convoca\" en orden inverso a la jerarquía: la que menos manda (Congreso) abre la puerta."
  },
  "ce-175": {
   "j": [
@@ -186,7 +186,7 @@
    "No. No es ante los Presidentes de las Cámaras.",
    "Es esta. **Ante el Congreso, tres meses antes** de la expiración de los del año anterior (**art. 134.3**)."
   ],
-  "truco": "el Gobierno **elabora y presenta** ante el Congreso; las Cortes **examinan, enmiendan y aprueban**. Si no llegan a tiempo, se **prorrogan** los anteriores."
+  "truco": "El Gobierno **elabora y presenta**; el Congreso recibe tres meses antes; las Cortes **examinan, enmiendan y aprueban**. Si no llegan a tiempo, se **prorrogan** los anteriores. \"Tres meses y ante el Congreso\" es el dato."
  },
  "ce-158": {
   "j": [
@@ -195,7 +195,7 @@
    "Es esta. **El Presidente de la CA** tiene la suprema representación de la CA y **la representación ordinaria del Estado en ella** (**art. 152.1**).",
    "No. El Ministro de Política Territorial no."
   ],
-  "truco": "las dos representaciones van en la misma frase y en la **misma persona**. Si una opción las reparte, es falsa."
+  "truco": "Las dos representaciones (suprema de la CA y **ordinaria del Estado** en ella) van en la **misma persona**: el Presidente de la CA. El Delegado del Gobierno representa al **Gobierno**, no al Estado. Si una opción reparte las dos, es falsa."
  },
  "ce-164": {
   "j": [
@@ -204,7 +204,7 @@
    "Es esta. **Solidaridad** y equilibrio económico **adecuado** y justo (**art. 138.1**).",
    "No. Ídem que la b."
   ],
-  "truco": "pregunta de **sinónimos**: \"adecuado\" no es \"apropiado\". Y lo que se atiende en particular es el **hecho insular**."
+  "truco": "Pregunta de **sinónimos**: \"adecuado y justo\", no \"apropiado\". Y es solidaridad (art. 2), no autonomía. En el 138.1 el Estado atiende además al **hecho insular**. Lee palabra por palabra: el examinador cambia una."
  },
  "ce-165": {
   "j": [
@@ -213,7 +213,7 @@
    "No. Marina mercante es del **149**.",
    "No. Armas y explosivos es del **149**."
   ],
-  "truco": "si la materia pide una **regla uniforme en toda España** (moneda, armas, marina, propiedad intelectual, extranjería), es del 149. Si es de **andar por casa** (turismo, montes, ferias), es del 148."
+  "truco": "Si la materia exige una **regla uniforme en toda España** (moneda, armas, marina, propiedad intelectual, extranjería), es del art. **149**. Si es \"de andar por casa\" (montes, turismo, ferias), es del **148**. Los montes y aprovechamientos forestales son de las CCAA."
  },
  "ce-173": {
   "j": [
@@ -222,7 +222,7 @@
    "No. La reforma exige **ley orgánica**, pero el referéndum solo si lo prevé el propio Estatuto.",
    "No. Se aprueban por **ley orgánica**."
   ],
-  "truco": "\"norma institucional **básica**\", nunca \"superior\". Reforma: ley orgánica siempre, referéndum solo si lo pide el Estatuto."
+  "truco": "Estatuto = norma institucional **básica** (no \"superior\") de cada CA, reconocida y amparada por el Estado. Reforma: **ley orgánica** siempre; referéndum solo si el propio Estatuto lo prevé. Se aprueban por ley **orgánica**, nunca ordinaria."
  },
  "ce-181": {
   "j": [
@@ -231,6 +231,6 @@
    "Es esta. **Tráfico y circulación de vehículos a motor** (**art. 149.1.21.ª**).",
    "No. **Sanidad e higiene** es autonómica (148.1.21.ª). Solo la sanidad **exterior** y las bases son estatales."
   ],
-  "truco": "las dos listas comparten materias con matices. Lee el **apellido** de la competencia: \"e higiene\" es autonómica, \"exterior\" es estatal."
+  "truco": "Las listas 148 y 149 comparten materias con matices. Lee el **apellido**: sanidad **e higiene** es autonómica, sanidad **exterior** y bases son estatales; puertos **deportivos** autonómicos, puertos de **interés general** estatales. Tráfico es estatal (149.1.21)."
  }
 }

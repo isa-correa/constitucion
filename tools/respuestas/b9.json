@@ -6,7 +6,7 @@
    "No. Cuela \"organización de los poderes del Estado\", que no es una materia de ley orgánica.",
    "No. Cuela \"valores constitucionales\", que no está en la lista."
   ],
-  "truco": "la lista corta del 81.1 son **tres cosas + las demás previstas**: derechos fundamentales y libertades públicas, Estatutos, régimen electoral general. Si aparece algo más, es trampa."
+  "truco": "La lista corta del 81.1: **derechos fundamentales y libertades públicas**, **Estatutos de Autonomía**, **régimen electoral general** y lo demás que diga la CE. Si aparece \"organización de poderes\" o \"valores constitucionales\", es un añadido falso. Tres cosas + las demás."
  },
  "ce-218": {
   "j": [
@@ -15,7 +15,7 @@
    "No. Tributos y beneficios fiscales son del **art. 133**, ley ordinaria.",
    "No. La Deuda Pública se emite por ley (art. 135), no orgánica."
   ],
-  "truco": "todo lo que huele a **Título VII** (tributos, deuda, bienes públicos, Presupuestos) va por ley **ordinaria**. La ley orgánica es una lista corta y tasada."
+  "truco": "Todo lo que huele a **dinero público** (tributos, Deuda, bienes de dominio público, Presupuestos) es ley **ordinaria**: es el Título VII. La ley orgánica es una lista corta y tasada de cuestiones de derechos, territorio y elecciones. Sigue el dinero: ordinaria; sigue los derechos: orgánica."
  },
  "ce-219": {
   "j": [
@@ -24,7 +24,7 @@
    "Es esta. Se someten al Congreso en los **30 días siguientes a su promulgación** (**art. 86.2**).",
    "No. Los convalida solo el **Congreso**. El Senado no interviene en esta votación."
   ],
-  "truco": "decreto-ley, 30 días, y decide **solo el Congreso**. El Senado queda fuera de este trámite."
+  "truco": "Decreto-ley = urgencia: **lo dicta el Gobierno** (nada de delegación) y el **Congreso** lo vota en 30 días. Tiene **rango de ley**, a diferencia del Real Decreto, que es un reglamento. Si la opción lo iguala con un RD o mete al Senado, es falsa."
  },
  "ce-220": {
   "j": [
@@ -33,7 +33,7 @@
    "No. No se pronuncian \"conjuntamente\" Congreso y Senado.",
    "Es esta. Durante esos 30 días, las Cortes **pueden tramitarlos como proyectos de ley por el procedimiento de urgencia** (**art. 86.3**)."
   ],
-  "truco": "dos pasos distintos: **convalidar** (Congreso, 30 días) y, además, **tramitar como ley** (Cortes, procedimiento de urgencia, en ese mismo plazo)."
+  "truco": "Dos caminos distintos para un decreto-ley: **convalidar** (Congreso, 30 días) y, **además**, **tramitarlo como proyecto de ley** (Cortes, por urgencia, en ese mismo plazo). La frase \"delimitarán con precisión el objeto y alcance\" es de la delegación legislativa, no del decreto-ley."
  },
  "ce-221": {
   "j": [
@@ -42,7 +42,7 @@
    "No. La ley de transferencia es del art. 150.2.",
    "Es esta. **Ley de bases** para textos articulados (**art. 82.2**)."
   ],
-  "truco": "**bases → articulado**. **Ordinaria → refundido**."
+  "truco": "Bases → **articulado**. Ordinaria → **refundido**. Piensa en un edificio: la ley de bases son los **planos generales** y el texto articulado es el edificio construido; refundir es juntar varios textos ya existentes, para eso basta una ley ordinaria."
  },
  "ce-222": {
   "j": [
@@ -51,7 +51,7 @@
    "No. La ley de transferencia es del art. 150.2.",
    "No. La ley de armonización es del art. 150.3."
   ],
-  "truco": "el art. 93 es la puerta constitucional de la integración europea. Por eso pide ley orgánica, el escalón más alto por debajo de reformar la propia CE."
+  "truco": "Ceder competencias a la UE es lo más grave que puede hacer un Estado sin reformar la CE: por eso exige **ley orgánica**. Los distractores (transferencia, armonización) son del 150, que es de CCAA, no de organizaciones internacionales."
  },
  "ce-223": {
   "j": [
@@ -60,7 +60,7 @@
    "No. El Ministerio de Defensa no autoriza nada: no es quien consiente en nombre del Estado.",
    "No. Las Cortes solas bastan. No hay \"consentimiento conjunto\" con el Ministerio."
   ],
-  "truco": "las cinco letras del 94.1: **político, militar, territorio o derechos del Título I, dinero, ley**. Si es militar, hay que pasar por las Cortes."
+  "truco": "Los cinco supuestos del 94.1 con la frase **Polí-Mili-Terri-Dinero-Ley**. Si el tratado es **militar**, pasa por las **Cortes**, no por una ley orgánica ni por el Ministerio de Defensa. El Ministerio ejecuta, no consiente en nombre del Estado."
  },
  "ce-224": {
   "j": [
@@ -69,7 +69,7 @@
    "No. La vigencia del DNI tampoco.",
    "Es esta. El cuarto límite es el **Derecho electoral general** (**art. 86.1**)."
   ],
-  "truco": "las cuatro materias vedadas al decreto-ley, de memoria: **instituciones básicas, Título I, régimen de las CCAA y Derecho electoral general**."
+  "truco": "Cuatro materias vedadas al decreto-ley: **instituciones, Título I, CCAA, electoral**. Si te piden el cuarto, es **Derecho electoral general**: Seguridad Social, DNI o contencioso-administrativo son inventados."
  },
  "ce-225": {
   "j": [
@@ -78,7 +78,7 @@
    "No. El **Derecho electoral general** sí es límite.",
    "No. La **libertad ideológica, religiosa y de culto** (art. 16) es un derecho fundamental del Título I: límite."
   ],
-  "truco": "las otras tres opciones son límites clarísimos (CCAA, electoral, derechos fundamentales). La que sobra es la de la **familia**, que va por principios rectores."
+  "truco": "Los límites del 86 son derechos del **Título I**, pero los **principios rectores** (familia, art. 39) no son \"derechos y libertades\" en sentido estricto, así que un decreto-ley sí puede tocarlos. Las otras tres (CCAA, electoral, libertad religiosa) son límites clarísimos."
  },
  "ce-226": {
   "j": [
@@ -87,7 +87,7 @@
    "No. Mezcla las cosas: la ley de bases es de la delegación, no del decreto-ley.",
    "Es esta. **Decreto-ley**: provisional, del Gobierno, por extraordinaria y urgente necesidad (**art. 86**). **Decreto legislativo**: delegación de las Cortes en el Gobierno (**art. 82**)."
   ],
-  "truco": "**decreto-ley** = el Gobierno actúa por **urgencia** y luego el Congreso lo convalida. **Decreto legislativo** = las Cortes **delegan** primero."
+  "truco": "Decreto-**ley** = **urgencia**, lo dicta el Gobierno solo y las Cortes lo validan después. Decreto **legislativo** = **delegación**: las Cortes autorizan antes. Una mnemotecnia: \"ley\" = Gobierno actúa y luego pide permiso; \"legislativo\" = pide permiso y luego actúa."
  },
  "ce-227": {
   "j": [
@@ -96,7 +96,7 @@
    "No. \"Texto refundido\" es el contenido, no el título que recibe la disposición.",
    "No. Los Reales Decretos son reglamentos."
   ],
-  "truco": "legislación **delegada** → Decreto **Legislativo**. Legislación de **urgencia** → Decreto-**ley**."
+  "truco": "**Delegada → Legislativo**. **Urgencia → Decreto-ley**. El nombre del decreto delata de dónde viene su poder: del legislador (delegación) o de la urgencia (necesidad). Texto refundido es el contenido, no el título."
  },
  "ce-228": {
   "j": [
@@ -105,7 +105,7 @@
    "No. La inhabilitación judicial tampoco.",
    "No. La incapacitación civil tampoco."
   ],
-  "truco": "la frase del 68.5 es corta: \"**pleno uso de sus derechos políticos**\". Las demás opciones son consecuencias, no la regla."
+  "truco": "La frase del 68.5 es corta: \"**pleno uso de sus derechos políticos**\". Mayoría de edad, inhabilitación e incapacitación son consecuencias o detalles que no aparecen: la CE solo exige estar en pleno uso de los derechos políticos."
  },
  "ce-229": {
   "j": [
@@ -114,7 +114,7 @@
    "No. La Mesa del Senado no está en la lista.",
    "No. Tampoco el Congreso por mayoría simple."
   ],
-  "truco": "tres llaves: el **Gobierno**, la **Diputación Permanente** o la **mayoría absoluta** (no simple) de los miembros de cualquiera de las Cámaras."
+  "truco": "Tres llaves para una sesión extraordinaria: el **Gobierno**, la **Diputación Permanente** o la **mayoría absoluta** (nunca simple) de los miembros de una Cámara. Piensa: quien manda (Gobierno), quien guarda (Diputación) o una mayoría fuerte."
  },
  "ce-230": {
   "j": [
@@ -123,7 +123,7 @@
    "No. Ser miembro del Gobierno no es excepción.",
    "No. Tampoco ser miembro de una Asamblea autonómica."
   ],
-  "truco": "el art. 67.1 no tiene excepciones."
+  "truco": "La respuesta más corta es \"No\". El 67.1 no admite ninguna excepción: ni por ser del Gobierno, ni por ser de una Asamblea autonómica. Cuanto más simple y tajante, más probable que sea la correcta en preguntas de incompatibilidad."
  },
  "ce-231": {
   "j": [
@@ -132,7 +132,7 @@
    "No. \"Autoritario\" no se usa.",
    "No. \"Preceptivo\" no se usa."
   ],
-  "truco": "**mandato imperativo**: no puede un partido ni los votantes dar órdenes vinculantes."
+  "truco": "**Mandato imperativo**: el parlamentario no está atado a órdenes de su partido ni de sus votantes. Es lo que lo diferencia de un delegado. Mnemotecnia: \"imperativo = me mandan\", y está prohibido que te manden."
  },
  "ce-232": {
   "j": [
@@ -141,7 +141,7 @@
    "No. Un mes no.",
    "No. Diez días no."
   ],
-  "truco": "el Rey **sanciona, promulga y ordena publicar** en quince días. Es un trámite reglado."
+  "truco": "Cuenta los plazos de la ley: Senado **2 meses** (20 días si urge), Rey **15 días**. Los \"20 días\" son del Senado urgente, no del Rey. El Rey **sanciona, promulga y ordena publicar** todo en esos quince días."
  },
  "ce-233": {
   "j": [
@@ -150,7 +150,7 @@
    "No. El **régimen electoral general** es materia de ley orgánica, y la iniciativa popular no puede con leyes orgánicas.",
    "No. Las **materias tributarias** también están excluidas."
   ],
-  "truco": "cuatro puertas cerradas a la iniciativa popular: **ley orgánica, tributos, asuntos internacionales y prerrogativa de gracia** (indultos). Todo lo demás está abierto."
+  "truco": "**Cuatro puertas cerradas** a la iniciativa popular: ley **orgánica**, **tributos**, asuntos **internacionales** y **prerrogativa de gracia** (indultos). Todo lo demás (como Seguridad Social) está abierto. Fórmula: \"O-T-I-I\": Orgánica, Tributos, Internacional, Indulto."
  },
  "ce-234": {
   "j": [
@@ -159,7 +159,7 @@
    "Es esta. Forman parte del ordenamiento interno cuando se **publican oficialmente en España** (**art. 96.1**).",
    "No. La autorización de las Cortes es un trámite previo, no el momento en que entran en el ordenamiento."
   ],
-  "truco": "tratado válido + **BOE** = parte del ordenamiento español."
+  "truco": "Un tratado válido forma parte del ordenamiento español cuando se **publica en el BOE**. Firma, ratificación y autorización son pasos previos: no bastan. Mnemotecnia: \"tratado + BOE = ley de casa\"."
  },
  "ce-235": {
   "j": [
@@ -168,7 +168,7 @@
    "Es esta. Públicas, salvo acuerdo en contrario por **mayoría absoluta** en cada Cámara o con arreglo al Reglamento (**art. 80**).",
    "No. No es mayoría simple, es **absoluta**."
   ],
-  "truco": "sesión extraordinaria y sesión secreta: las dos se piden con **mayoría absoluta**."
+  "truco": "Sesión pública salvo acuerdo por **mayoría absoluta**. Mismo número que la sesión extraordinaria: en el Título III, cuando algo se hace \"extraordinario\" o \"secreto\", suele pedir **mayoría absoluta**. La simple es para lo ordinario."
  },
  "ce-236": {
   "j": [
@@ -177,7 +177,7 @@
    "No. La delegación no queda en suspenso.",
    "No. No puede adelantarse al trámite."
   ],
-  "truco": "el Gobierno **se opone**. Si las Cortes quieren, pueden presentar una proposición de ley para derogar la ley de delegación."
+  "truco": "El Gobierno se **opone** a la tramitación de una proposición o enmienda contraria a una delegación en vigor. No suspende la delegación ni se anticipa. Si las Cortes insisten, pueden presentar una proposición para **derogar** la ley de delegación."
  },
  "ce-237": {
   "j": [
@@ -186,7 +186,7 @@
    "Es esta. **Veinte días naturales** (**art. 90.3**).",
    "No. Quince días naturales no."
   ],
-  "truco": "Senado: **2 meses** ordinario, **20 días naturales** si es urgente. El reloj corre desde que el Senado **recibe** el texto."
+  "truco": "Senado: **2 meses** normal, **20 días naturales** urgente (urgente = Gobierno o Congreso lo declaran). El plazo corre desde que el Senado **recibe** el texto. La palabra \"naturales\" distingue estos 20 días de los hábiles."
  },
  "ce-238": {
   "j": [
@@ -195,6 +195,6 @@
    "No. No son tres meses.",
    "No. Ni tres meses ni desde la remisión."
   ],
-  "truco": "**dos meses, desde que lo recibe**."
+  "truco": "Dos datos: **2 meses** y **desde la recepción** (no desde la remisión). Si la opción dice \"tres meses\" o \"remisión\", es trampa. Piensa: el reloj empieza cuando el Senado tiene el papel en la mano."
  }
 }

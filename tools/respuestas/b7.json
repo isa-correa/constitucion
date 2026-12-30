@@ -6,7 +6,7 @@
    "No. Las Cortes **aprueban**, pero eso es el primer paso. Ratificar es decir \"sí\" en las urnas.",
    "No. El Gobierno no interviene en la aprobación de la Constitución."
   ],
-  "truco": "tres verbos, tres sujetos, en orden. Las Cortes **aprueban** (31-X), el pueblo **ratifica** (6-XII) y el Rey **sanciona** (27-XII). Es como una ley normal, pero con referéndum en medio."
+  "truco": "Piensa en una ley normal con un paso extra: las Cortes la **aprueban** (31 octubre), el pueblo la **ratifica** en referéndum (6 diciembre) y el Rey la **sanciona** (27 diciembre). Orden de fechas = orden de los verbos: aprueba, ratifica, sanciona. Si te preguntan \"quién ratifica\", nunca es el Rey."
  },
  "ce-011": {
   "j": [
@@ -15,7 +15,7 @@
    "No. Mezcla justicia y libertad con igualdad, que no está aquí.",
    "No. La **convivencia democrática** viene después, en la lista de voluntades (garantizar la convivencia democrática)."
   ],
-  "truco": "Preámbulo = **tres** (justicia, libertad, seguridad). Art. 1.1 = **cuatro** (libertad, justicia, igualdad y pluralismo político). La igualdad solo entra en el art. 1."
+  "truco": "Cuenta con los dedos: Preámbulo = **3** (justicia, libertad, seguridad). Art. 1.1 = **4** (libertad, justicia, igualdad, pluralismo político). La **igualdad** es el intruso: solo aparece en el art. 1. Si la opción empieza por \"la igualdad…\" y es del Preámbulo, descártala."
  },
  "ce-013": {
   "j": [
@@ -24,7 +24,7 @@
    "Es esta. **III Cortes** (legislativo), **IV Gobierno** (ejecutivo), **VI Poder Judicial**.",
    "No. Todo desordenado."
   ],
-  "truco": "sigue el orden lógico de una ley: primero quien la **hace** (III), luego quien la **cumple** (IV), por último quien **juzga** si se cumple (VI). El V es el puente entre Gobierno y Cortes."
+  "truco": "Piensa en cómo nace y vive una norma: primero alguien la **hace** (Cortes, Título III), luego alguien la **cumple** (Gobierno, IV) y al final alguien **juzga** si se cumple (Judicial, VI). El V es el puente entre Gobierno y Cortes (control). III, IV, V, VI: hacer, cumplir, conectar, juzgar."
  },
  "ce-022": {
   "j": [
@@ -33,7 +33,7 @@
    "No. La libertad de enseñanza es del **art. 27**, un derecho fundamental.",
    "No. El libre desarrollo de la personalidad es del **art. 10**, la base de todo el Título I."
   ],
-  "truco": "los principios rectores son los **arts. 39 a 52**. Si el artículo cae entre el 39 y el 52, es principio rector. Fuera de ahí no."
+  "truco": "Un principio rector es lo que el Estado **se compromete a procurar**, no un derecho que puedas exigir directamente. Los arts. **39 a 52** son todos así (familia, salud, vivienda, trabajadores en el extranjero...). Si el artículo cae en esa franja, es principio rector, aunque suene a derecho."
  },
  "ce-023": {
   "j": [
@@ -42,7 +42,7 @@
    "No. La propiedad privada es del **art. 33**, Sección 2ª.",
    "No. La elección de profesión u oficio es del **art. 35**, Sección 2ª."
   ],
-  "truco": "los derechos fundamentales son los **arts. 15 a 29** (más la objeción de conciencia del 30.2). Todo lo que esté entre el 30 y el 38 son derechos de la Sección 2ª, y del 39 en adelante, principios."
+  "truco": "Regla de oro para clasificar: mira el **número**. **15 a 29** = derechos fundamentales (con amparo), 30 a 38 = derechos y deberes de la Sección 2ª (sin amparo), 39 a 52 = principios rectores. Cátedra, reunión, petición... están en el 20 y el 29: dentro. Matrimonio (32), propiedad (33) y profesión (35): fuera."
  },
  "ce-026": {
   "j": [
@@ -51,7 +51,7 @@
    "Es esta. El **art. 29** (petición) está en la Sección 1ª: es un **derecho fundamental**.",
    "No. No es un \"valor social\": los valores son los del art. 1.1."
   ],
-  "truco": "el **29** es la frontera: último derecho fundamental. El 30 ya cambia de sección."
+  "truco": "Imagina el 29 como la **valla** del recinto de los derechos fundamentales: el 29 (petición) es el último que cabe dentro. El 30 (defender España) ya está fuera, en la Sección 2ª. Si dudas con un derecho, pregúntate: ¿su artículo es el 29 o menos? Entonces es fundamental."
  },
  "ce-031": {
   "j": [
@@ -60,7 +60,7 @@
    "No. La asistencia de abogado es del **art. 17.3**, derechos del detenido.",
    "No. No declarar es del **art. 17.3** también."
   ],
-  "truco": "el art. 17 en cuatro tiempos: **17.1** libertad, **17.2** las 72 horas, **17.3** tus derechos si te detienen, **17.4** habeas corpus (el \"sácame de aquí\" ante un juez)."
+  "truco": "Nemotecnia del art. 17: **1** libertad (el principio), **2** las 72 horas (el reloj), **3** tus derechos al ser detenido (abogado, silencio), **4** habeas corpus (el \"sácame de aquí\" ante un juez). El habeas corpus no cuenta las horas ni da abogado: pone a la persona **ante el juez**."
  },
  "ce-033": {
   "j": [
@@ -69,7 +69,7 @@
    "No. El Título VII es Economía y Hacienda, y ahí no está.",
    "No. El amparo solo vale para los **arts. 14 a 29** (y el 30.2). El 37 no entra."
   ],
-  "truco": "el amparo se queda en la **Sección 1ª**. Todo lo de la Sección 2ª (como el art. 37) no se puede llevar al TC por amparo."
+  "truco": "El amparo solo cubre la **Sección 1ª** (arts. 14 a 29 y objeción de conciencia). La negociación colectiva es del **37**, Sección 2ª: tiene garantía de ley, pero **sin amparo ante el TC**. Cuanto más alto el número, más débil la protección: 14-29 amparo, 30-38 solo ley, 39-52 solo informan."
  },
  "ce-034": {
   "j": [
@@ -78,7 +78,7 @@
    "No. El Título Preliminar son los arts. 1 a 9. El art. 22 está en el Título I.",
    "No. El 22 está en la **Sección 1ª** (derechos fundamentales), no en la 2ª."
   ],
-  "truco": "todo lo que **perjudica** a una asociación (disolver, suspender) lo decide un **juez**. La Administración solo la **inscribe**, y solo para que conste."
+  "truco": "Regla fácil del art. 22: lo que **perjudica** a una asociación (disolverla o suspenderla) solo puede decidirlo un **juez**. La Administración solo la **inscribe** en un registro, y solo para que conste (publicidad), no para dar permiso. Inscribir ≠ autorizar."
  },
  "ce-035": {
   "j": [
@@ -87,7 +87,7 @@
    "No. Lo gratuito y obligatorio es la **enseñanza básica** (27.4), no la superior.",
    "No. Mezcla educación con el **derecho de petición**, que es del art. 29."
   ],
-  "truco": "el art. 27 es el más largo: **10 apartados**. Los que más caen: **27.4** (básica gratuita y obligatoria), **27.6** (libertad de crear centros), **27.8** (inspección y homologación), **27.10** (autonomía universitaria)."
+  "truco": "El 27 es el artículo más largo del Título I, con diez apartados. Los tres que más caen: **27.4** básica obligatoria y gratuita, **27.6** libertad de crear centros, **27.8** inspección y homologación del sistema. Si la opción habla de \"gratuidad de la enseñanza superior\", es falsa: solo es gratuita la **básica**."
  },
  "ce-036": {
   "j": [
@@ -96,7 +96,7 @@
    "Es esta. El **art. 34.1** habla de fundaciones para fines de **interés general**.",
    "No. \"Obligado cumplimiento\" no tiene nada que ver con este artículo."
   ],
-  "truco": "tres expresiones parecidas en artículos vecinos: **interés general** (34, fundaciones), **utilidad pública o interés social** (33.3, expropiación), **función social** (33.2, propiedad)."
+  "truco": "Tres artículos vecinos con tres expresiones parecidas: **interés general** (34, fundaciones), **utilidad pública o interés social** (33.3, expropiar) y **función social** (33.2, propiedad). Truco: la fundación es \"de todos\", así que interés **general**; expropiar es quitar algo, por eso \"utilidad pública\"."
  },
  "ce-041": {
   "j": [
@@ -105,7 +105,7 @@
    "No. El matrimonio es del **art. 32**, Sección 2ª.",
    "No. El medio ambiente es del **art. 45**, un principio rector."
   ],
-  "truco": "ojo con la palabra \"veraz\": en el 20.1.d lo veraz es la **información**. La opinión no tiene que ser veraz."
+  "truco": "La palabra clave es **veraz**: lo que tiene que ser veraz es la **información**, no las opiniones. Las opiniones son libres (20.1.a), la información se comprueba. Y está en el 20, dentro de los derechos fundamentales; el medio ambiente (45) y la negociación (37) son de otras franjas."
  },
  "ce-042": {
   "j": [
@@ -114,7 +114,7 @@
    "Es esta. El **derecho de petición** (**art. 29**) es un derecho fundamental.",
    "No. La negociación colectiva es del **art. 37**, Sección 2ª."
   ],
-  "truco": "derechos fundamentales = arts. 15 a 29. El de **petición** es el último de la lista."
+  "truco": "Los derechos fundamentales terminan en el **29**, y el último es el de petición. Los otros tres distractores están en franjas más bajas de protección: propiedad (33) y negociación (37) son Sección 2ª, vivienda (47) es principio rector. Pregúntate siempre en qué franja de números cae."
  },
  "ce-167": {
   "j": [
@@ -123,7 +123,7 @@
    "Es esta. El **art. 21.1** dice que el ejercicio del derecho de reunión **no necesita autorización previa**.",
    "No. Tampoco de la alcaldía."
   ],
-  "truco": "**comunicar no es pedir permiso**. En reuniones en lugares de tránsito público solo hay que **avisar** a la autoridad, que puede prohibirla solo si hay razones fundadas de alteración del orden público."
+  "truco": "**Comunicar no es pedir permiso**. Reunión: sin autorización previa. Solo en lugares de tránsito público (calles, plazas) hay que **avisar** a la autoridad, que puede prohibirla únicamente si ve razones fundadas de alteración del orden público con peligro. Es un aviso, no una licencia."
  },
  "ce-176": {
   "j": [
@@ -132,7 +132,7 @@
    "Es esta. El **art. 17.4** dice que la ley determinará el plazo máximo de la **prisión provisional**.",
    "No. No es por reglamento, sino **por ley**."
   ],
-  "truco": "el art. 17 tiene dos plazos y solo uno lleva número: **detención = 72 horas**, **prisión provisional = \"por ley\"**. Si te dan una cifra para la prisión provisional, es trampa."
+  "truco": "El art. 17 tiene dos plazos y solo uno lleva número: **detención = 72 horas** (corta, cuestión de horas), **prisión provisional = \"por ley\"**. Si te dan una cifra para la prisión provisional, es trampa. Corto y exacto para detener, largo y legal para encarcelar."
  },
  "ce-106": {
   "j": [
@@ -141,7 +141,7 @@
    "No. Los **conflictos de competencia** reparten competencias entre Estado y CCAA.",
    "No. Mete los conflictos de competencia, que son de otro título."
   ],
-  "truco": "lo que declara inconstitucional una norma son **dos**: recurso y cuestión. Amparo = protege a una persona. Conflictos = reparte competencias."
+  "truco": "Dos preguntas para distinguir: ¿**declara inconstitucional una ley**? Entonces es **recurso** o **cuestión**. ¿**Protege a una persona** concreta? Es **amparo**. ¿**Reparte competencias**? Son **conflictos**. Recurso lo plantean órganos o parlamentarios, cuestión la plantea un **juez**."
  },
  "ce-084": {
   "j": [
@@ -150,7 +150,7 @@
    "No. Tampoco \"representativas\".",
    "No. Tampoco \"profesionales\"."
   ],
-  "truco": "la palabra es **constitucionales**, y la excepción es una sola: la **Regencia**."
+  "truco": "La palabra es **constitucionales**: ni \"políticas\" ni \"representativas\". La consorte de la Reina no pasa por funciones del Estado, con una sola excepción: la **Regencia**. Memoriza: consorte = ninguna función constitucional, salvo regencia."
  },
  "ce-155": {
   "j": [
@@ -159,7 +159,7 @@
    "No. Tampoco para el Presidente.",
    "No. Además tampoco se puede acumular el acta de una Asamblea autonómica con la de Diputado."
   ],
-  "truco": "el art. 67.1 son **dos prohibiciones** seguidas, sin excepciones. Si una opción abre la puerta a alguien, es falsa."
+  "truco": "El 67.1 son **dos prohibiciones** y ninguna tiene excepción: no ser de las dos Cámaras y no acumular acta autonómica con la de Diputado. Si una opción dice \"salvo\", \"excepto\" o \"pero sí\", es falsa. Los miembros del Gobierno pueden ser parlamentarios, pero eso es otra regla (art. 98)."
  },
  "ce-161": {
   "j": [
@@ -168,7 +168,7 @@
    "No. Ni 250 ni 350.",
    "No. No es una cifra exacta de 300."
   ],
-  "truco": "la CE da la **horquilla** (300 a 400) y la ley electoral fija el número exacto (**350**). Cifra exacta en el artículo = sospecha."
+  "truco": "La Constitución solo da la **horquilla** (300 a 400); el número exacto (**350**) lo pone la ley electoral. Si una opción da una cifra cerrada para la CE, sospecha. Regla: la CE flexible, la ley concreta."
  },
  "ce-166": {
   "j": [
@@ -177,7 +177,7 @@
    "No. Modificar normas **reglamentarias** no obliga. Hace falta que modifiquen o deroguen una **ley**.",
    "Es esta. El **art. 94.1.e** exige autorización de las Cortes para los tratados que **exijan medidas legislativas** para su ejecución (o modifiquen una ley)."
   ],
-  "truco": "las cinco letras del 94.1, en orden: **político**, **militar**, **territorio o derechos del Título I**, **dinero** (Hacienda) y **ley**. Regla fácil: si toca una **ley**, necesita a las Cortes. Si solo toca un reglamento, no."
+  "truco": "Memoriza las cinco letras del 94.1 con la frase \"**Polí-Mili-Terri-Dinero-Ley**\": político, militar, territorio y derechos del Título I, Hacienda, y lo que toque una **ley**. Si el tratado modifica una ley o exige leyes, necesita a las Cortes. Un simple **reglamento** no basta."
  },
  "ce-171": {
   "j": [
@@ -186,7 +186,7 @@
    "Es esta. En las causas contra Diputados y Senadores es competente la **Sala de lo Penal del Tribunal Supremo** (**art. 71.3**).",
    "No. La Sala de lo Contencioso no lleva causas penales."
   ],
-  "truco": "el art. 71 en escalera: **71.1** no te pueden perseguir por lo que dices (**inviolabilidad**), **71.2** no te detienen salvo flagrante delito (**inmunidad**) y **71.3** te juzga el Supremo en lo penal (**aforamiento**)."
+  "truco": "Escalera del art. 71: **71.1** no pueden perseguirte por lo que dices (inviolabilidad), **71.2** no te detienen salvo flagrante delito y para procesarte hace falta permiso de tu Cámara (inmunidad), **71.3** te juzga el **Supremo, Sala de lo Penal** (aforamiento). Opiniones, detención, juicio."
  },
  "ce-174": {
   "j": [
@@ -195,6 +195,6 @@
    "Es esta. Con proyectos **urgentes**, los dos meses se reducen a **veinte días naturales** (**art. 90.3**).",
    "No. El Rey sanciona en **quince días**, no veinte."
   ],
-  "truco": "los números del trámite: **2 meses** el Senado · **20 días** si es urgente · **mayoría absoluta** del Congreso contra el veto · **mayoría simple** pasados dos meses · **15 días** para la sanción."
+  "truco": "Los números del trámite en el Senado: **2 meses** para vetar o enmendar, **20 días naturales** si es urgente. Veto levantado por **mayoría absoluta** del Congreso (o simple si pasan 2 meses). Rey: **15 días** para sancionar. 2, 20, 15: \"dos meses, veinte urgente, quince el Rey\"."
  }
 }
