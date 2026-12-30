@@ -1,0 +1,195 @@
+@ce-302 a
+a: Es esta. **Una décima parte de los Diputados** y **mayoría absoluta** para adoptarla (**art. 113.1 y 113.2**).
+b: No. La moción de censura no la plantea el Presidente: es la **cuestión de confianza** la que plantea él, y basta mayoría simple.
+c: No. Es la **décima** parte, no la quinta.
+d: No. No puede votarse hasta pasados **cinco días** desde su presentación.
+! Truco: **censura** = la proponen los Diputados (1/10) y exige mayoría **absoluta**. **Confianza** = la plantea el Presidente y basta mayoría **simple**.
+
+@ce-303 a
+a: Es esta. **Solidariamente ante el Congreso de los Diputados** (**art. 108**).
+b: No. El Senado no controla políticamente al Gobierno de esta forma.
+c: No. No responde ante el Rey.
+d: No. No responde ante sí mismo.
+! Truco: el control político del Gobierno (censura, confianza, art. 108) va siempre al **Congreso**, nunca al Senado ni al Rey.
+
+@ce-304 c
+a: No. Resolver conflictos entre Ministerios es del **Presidente** (art. 2.2.l).
+b: No. Dirigir la política de defensa es del **Presidente** (art. 2.2.f).
+c: Es esta. El Consejo de Ministros **crea, modifica y suprime los órganos directivos** de los Departamentos (**art. 5.1.i**).
+d: No. Representar al Gobierno es del **Presidente** (art. 2.2.a).
+! Truco: el **Presidente** decide sobre los Departamentos como bloques (crearlos, dirigir su política, resolver conflictos). El **Consejo de Ministros** entra un escalón por debajo, en sus órganos directivos.
+
+@ce-305 b
+a: No. Los Presupuestos los aprueba el **Consejo de Ministros**.
+b: Es esta. **Establecer el programa político y determinar las directrices de la política interior y exterior** (**art. 2.2.b**).
+c: No. Alarma y excepción las declara el **Consejo de Ministros**.
+d: No. Los tratados los acuerda el **Consejo de Ministros**.
+! Truco: Presupuestos, estados excepcionales y tratados: siempre **Consejo de Ministros**, que es colegiado. Marcar el **rumbo político** es del Presidente.
+
+@ce-306 c
+a: No. No siempre son Ministros.
+b: No. Son miembros del Gobierno.
+c: Es esta. Pueden ser **Ministros o no**: si asumen un Departamento, además son Ministros (**art. 3.2**).
+d: No. Sí asisten, porque son miembros del Gobierno.
+! Truco: un Vicepresidente que lleva un Departamento es además Ministro. Si no lo lleva, es Vicepresidente a secas.
+
+@ce-307 a
+a: Es esta. **Presidente, Vicepresidente o Vicepresidentes (en su caso) y Ministros** (**art. 1.2**).
+b: No. El Consejo de Ministros y las Comisiones Delegadas son **órganos del Gobierno**, no sus miembros.
+c: No. Los Secretarios de Estado **no** son miembros del Gobierno.
+d: No. Ídem.
+! Truco: igual que el art. 98.1 CE: los **Secretarios de Estado** quedan siempre fuera. El Consejo de Ministros es donde se **reúnen** los miembros, no un miembro más.
+
+@ce-308 c
+a: No. El Subsecretario no suple al Ministro.
+b: No. Los Secretarios de Estado tampoco.
+c: Es esta. Lo determina el **Real Decreto del Presidente**, y la suplencia recae **en otro miembro del Gobierno** (**art. 13.2**).
+d: No. El Ministro saliente no decide.
+! Truco: no confundas con la suplencia del **Presidente** (art. 13.1), que recae en los **Vicepresidentes** por orden de prelación y, si no, en los Ministros.
+
+@ce-309 b
+a: No. No son públicas.
+b: Es esta. Las deliberaciones del Consejo de Ministros **serán secretas** (**art. 5.3**).
+c: No. Ni públicas ni excepciones.
+d: No. No hay excepción por interés público.
+! Truco: el mismo **secreto** vale para las Comisiones Delegadas (art. 6.5). La Comisión General de Secretarios de Estado y Subsecretarios usa la palabra **reservadas**.
+
+@ce-320 a
+a: Es esta. **1.º Real Decreto del Presidente o acordado en Consejo de Ministros. 2.º Orden Ministerial** (**art. 24.2**).
+b: No. Separa el Real Decreto del Consejo y el del Presidente en escalones distintos, cuando están en el mismo.
+c: No. Los RD Legislativos y los RD-leyes tienen rango de **ley**, no son reglamentos.
+d: No. Los pone en escalones separados, cuando los dos Reales Decretos van juntos.
+! Truco: la jerarquía de **reglamentos** es de **dos escalones**: **Real Decreto** y **Orden Ministerial**.
+
+@ce-321 d
+a: No. Un RD acordado en Consejo de Ministros no es lo que dice la ley para este caso.
+b: No. No existe "Decreto del Presidente" en esta fórmula.
+c: No. No existe "Real Decreto del Ministro más antiguo".
+d: Es esta. **Orden del Ministro de la Presidencia**, a propuesta de los Ministros interesados (**art. 24.1.f**).
+! Truco: Orden Ministerial normal = la firma el titular. Si afecta a **varios Departamentos**, la firma siempre el **Ministro de la Presidencia**.
+
+@ce-322 b
+a: No. Los Ministros son miembros del Gobierno, no órganos de apoyo.
+b: Es esta. **Secretarios de Estado, Comisión General de Secretarios de Estado y Subsecretarios, Secretariado del Gobierno y Gabinetes** (**Capítulo II**, arts. 7 a 10).
+c: No. Los Vicepresidentes son miembros del Gobierno.
+d: No. Los Subsecretarios y los Secretarios Generales Técnicos no están en esa lista.
+! Truco: **miembros** del Gobierno (Presidente, Vicepresidentes, Ministros) frente a **órganos de apoyo** (Secretarios de Estado, la Comisión, el Secretariado y los Gabinetes).
+
+@ce-323 d
+a: No. Los servicios comunes los dirige el **Subsecretario**.
+b: No. Examinar cuestiones generales es de la **Comisión General** y de las Comisiones Delegadas.
+c: No. Los titulares de los órganos directivos son los **Directores Generales** y similares.
+d: Es esta. Son **órganos superiores directamente responsables de la ejecución de la acción del Gobierno** en un sector de actividad (**art. 7.1**).
+! Truco: **órganos superiores** (Ministros y Secretarios de Estado) frente a **órganos directivos** (Subsecretarios, Secretarios Generales, Directores Generales).
+
+@ce-324 a
+a: Es esta. Son órganos de **apoyo político y técnico** del Presidente, Vicepresidentes, Ministros y Secretarios de Estado (**art. 10.1**).
+b: No. Añade Subsecretarios y Directores Generales, que no están.
+c: No. Ídem con Subsecretarios y Secretarios Generales.
+d: No. Los miembros de los Gabinetes **no pueden** adoptar actos o resoluciones propios de órganos de la AGE.
+! Truco: los Gabinetes **asesoran y apoyan**, pero no firman resoluciones. Son el equipo de confianza del político.
+
+@ce-325 b
+a: Es correcta. La Comisión General analiza las Órdenes del Ministro de la Presidencia que afectan a varios Departamentos.
+b: Es esta, la incorrecta. **No puede adoptar acuerdos por delegación del Gobierno** (**art. 8.4**).
+c: Es correcta. Puede asistir el Director del Gabinete del Presidente, según la materia.
+d: Es correcta. Puede asistir quien titule la Secretaría General de Financiación Autonómica y Local.
+! Truco: la Comisión General **filtra** los asuntos antes del Consejo de Ministros, pero nunca decide en su lugar.
+
+@ce-326 c
+a: No. No es el Vicepresidente Primero.
+b: No. No es el portavoz.
+c: Es esta. **El Ministro de la Presidencia** (**art. 18.1**).
+d: No. No es el de Justicia.
+! Truco: el Presidente **convoca y preside**, y el Ministro de la Presidencia **actúa de Secretario**. Por eso el **Secretariado del Gobierno** es su órgano de apoyo.
+
+@ce-327 b
+a: No. No **deben** asistir en caso de vacante: pueden asistir si son convocados.
+b: Es esta. **Podrán asistir los Secretarios de Estado y, excepcionalmente, otros altos cargos**, si son convocados (**art. 5.2**).
+c: No. Sí pueden asistir los Secretarios de Estado.
+d: No. No es solo para los Ministros ni asiste el Rey.
+! Truco: "podrán asistir", nunca "deberán". Es una invitación, no una obligación.
+
+@ce-328 a
+a: Es esta. **El Consejo de Ministros, mediante Real Decreto, a propuesta del Presidente** (**art. 6.1**).
+b: No. No lo decide solo el Presidente.
+c: No. No es Orden Delegada.
+d: No. Ídem.
+! Truco: **propone el Presidente, decide el Consejo de Ministros**, siempre por **Real Decreto**.
+
+@ce-329 c
+a: No. El nombramiento de altos cargos del Consejo de Ministros **no** es delegable.
+b: No. Las competencias de la CE no son delegables.
+c: Es esta. Se pueden delegar las **funciones administrativas del Consejo de Ministros** en las **Comisiones Delegadas** (**art. 20.2**).
+d: No. Si la ley prohíbe la delegación, no vale.
+! Truco: lo que sí se delega son las **funciones administrativas** y solo hacia las **Comisiones Delegadas**. Lo que viene de la Constitución o los nombramientos de altos cargos del Consejo no se delega nunca.
+
+@ce-330 d
+a: No. El Consejo de Ministros lo aprueba, pero no lo coordina.
+b: No. La Abogacía del Estado no.
+c: No. El Consejo de Estado no.
+d: Es esta. **El Ministerio de la Presidencia** coordina el Plan Anual Normativo (**art. 25.4**).
+! Truco: **Presidencia** coordina. **Consejo de Ministros** aprueba. Dos papeles distintos.
+
+@ce-331 a
+a: Es esta. **2 de enero o 1 de julio** siguientes a su aprobación (**art. 23**).
+b: No. No es el 1 de enero.
+c: No. No es el día siguiente a la publicación.
+d: No. No es el 2 de julio.
+! Truco: las dos fechas "raras" son **2 de enero** y **1 de julio**. El 1 de enero es fiesta y el 2 de julio no sale.
+
+@ce-332 b
+a: No. El TC no los juzga.
+b: Es esta. **La Sala de lo Penal del Tribunal Supremo** (**art. 102.1**).
+c: No. La Audiencia Nacional no.
+d: No. No hay sala especial.
+! Truco: mismo aforamiento que **Diputados y Senadores** (art. 71.3) y que los **Magistrados del TC**: Sala de lo Penal del TS.
+
+@ce-333 c
+a: No. La mayoría es **absoluta**, no simple, y la iniciativa es de la **cuarta** parte.
+b: No. La cuarta parte, pero mayoría absoluta.
+c: Es esta. **Cuarta parte de los miembros del Congreso y mayoría absoluta** (**art. 102.2**).
+d: No. No es la quinta.
+! Truco: no mezcles: **moción de censura** = 1/10 y mayoría absoluta. **Acusación al Presidente por traición** = 1/4 y mayoría absoluta.
+
+@ce-334 b
+a: No. No basta una ley ordinaria.
+b: Es esta. **Ley orgánica** (**art. 104.2**).
+c: No. El decreto-ley no regula leyes orgánicas.
+d: No. Es materia estatal.
+! Truco: la reserva de ley orgánica del 104.2 se suma a la **lista corta del 81.1**: derechos fundamentales, Estatutos, régimen electoral general y lo demás previsto en la CE.
+
+@ce-335 d
+a: No. El Defensor del Pueblo supervisa, pero no anula.
+b: No. El Gobierno no se controla a sí mismo.
+c: No. Las Cortes controlan **políticamente**, no la legalidad.
+d: Es esta. **Los Tribunales** (**art. 106.1**).
+! Truco: tres controles sobre la Administración: **político** (Cortes), **judicial** (Tribunales, art. 106) y de **supervisión sin poder de anular** (Defensor del Pueblo).
+
+@ce-182 b
+a: No. Las Asambleas autonómicas no deciden por sí solas.
+b: Es esta. **Las Cortes Generales, mediante ley orgánica** (**art. 141.1**).
+c: No. No es por informe de ninguna Comisión.
+d: No. No es por Gobierno ni dictamen del Consejo de Estado.
+! Truco: provincia y municipio van al revés. Cambiar límites **provinciales** = **ley orgánica estatal**. Cambiar términos **municipales** = competencia que corresponde a las CCAA.
+
+@ce-190 c
+a: No. "Corporaciones locales" no está en el art. 137.
+b: No. Las diputaciones no son una forma de organización territorial.
+c: Es esta. **Municipios, provincias y las Comunidades Autónomas que se constituyan** (**art. 137**).
+d: No. Mancomunidades e islas no están en esa lista.
+! Truco: el 137 es una lista de **tres**. Si ves cuatro elementos o "corporaciones locales", está inflada.
+
+@ce-191 b
+a: No. No es "interés general".
+b: Es esta. **Interés nacional** (**art. 144**).
+c: No. No es "interés social".
+d: No. No es "interés público".
+! Truco: pregunta de **palabra exacta**. El 144 dice "interés nacional", y es el artículo que explica Ceuta, Melilla y Madrid.
+
+@ce-199 a
+a: Es esta. **La aprobación por las Cortes Generales mediante ley orgánica** (**art. 147.3**).
+b: No. El referéndum solo si lo prevé el propio Estatuto.
+c: No. No hacen falta tres quintos.
+d: No. No basta una ley ordinaria.
+! Truco: "**en todo caso**" señala la única exigencia que nunca falla: la ley orgánica.
