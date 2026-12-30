@@ -6,7 +6,7 @@
    "No. Dice que **sí** se puede acumular el acta autonómica con la de Diputado, y es justo lo contrario.",
    "No. Los miembros del Gobierno no están exceptuados. De hecho, pueden ser parlamentarios, pero eso es otra regla distinta (art. 98.3)."
   ],
-  "truco": "Truco: si una opción abre la puerta a alguien (\"excepto\", \"salvo\", \"pero sí es posible\"), es falsa. El 67.1 prohíbe dos cosas y no deja ninguna excepción."
+  "truco": "si una opción abre la puerta a alguien (\"excepto\", \"salvo\", \"pero sí es posible\"), es falsa. El 67.1 prohíbe dos cosas y no deja ninguna excepción."
  },
  "ce-179": {
   "j": [
@@ -15,7 +15,7 @@
    "No. Sí tienen representación en el Senado.",
    "No. Un Senador es lo que corresponde a las **islas menores** y a cada Comunidad Autónoma (más uno por millón de habitantes)."
   ],
-  "truco": "Truco: Ceuta y Melilla eligen **1 Diputado** (art. 68.2) y **2 Senadores** (art. 69.4). El número cambia según la Cámara, así que fíjate en cuál te preguntan."
+  "truco": "Ceuta y Melilla eligen **1 Diputado** (art. 68.2) y **2 Senadores** (art. 69.4). El número cambia según la Cámara, así que fíjate en cuál te preguntan."
  },
  "ce-183": {
   "j": [
@@ -24,7 +24,7 @@
    "No. Está al revés: para **textos articulados** hace falta una **ley de bases** y para **refundir textos** una **ley ordinaria** (art. 82.2 y 82.3). La ley orgánica no entra aquí.",
    "Es esta. Es el **art. 82.1** con la lista del 81.1: no se puede delegar lo que exige ley orgánica (derechos fundamentales, Estatutos, régimen electoral general y lo demás previsto en la CE)."
   ],
-  "truco": "Truco: lo que no se puede delegar es **lo que exige ley orgánica**. Y el binomio del 82: **bases → texto articulado**, **ordinaria → texto refundido**."
+  "truco": "lo que no se puede delegar es **lo que exige ley orgánica**. Y el binomio del 82: **bases → texto articulado**, **ordinaria → texto refundido**."
  },
  "ce-186": {
   "j": [
@@ -33,7 +33,7 @@
    "Es esta. Las **leyes de bases** están excluidas de la delegación en Comisiones (**art. 75.3**).",
    "No. Imponer obligaciones a los ciudadanos no es un límite que ponga la CE."
   ],
-  "truco": "Truco: cuatro excepciones en el 75.3 y todas son \"materia grave\": **reforma constitucional**, **cuestiones internacionales**, **leyes orgánicas y de bases** y **Presupuestos**."
+  "truco": "cuatro excepciones en el 75.3 y todas son \"materia grave\": **reforma constitucional**, **cuestiones internacionales**, **leyes orgánicas y de bases** y **Presupuestos**."
  },
  "ce-187": {
   "j": [
@@ -42,7 +42,7 @@
    "No. Cambia el Título I por el **Título II** (la Corona), y el que protege los derechos es el **I**.",
    "No. También cambia a Título II."
   ],
-  "truco": "Truco: el Título que cuenta es siempre el **I** (derechos y deberes). Si ves \"Título II\", es la trampa."
+  "truco": "el Título que cuenta es siempre el **I** (derechos y deberes). Si ves \"Título II\", es la trampa."
  },
  "ce-192": {
   "j": [
@@ -51,7 +51,7 @@
    "No. El plazo lo fija la **ley de delegación** (las Cortes), no el Consejo de Ministros.",
    "Es esta. Transcripción del **art. 82.1** con la lista del **81.1**."
   ],
-  "truco": "Truco: esta pregunta ha caído varias veces casi igual y la buena siempre es la copia del 82.1 con la lista de materias que no se pueden delegar."
+  "truco": "esta pregunta ha caído varias veces casi igual y la buena siempre es la copia del 82.1 con la lista de materias que no se pueden delegar."
  },
  "ce-194": {
   "j": [
@@ -60,7 +60,7 @@
    "No. Elegir a los Presidentes de las Cámaras es posterior a la sesión constitutiva, pero lo que marca el final es **constituirse**.",
    "Es esta. Las Diputaciones Permanentes siguen **hasta la constitución de las nuevas Cortes Generales** (**art. 78.3**)."
   ],
-  "truco": "Truco: la Diputación Permanente es el \"**Parlamento de guardia**\": mínimo 21 miembros, sustituye a la Cámara cuando está disuelta o fuera de sesiones."
+  "truco": "la Diputación Permanente es el \"**Parlamento de guardia**\": mínimo 21 miembros, sustituye a la Cámara cuando está disuelta o fuera de sesiones."
  },
  "ce-195": {
   "j": [
@@ -69,7 +69,7 @@
    "No. Las Cámaras funcionan en **Pleno y Comisiones**, no en \"Salas\" (art. 75.1).",
    "No. Las sesiones extraordinarias se piden por mayoría **absoluta**, no de tres quintos (art. 73.2)."
   ],
-  "truco": "Truco: números del Título III que más caen: **21** miembros en la Diputación Permanente, **Pleno y Comisiones**, **mayoría absoluta** para pedir sesión extraordinaria, **voto personal**."
+  "truco": "números del Título III que más caen: **21** miembros en la Diputación Permanente, **Pleno y Comisiones**, **mayoría absoluta** para pedir sesión extraordinaria, **voto personal**."
  },
  "ce-201": {
   "j": [
@@ -78,7 +78,7 @@
    "No. La \"ley de transferencia\" es de las competencias del art. 150.2, otra cosa.",
    "No. La \"ley de armonización\" es del art. 150.3, también otra cosa."
   ],
-  "truco": "Truco: tres artículos seguidos con tres cosas distintas: **93** cede competencias hacia arriba (ley orgánica), **94** pide permiso a las Cortes para ciertos tratados, **95** dice que si un tratado contradice la CE hay que reformarla antes."
+  "truco": "tres artículos seguidos con tres cosas distintas: **93** cede competencias hacia arriba (ley orgánica), **94** pide permiso a las Cortes para ciertos tratados, **95** dice que si un tratado contradice la CE hay que reformarla antes."
  },
  "ce-202": {
   "j": [
@@ -87,7 +87,7 @@
    "No. Las Cortes en conjunto solo entran en el 86.3, si se tramita además como proyecto de ley.",
    "No. El TC no convalida. Solo controla su constitucionalidad."
   ],
-  "truco": "Truco: **convalida el Congreso**, en **30 días**. Las \"Cortes\" aparecen solo cuando el decreto-ley se tramita como proyecto de ley (86.3)."
+  "truco": "**convalida el Congreso**, en **30 días**. Las \"Cortes\" aparecen solo cuando el decreto-ley se tramita como proyecto de ley (86.3)."
  },
  "ce-203": {
   "j": [
@@ -96,7 +96,7 @@
    "No. Son 30 días, pero desde la **promulgación**, no desde la entrada en vigor.",
    "No. Ni 20 días ni entrada en vigor."
   ],
-  "truco": "Truco: dos datos que importan: **30 días** y **desde la promulgación**. Las trampas cambian el segundo."
+  "truco": "dos datos que importan: **30 días** y **desde la promulgación**. Las trampas cambian el segundo."
  },
  "ce-204": {
   "j": [
@@ -105,7 +105,7 @@
    "No. La vigencia del DNI no es ningún límite del art. 86.",
    "Es esta. El cuarto límite es el **Derecho electoral general** (**art. 86.1**)."
   ],
-  "truco": "Truco: los tres primeros límites se repiten idénticos en las cuatro opciones y la pregunta se juega en el cuarto. Aprende suelto: **Derecho electoral general**."
+  "truco": "los tres primeros límites se repiten idénticos en las cuatro opciones y la pregunta se juega en el cuarto. Aprende suelto: **Derecho electoral general**."
  },
  "ce-205": {
   "j": [
@@ -114,7 +114,7 @@
    "Es esta, la que **no** es causa. Ser **persona investigada** no quita el escaño: solo una sentencia firme lo haría.",
    "No, sí es causa. El **fallecimiento** o la incapacitación declarada por decisión judicial firme."
   ],
-  "truco": "Truco: investigado no es condenado. Mientras no haya sentencia firme, el escaño se mantiene. Es la presunción de inocencia aplicada al Reglamento."
+  "truco": "investigado no es condenado. Mientras no haya sentencia firme, el escaño se mantiene. Es la presunción de inocencia aplicada al Reglamento."
  },
  "ce-206": {
   "j": [
@@ -123,7 +123,7 @@
    "Es esta. **Veintiún miembros** como mínimo (**art. 78.1**).",
    "No. Veinticinco es otro número que se confunde."
   ],
-  "truco": "Truco: Diputación Permanente = **21**. No la confundas con la Comisión Mixta de reforma constitucional, que es paritaria."
+  "truco": "Diputación Permanente = **21**. No la confundas con la Comisión Mixta de reforma constitucional, que es paritaria."
  },
  "ce-207": {
   "j": [
@@ -132,7 +132,7 @@
    "No. Tres es el número de las islas mayores.",
    "No. Dos es el de Ceuta y Melilla."
   ],
-  "truco": "Truco: el art. 69 reparte cifras según el territorio: **4** por provincia, **3** por isla mayor, **1** por isla menor, **2** por Ceuta y Melilla, y **1 + 1 por millón** de habitantes por CCAA."
+  "truco": "el art. 69 reparte cifras según el territorio: **4** por provincia, **3** por isla mayor, **1** por isla menor, **2** por Ceuta y Melilla, y **1 + 1 por millón** de habitantes por CCAA."
  },
  "ce-208": {
   "j": [
@@ -141,7 +141,7 @@
    "No. Hace falta mayoría de **cada** Cámara, no solo del Congreso.",
    "No. El Presidente del Gobierno no inicia el procedimiento."
   ],
-  "truco": "Truco: tratados del art. 94.1 → empieza el **Congreso**. Acuerdos entre CCAA (145.2) y fondo de compensación (158.2) → empieza el **Senado**."
+  "truco": "tratados del art. 94.1 → empieza el **Congreso**. Acuerdos entre CCAA (145.2) y fondo de compensación (158.2) → empieza el **Senado**."
  },
  "ce-209": {
   "j": [
@@ -150,7 +150,7 @@
    "No. Son electores y elegibles los españoles, y los extranjeros solo pueden votar en elecciones **municipales**, no en las generales.",
    "Es esta. El mandato termina **cuatro años después de la elección** o el día de la disolución (**art. 68.4**)."
   ],
-  "truco": "Truco: Congreso = 300 a 400, 4 años, circunscripción **provincial**, representación **proporcional**."
+  "truco": "Congreso = 300 a 400, 4 años, circunscripción **provincial**, representación **proporcional**."
  },
  "ce-210": {
   "j": [
@@ -159,7 +159,7 @@
    "Es esta. **Un Senador, y otro más por cada millón de habitantes** (**art. 69.5**).",
    "No. No son dos por millón."
   ],
-  "truco": "Truco: **1 + 1 por cada millón** de habitantes. Si ves \"dos más\", es la trampa."
+  "truco": "**1 + 1 por cada millón** de habitantes. Si ves \"dos más\", es la trampa."
  },
  "ce-211": {
   "j": [
@@ -168,7 +168,7 @@
    "No. El Supremo juzga, pero no autoriza el procesamiento.",
    "No. El Rey no interviene."
   ],
-  "truco": "Truco: **suplicatorio** = permiso de la propia Cámara para procesar o inculpar a uno de sus miembros."
+  "truco": "**suplicatorio** = permiso de la propia Cámara para procesar o inculpar a uno de sus miembros."
  },
  "ce-212": {
   "j": [
@@ -177,7 +177,7 @@
    "No. Uno es para islas menores y CCAA.",
    "Es esta. **Dos Senadores cada una** (**art. 69.4**)."
   ],
-  "truco": "Truco: Ceuta y Melilla: **1 Diputado** y **2 Senadores**."
+  "truco": "Ceuta y Melilla: **1 Diputado** y **2 Senadores**."
  },
  "ce-213": {
   "j": [
@@ -186,7 +186,7 @@
    "Es esta, la que **no** se incluye. El art. 70.1.b exceptúa expresamente **a los miembros del Gobierno**: pueden ser parlamentarios.",
    "No, sí está. Los **militares en activo** y las Fuerzas de Seguridad."
   ],
-  "truco": "Truco: la única excepción de toda la lista del 70.1 es \"con la excepción de los miembros del Gobierno\". Por eso es la trampa favorita."
+  "truco": "la única excepción de toda la lista del 70.1 es \"con la excepción de los miembros del Gobierno\". Por eso es la trampa favorita."
  },
  "ce-214": {
   "j": [
@@ -195,7 +195,7 @@
    "No. Está al revés: **un** diputado y **dos** senadores.",
    "No. El Congreso asigna a Ceuta y Melilla un Diputado fijo, no por proporción."
   ],
-  "truco": "Truco: acuérdate del orden: **Congreso 1, Senado 2**."
+  "truco": "acuérdate del orden: **Congreso 1, Senado 2**."
  },
  "ce-215": {
   "j": [
@@ -204,7 +204,7 @@
    "No. La investidura es del Congreso, no del Senado.",
    "No. Ni tres meses ni Senado."
   ],
-  "truco": "Truco: la investidura gira siempre alrededor del **Congreso**. Y el reloj corre **dos meses**."
+  "truco": "la investidura gira siempre alrededor del **Congreso**. Y el reloj corre **dos meses**."
  },
  "ce-216": {
   "j": [
@@ -213,6 +213,6 @@
    "No. Las **cuestiones internacionales** también están excluidas.",
    "Es esta. El Pleno puede **recabar en cualquier momento** el debate y la votación de una ley delegada (**art. 75.2**)."
   ],
-  "truco": "Truco: delegas en **Comisiones**, pero el Pleno puede **recuperar** el asunto cuando quiera."
+  "truco": "delegas en **Comisiones**, pero el Pleno puede **recuperar** el asunto cuando quiera."
  }
 }

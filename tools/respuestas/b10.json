@@ -6,7 +6,7 @@
    "No. Tampoco depende de que el Estatuto lo prohíba o no.",
    "Es esta. **No pueden acumular, en ningún caso**, el acta autonómica con la de Diputado al Congreso (**art. 67.1**)."
   ],
-  "truco": "Truco: \"en ningún caso\" es la clave. Si una opción deja la puerta abierta (\"solo si\", \"en todo caso\"), es falsa."
+  "truco": "\"en ningún caso\" es la clave. Si una opción deja la puerta abierta (\"solo si\", \"en todo caso\"), es falsa."
  },
  "ce-240": {
   "j": [
@@ -15,7 +15,7 @@
    "No. La revisión constitucional previa es del art. 95, cuando el tratado contradice la CE.",
    "No. No hace falta ley orgánica para esto: la ley orgánica es del art. 93."
   ],
-  "truco": "Truco: político, militar, territorio o derechos del Título I, dinero y ley: cinco casos y siempre con **autorización previa de las Cortes**."
+  "truco": "político, militar, territorio o derechos del Título I, dinero y ley: cinco casos y siempre con **autorización previa de las Cortes**."
  },
  "ce-241": {
   "j": [
@@ -24,7 +24,7 @@
    "No. Si el tratado es contrario a la CE, lo que hace falta es **revisarla antes** (art. 95.1), no una autorización.",
    "No. Informar al Congreso y al Senado es lo que se hace con **los demás** tratados (art. 94.2)."
   ],
-  "truco": "Truco: tratados de lista (94.1) → **autorización**. Los demás (94.2) → solo **informar**."
+  "truco": "tratados de lista (94.1) → **autorización**. Los demás (94.2) → solo **informar**."
  },
  "ce-242": {
   "j": [
@@ -33,7 +33,7 @@
    "No. La delegación **no puede** ser tácita ni por tiempo indeterminado (art. 82.3).",
    "Es esta. La delegación **se agota por el uso** que el Gobierno haga de ella, publicando la norma (**art. 82.3**)."
   ],
-  "truco": "Truco: delegación = **un solo uso**. Se gasta al publicar la norma, y no vale para otra vez."
+  "truco": "delegación = **un solo uso**. Se gasta al publicar la norma, y no vale para otra vez."
  },
  "ce-243": {
   "j": [
@@ -42,7 +42,7 @@
    "No. Es mayoría **absoluta**, no simple.",
    "No. Ni Reglamentos respectivos ni mayoría simple."
   ],
-  "truco": "Truco: hay tres reglamentos: el del **Congreso**, el del **Senado** y el de las **Cortes Generales** (solo para sesiones conjuntas), este último por mayoría absoluta de cada Cámara."
+  "truco": "hay tres reglamentos: el del **Congreso**, el del **Senado** y el de las **Cortes Generales** (solo para sesiones conjuntas), este último por mayoría absoluta de cada Cámara."
  },
  "ce-244": {
   "j": [
@@ -51,7 +51,7 @@
    "Es esta. Se exigen **no menos de 500.000 firmas acreditadas** (**art. 87.3**).",
    "No. Casi es el art. 87.2, pero con una trampa: las Asambleas pueden delegar ante el Congreso un máximo de **tres** miembros, no dos."
   ],
-  "truco": "Truco: **500.000 firmas**, siempre. Y cuatro puertas cerradas a la iniciativa popular: **ley orgánica, tributos, asuntos internacionales e indultos**."
+  "truco": "**500.000 firmas**, siempre. Y cuatro puertas cerradas a la iniciativa popular: **ley orgánica, tributos, asuntos internacionales e indultos**."
  },
  "ce-245": {
   "j": [
@@ -60,7 +60,7 @@
    "No. Sesión extraordinaria: mayoría **absoluta**, no simple.",
    "No. Las comisiones de investigación **no vinculan** a los Tribunales (art. 76.1)."
   ],
-  "truco": "Truco: comisiones de investigación = sus conclusiones **no vinculan a los Tribunales**, pero pueden comunicarse al Ministerio Fiscal."
+  "truco": "comisiones de investigación = sus conclusiones **no vinculan a los Tribunales**, pero pueden comunicarse al Ministerio Fiscal."
  },
  "ce-246": {
   "j": [
@@ -69,7 +69,7 @@
    "No. El sufragio es **universal, libre, igual, directo y secreto**. El indirecto es la trampa (art. 68.1).",
    "No. Los Reglamentos los aprueban **las propias Cámaras**, no el Consejo de Ministros (art. 72.1)."
   ],
-  "truco": "Truco: Cortes Generales = **legislan, aprueban Presupuestos y controlan al Gobierno** (66.2). El ejecutivo es del Gobierno."
+  "truco": "Cortes Generales = **legislan, aprueban Presupuestos y controlan al Gobierno** (66.2). El ejecutivo es del Gobierno."
  },
  "ce-247": {
   "j": [
@@ -78,7 +78,7 @@
    "No. No hace falta mayoría de tres quintos.",
    "Es esta. **El Gobierno o cualquiera de las Cámaras** (**art. 95.2**)."
   ],
-  "truco": "Truco: **Gobierno o cualquier Cámara**, sin mayorías especiales. Las CCAA no están."
+  "truco": "**Gobierno o cualquier Cámara**, sin mayorías especiales. Las CCAA no están."
  },
  "ce-248": {
   "j": [
@@ -87,7 +87,7 @@
    "Es esta. Las **leyes de bases** no se delegan en Comisiones (**art. 75.3**).",
    "No. Imponer obligaciones a los ciudadanos no es un límite del 75.3."
   ],
-  "truco": "Truco: cuatro cosas blindadas: **reforma constitucional, cuestiones internacionales, leyes orgánicas y de bases, Presupuestos**."
+  "truco": "cuatro cosas blindadas: **reforma constitucional, cuestiones internacionales, leyes orgánicas y de bases, Presupuestos**."
  },
  "ce-249": {
   "j": [
@@ -96,7 +96,7 @@
    "No. El TC no autoriza tratados: solo declara si hay contradicción (95.2).",
    "No. Sí puede celebrarse, pero **después de reformar la Constitución**."
   ],
-  "truco": "Truco: primero se **cambia la CE**, luego se firma el tratado. Al revés no."
+  "truco": "primero se **cambia la CE**, luego se firma el tratado. Al revés no."
  },
  "ce-251": {
   "j": [
@@ -105,7 +105,7 @@
    "Es esta. **Veinticinco días** desde las elecciones (**art. 68.6**).",
    "No. Treinta días es el mínimo de plazo entre el fin del mandato y las elecciones, no la convocatoria."
   ],
-  "truco": "Truco: elecciones entre **30 y 60 días** desde el fin del mandato; Congreso electo convocado en **25 días** desde las elecciones."
+  "truco": "elecciones entre **30 y 60 días** desde el fin del mandato; Congreso electo convocado en **25 días** desde las elecciones."
  },
  "ce-252": {
   "j": [
@@ -114,7 +114,7 @@
    "No. Se pasa.",
    "No. Se pasa más."
   ],
-  "truco": "Truco: separa los dos grupos del art. 69. **Electos**: 4 por provincia. **Designados por la CCAA**: 1 + 1 por cada millón de habitantes. Suma los dos."
+  "truco": "separa los dos grupos del art. 69. **Electos**: 4 por provincia. **Designados por la CCAA**: 1 + 1 por cada millón de habitantes. Suma los dos."
  },
  "ce-253": {
   "j": [
@@ -123,7 +123,7 @@
    "No. Tres es solo para las islas mayores: Gran Canaria, Mallorca y Tenerife.",
    "No. Cuatro es por provincia."
   ],
-  "truco": "Truco: solo tres islas tienen 3 Senadores. Las demás (La Gomera incluida) tienen 1."
+  "truco": "solo tres islas tienen 3 Senadores. Las demás (La Gomera incluida) tienen 1."
  },
  "ce-254": {
   "j": [
@@ -132,7 +132,7 @@
    "Es esta. Lo propone el **Presidente del Gobierno**, con deliberación del Consejo de Ministros (**art. 115.1**).",
    "No. El Rey **decreta** la disolución, pero no la propone."
   ],
-  "truco": "Truco: el Presidente **propone**, el Rey **decreta**. En la disolución automática del art. 99 (investidura fallida) no hay propuesta."
+  "truco": "el Presidente **propone**, el Rey **decreta**. En la disolución automática del art. 99 (investidura fallida) no hay propuesta."
  },
  "ce-255": {
   "j": [
@@ -141,7 +141,7 @@
    "No. No es de ambas Cámaras: solo del **Congreso**.",
    "No. Ni simple ni ambas Cámaras."
   ],
-  "truco": "Truco: ley orgánica = **mayoría absoluta del Congreso**. Solo el Congreso."
+  "truco": "ley orgánica = **mayoría absoluta del Congreso**. Solo el Congreso."
  },
  "ce-256": {
   "j": [
@@ -150,7 +150,7 @@
    "Es esta. **No vinculan** a las Cámaras y los parlamentarios **no ejercen sus funciones ni ostentan sus privilegios** (**art. 67.3**).",
    "No. Aunque asistan la mayoría no vinculan."
   ],
-  "truco": "Truco: sin convocatoria reglamentaria, no hay Cámara."
+  "truco": "sin convocatoria reglamentaria, no hay Cámara."
  },
  "ce-156": {
   "j": [
@@ -159,7 +159,7 @@
    "No. El CGPJ propone, no nombra.",
    "Es esta. **El Rey nombra, a propuesta del CGPJ** (**art. 123.2**)."
   ],
-  "truco": "Truco: tres nombramientos que caen mucho: **Presidente del TS** (Rey, a propuesta del CGPJ), **vocales del CGPJ** (Rey), **Fiscal General** (Rey, a propuesta del Gobierno, oído el CGPJ)."
+  "truco": "tres nombramientos que caen mucho: **Presidente del TS** (Rey, a propuesta del CGPJ), **vocales del CGPJ** (Rey), **Fiscal General** (Rey, a propuesta del Gobierno, oído el CGPJ)."
  },
  "ce-162": {
   "j": [
@@ -168,7 +168,7 @@
    "No. Cinco no.",
    "No. Dos no."
   ],
-  "truco": "Truco: **15 años**, igual que en el Tribunal Constitucional (art. 159.2)."
+  "truco": "**15 años**, igual que en el Tribunal Constitucional (art. 159.2)."
  },
  "ce-172": {
   "j": [
@@ -177,7 +177,7 @@
    "No. El CGPJ no nombra: es **oído**.",
    "Es esta. **El Rey nombra, a propuesta del Gobierno, oído el CGPJ** (**art. 124.4**)."
   ],
-  "truco": "Truco: tres verbos, tres papeles: el Rey **nombra**, el Gobierno **propone**, el CGPJ es **oído**. En el Presidente del TS, quien propone es el CGPJ."
+  "truco": "tres verbos, tres papeles: el Rey **nombra**, el Gobierno **propone**, el CGPJ es **oído**. En el Presidente del TS, quien propone es el CGPJ."
  },
  "ce-180": {
   "j": [
@@ -186,7 +186,7 @@
    "No. Mezcla magistrados y tribunales.",
    "No. El CGPJ gobierna a los jueces, pero **no ejerce** la potestad jurisdiccional."
   ],
-  "truco": "Truco: el 117 alterna **personas** y **órganos**: el 117.1 habla de Jueces y Magistrados, y el 117.3 de Juzgados y Tribunales."
+  "truco": "el 117 alterna **personas** y **órganos**: el 117.1 habla de Jueces y Magistrados, y el 117.3 de Juzgados y Tribunales."
  },
  "ce-188": {
   "j": [
@@ -195,7 +195,7 @@
    "No. \"Neutrales\" no sale.",
    "No. \"Profesionales\" ni \"neutrales\" ni \"estado de derecho\"."
   ],
-  "truco": "Truco: cuatro adjetivos en orden: **independientes, inamovibles, responsables, sometidos únicamente al imperio de la ley**. Si ves \"estado de derecho\", es la trampa."
+  "truco": "cuatro adjetivos en orden: **independientes, inamovibles, responsables, sometidos únicamente al imperio de la ley**. Si ves \"estado de derecho\", es la trampa."
  },
  "ce-196": {
   "j": [
@@ -204,7 +204,7 @@
    "No. Eso no existe.",
    "No. El Presidente del TC tampoco."
   ],
-  "truco": "Truco: Rey nombra + CGPJ propone. No hay más combinación posible."
+  "truco": "Rey nombra + CGPJ propone. No hay más combinación posible."
  },
  "ce-197": {
   "j": [
@@ -213,7 +213,7 @@
    "Es esta. **Criminal** (**art. 120.2**).",
    "No. Laboral no."
   ],
-  "truco": "Truco: el 120 son tres reglas cortas: actuaciones **públicas**, procedimiento **oral** sobre todo en lo criminal, y sentencias siempre **motivadas** y públicas."
+  "truco": "el 120 son tres reglas cortas: actuaciones **públicas**, procedimiento **oral** sobre todo en lo criminal, y sentencias siempre **motivadas** y públicas."
  },
  "ce-200": {
   "j": [
@@ -222,7 +222,7 @@
    "No. El Presidente del TSJ no, y el período no es de 6 años.",
    "Es esta. **Presidente del TS y veinte miembros nombrados por el Rey por cinco años** (**art. 122.3**)."
   ],
-  "truco": "Truco: **1 + 20 = 21** personas, pero la CE dice \"y veinte miembros\". De esos veinte: **12** jueces y magistrados, **4** propuestos por el Congreso y **4** por el Senado (tres quintos)."
+  "truco": "**1 + 20 = 21** personas, pero la CE dice \"y veinte miembros\". De esos veinte: **12** jueces y magistrados, **4** propuestos por el Congreso y **4** por el Senado (tres quintos)."
  },
  "ce-310": {
   "j": [
@@ -231,6 +231,6 @@
    "No. Militares no.",
    "Es esta. **Garantías constitucionales**, que son del TC (**art. 123.1**)."
   ],
-  "truco": "Truco: el Supremo es superior en todo, **salvo** lo que le toca al TC."
+  "truco": "el Supremo es superior en todo, **salvo** lo que le toca al TC."
  }
 }
